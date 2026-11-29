@@ -2,6 +2,7 @@
 
 Solo lo abierto: lo hecho está en el CHANGELOG y en git.
 
+- **La mejora nocturna no llega a la base de datos** (28 y 29-11-2026): el entorno de nube de la rutina bloquea `otjgihlmvryzlqivynxp.supabase.co` (403 del proxy), así que no ve partes, partidas ni recortes de la tablet. Javi añade ese host en *Allowed domains* del entorno (o le da uno propio a este repo).
 - **Las victorias dudosas** del 26-10 al 10-11-2026: Javi las confirma o cambia en «Tus partidas».
 - **Seguridad, decisiones suyas** (revisión del 11-11): proteger `main` con PR o confirmar las actualizaciones de la APK; HMAC por petición en vez del código en claro por la wifi; topes globales y quitar a `anon` `partes_recientes`/`recortes_recientes`; `LECTOR_FIRMA_CLAVE` de 32 caracteres o más.
 - **Dos cambios de Supabase sin aplicar** (de 3.83.1): `recortes_recientes` sin las miniaturas del final y `mis_recortes` sin contarlas en sus 50. Los pega Javi en el SQL Editor.
