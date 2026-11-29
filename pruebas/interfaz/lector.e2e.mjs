@@ -18,12 +18,20 @@ const DRAFT = { enemies: [], allies: [], bans: [], enemyRoam: null, fase: 'baneo
 const DESDE = Date.now() - 120000;
 /** El draft de la tablet de casi todas las pruebas: baneos, dos rivales y tu fila (Estes, de roam) con dos compañeros. */
 const LEIDO = () => draftTablet({ desde: DESDE, baneos: ['Hirara', 'Fanny', 'Lancelot'], enemigos: ['Clint', null, 'Khufra', null, null], aliados: ['Miya', 'Estes', null, 'Gloo', null], tuyoFila: 1 });
-/** Una página con la tablet vinculada (y «Leer solo» si `auto`). */
+/**
+ * Una página con la tablet vinculada (y «Leer solo» si `auto`). Sin `antes`
+ * que diga otra cosa, GitHub no contesta: la última APK publicada de verdad
+ * cambiaba el texto de Ajustes («hay la 4.0.7») y rompía pruebas sin tocar nada.
+ */
 async function conTablet(tablet, { auto = true, almacen = {}, antes = null, ...resto } = {}) {
   return paginaCon(navegador, url, {
     ...resto,
     almacen: { 'roam-picker:linea': 'roam', 'roam-picker:draft': DRAFT, 'roam-picker:lector-tablet': TABLET, 'roam-picker:lector-auto': auto, ...almacen },
-    antes: async (p) => { await tablet.enganchar(p); await antes?.(p); },
+    antes: async (p) => {
+      await p.context().route('https://api.github.com/**', (r) => r.fulfill({ status: 404, contentType: 'application/json', body: '{}' }));
+      await tablet.enganchar(p);
+      await antes?.(p);
+    },
   });
 }
 const boton = (p) => p.getByRole('button', { name: 'Leer del juego' });

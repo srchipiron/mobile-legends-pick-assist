@@ -17,6 +17,7 @@ con fechas e incidencias, está en `docs/archivo/errores-3.102.md`.
 - Un reloj simulado que suma el real → acotar con el real; las pruebas de la vigilancia llevan su reloj.
 - Un servidor de prueba sin cerrar colgaba la corrida → `finally`.
 - Una prueba de navegador con su servidor en el mismo proceso no mide plazos con esperas fijas → se mira dentro de la página.
+- Las pruebas de la tablet dejaban a la app preguntar a GitHub de verdad por la última APK: al salir la 4.0.7, Ajustes dijo «hay la 4.0.7» y «Pruebas de interfaz» se puso en rojo sin tocar código (29-11-2026) → `conTablet` contesta 404 de GitHub salvo que la prueba diga otra cosa; una prueba de navegador no depende de la red de fuera.
 
 ## Motor
 
