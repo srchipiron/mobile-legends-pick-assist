@@ -296,8 +296,9 @@ test('las sinergias (3.60.0): cada tarjeta dice su mejor pareja y «Sinergia» l
 });
 
 test('revisión de 3.60.0 (3.60.1): el consejo va tras la tarjeta de la que habla, el punto del lector no sale en lo metido a mano y «Sinergia» no se queda puesta a escondidas', async () => {
-  // Con Eudora de compañera, el héroe del consejo queda 4º con «Sinergia» (medido): ni el primero ni fuera.
-  const draft = { ...PICKS, allies: ['Eudora'], lectura: { enemigos: ['Layla'] } };
+  // Con Pharsa de compañera, el héroe del consejo queda 4º con «Sinergia» (medido con el meta del 1-12-2026):
+  // ni el primero ni fuera. Con Eudora, el meta nuevo lo sacó de las tarjetas (4.0.8).
+  const draft = { ...PICKS, allies: ['Pharsa'], lectura: { enemigos: ['Layla'] } };
   const { contexto, pagina, errores } = await paginaCon(navegador, url, { almacen: { ...LINEA, 'roam-picker:draft': draft } });
   // (1) Con «Sinergia» el consejo «si tú vas con X» va tras la tarjeta de X (o tras la primera si X no está).
   const tras = () => pagina.evaluate(() => {
@@ -321,7 +322,7 @@ test('revisión de 3.60.0 (3.60.1): el consejo va tras la tarjeta de la que habl
   ok((await leer(pagina, 'roam-picker:draft')).enemies.includes('Layla'), 'no se ha vuelto a meter a Layla: la prueba no mide nada');
   eq(await pagina.locator('.side.enemy .slot.leido').count(), 0, 'Layla, metida a mano, sigue diciendo que la puso el lector');
   // (3) Sin compañeros «Sinergia» se apaga: con el primero nuevo no vuelve sola.
-  await pagina.getByRole('button', { name: 'Quitar Eudora' }).click(); await pagina.waitForTimeout(300);
+  await pagina.getByRole('button', { name: 'Quitar Pharsa' }).click(); await pagina.waitForTimeout(300);
   eq(await pagina.locator('.filtro-sinergia').count(), 0, 'sin compañeros sigue el botón');
   await pagina.locator('.side.ally .slot.empty:not(.yo)').first().click(); await pagina.waitForTimeout(300);
   await pagina.locator('.sheet input').fill('Eudora'); await pagina.waitForTimeout(200);
