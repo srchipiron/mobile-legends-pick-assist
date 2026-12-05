@@ -296,21 +296,30 @@ test('las sinergias (3.60.0): cada tarjeta dice su mejor pareja y «Sinergia» l
 });
 
 test('revisión de 3.60.0 (3.60.1): el consejo va tras la tarjeta de la que habla, el punto del lector no sale en lo metido a mano y «Sinergia» no se queda puesta a escondidas', async () => {
-  // Con Pharsa de compañera, el héroe del consejo queda 4º con «Sinergia» (medido con el meta del 1-12-2026):
-  // ni el primero ni fuera. Con Eudora, el meta nuevo lo sacó de las tarjetas (4.0.8).
-  const draft = { ...PICKS, allies: ['Pharsa'], lectura: { enemigos: ['Layla'] } };
-  const { contexto, pagina, errores } = await paginaCon(navegador, url, { almacen: { ...LINEA, 'roam-picker:draft': draft } });
+  // El meta de cada día mueve las tarjetas: con un compañero fijo, el héroe del consejo acababa primero o fuera
+  // con «Sinergia» y la prueba no medía nada (4.0.8 con Eudora, 4.0.9 con Pharsa). Se prueba con el primero de
+  // esta lista que deja la tarjeta del consejo ni la primera ni fuera; si ninguno, falla diciéndolo.
+  const CANDIDATOS = ['Pharsa', 'Kagura', 'Vale', 'Lunox', 'Valir', 'Cyclops', 'Aurora', 'Zhask', 'Kadita', 'Nana', 'Harith', 'Yve'];
   // (1) Con «Sinergia» el consejo «si tú vas con X» va tras la tarjeta de X (o tras la primera si X no está).
-  const tras = () => pagina.evaluate(() => {
+  const tras = (pagina) => pagina.evaluate(() => {
     const yo = /(?:con|with) ([^:,.]+)/.exec(document.querySelector('.equipo .equipo-pista')?.textContent ?? '')?.[1]?.trim();
     const tarjetas = [...document.querySelectorAll('.pick')].map((e) => e.dataset.heroe);
     return { yo, tarjetas, antes: document.querySelector('.equipo')?.previousElementSibling?.dataset?.heroe };
   });
-  const sin = await tras();
-  ok(sin.yo && sin.antes === sin.yo, `sin filtro el consejo no va tras su tarjeta: ${JSON.stringify(sin)}`);
-  await pagina.locator('.filtro-sinergia').click(); await pagina.waitForTimeout(500);
-  const con = await tras();
-  ok(con.tarjetas[0] !== con.yo && con.tarjetas.includes(con.yo), `con «Sinergia» la tarjeta del consejo es la primera o no se ve: la prueba no mide nada (${JSON.stringify(con)})`);
+  let contexto, pagina, errores, companero, con;
+  const probados = [];
+  for (const nombre of CANDIDATOS) {
+    const draft = { ...PICKS, allies: [nombre], lectura: { enemigos: ['Layla'] } };
+    ({ contexto, pagina, errores } = await paginaCon(navegador, url, { almacen: { ...LINEA, 'roam-picker:draft': draft } }));
+    const sin = await tras(pagina);
+    ok(sin.yo && sin.antes === sin.yo, `sin filtro el consejo no va tras su tarjeta (con ${nombre}): ${JSON.stringify(sin)}`);
+    await pagina.locator('.filtro-sinergia').click(); await pagina.waitForTimeout(500);
+    con = await tras(pagina);
+    if (con.tarjetas[0] !== con.yo && con.tarjetas.includes(con.yo)) { companero = nombre; break; }
+    probados.push(`${nombre}: ${JSON.stringify(con)}`);
+    await contexto.close();
+  }
+  ok(companero, `con «Sinergia» la tarjeta del consejo es la primera o no se ve con todos los compañeros probados: la prueba no mide nada (${probados.join(' · ')})`);
   eq(con.antes, con.yo, `con «Sinergia» el consejo va tras otra tarjeta: ${JSON.stringify(con)}`);
   // (2) Layla la puso el lector; quitada y vuelta a meter a mano, ya no lleva el punto.
   eq(await pagina.locator('.side.enemy .slot.leido').count(), 1, 'Layla, leída por el lector, no lleva su punto');
@@ -322,7 +331,7 @@ test('revisión de 3.60.0 (3.60.1): el consejo va tras la tarjeta de la que habl
   ok((await leer(pagina, 'roam-picker:draft')).enemies.includes('Layla'), 'no se ha vuelto a meter a Layla: la prueba no mide nada');
   eq(await pagina.locator('.side.enemy .slot.leido').count(), 0, 'Layla, metida a mano, sigue diciendo que la puso el lector');
   // (3) Sin compañeros «Sinergia» se apaga: con el primero nuevo no vuelve sola.
-  await pagina.getByRole('button', { name: 'Quitar Pharsa' }).click(); await pagina.waitForTimeout(300);
+  await pagina.getByRole('button', { name: `Quitar ${companero}` }).click(); await pagina.waitForTimeout(300);
   eq(await pagina.locator('.filtro-sinergia').count(), 0, 'sin compañeros sigue el botón');
   await pagina.locator('.side.ally .slot.empty:not(.yo)').first().click(); await pagina.waitForTimeout(300);
   await pagina.locator('.sheet input').fill('Eudora'); await pagina.waitForTimeout(200);

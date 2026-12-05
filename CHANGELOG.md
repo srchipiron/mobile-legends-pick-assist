@@ -8,6 +8,14 @@ que esto no se olvida.
 Criterio: `0.X.0` cuando cambia cómo decide la app o qué hace; `0.0.X` para
 correcciones.
 
+## 4.0.9
+
+- Nada cambia en la app: es una corrección de sus comprobaciones. Con el meta
+  del 5 de diciembre la misma prueba del orden «Sinergia» volvió a dejar de
+  medir (con Pharsa el héroe del consejo salió de las tarjetas). Ahora prueba
+  varios compañeros y usa el primero con el que la prueba mide algo, así un
+  meta nuevo ya no deja las pruebas de navegador en rojo.
+
 ## 4.0.8
 
 - Nada cambia en la app: es una corrección de sus comprobaciones. Con el meta
