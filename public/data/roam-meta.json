@@ -5,19 +5,19 @@
     "rango": "mythic",
     "pedido": "glory",
     "coherencia": {
-      "counters": 0.8253773484366166,
-      "synergies": 0.7328576851346786
+      "counters": 0.8242671895630409,
+      "synergies": 0.7325983296099059
     },
     "ultima": {
       "rango": "mythic",
       "coherencia": {
-        "counters": 0.8253773484366166,
-        "synergies": 0.7328576851346786
+        "counters": 0.8242671895630409,
+        "synergies": 0.7325983296099059
       },
-      "fecha": "2026-12-05T00:05:14.365Z"
+      "fecha": "2026-12-05T14:31:34.414Z"
     },
     "motivo": "los cruces y parejas de glory no se parecen a los de mythic (r=0.73): pocas partidas en glory, normal unos días después de un reinicio de temporada",
-    "descargada": "2026-12-05T00:05:14.390Z"
+    "descargada": "2026-12-05T14:31:34.443Z"
   },
   "ranks": [
     "epic",
@@ -1636,8 +1636,7 @@
         "Mixed Damage"
       ],
       "kitTexto": "28de55bf",
-      "kitCifras": "f2e07e93",
-      "habilidades": []
+      "kitCifras": "f2e07e93"
     },
     {
       "name": "Guinevere",
@@ -4497,7 +4496,7 @@
     },
     "parche": {
       "comparables": 133,
-      "cambiados": 4,
+      "cambiados": 0,
       "reescrito": false
     },
     "routes": {
@@ -4514,49 +4513,54 @@
     "frescos": [
       "epic",
       "legend",
-      "mythic",
       "glory"
     ],
     "frescosRecursos": {
-      "relaciones": 133,
-      "parejas": 133,
+      "relaciones": 132,
+      "parejas": 132,
       "pedidas": 133
     },
-    "conservado": false,
+    "conservado": true,
     "relations": {
       "rutaCounter": "GET https://arena.rone.dev/api/academy/heroes/{hero_identifier}/counters",
       "conId": 133,
       "porNombre": 0,
-      "ok": 133,
-      "errores": [],
+      "ok": 132,
+      "errores": [
+        "Estes: HTTP 503 · {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1102/\",\"title\":\"Error 1102: Worker exceeded resource limits\",\"status\":503,\"detail\":\"A Worker script configured by the website owner exceeded its resource limits (CPU time or memory) and ",
+        "Faramis: HTTP 403 · <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal",
+        "Estes: HTTP 403 · <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
+      ],
       "ejemplos": [
         "Akai vs Atlas 50.8%, Edith 49.6%, Ruby 50.3%",
         "Atlas vs Aamon 51.2%, Gusion 49.7%, Hirara 49.0%"
       ],
-      "rutaCambiada": []
+      "rutaCambiada": [],
+      "reintentados": 2,
+      "recuperados": 1
     },
     "speciality": {
       "pedidos": 133,
-      "ok": 133,
-      "errores": []
+      "ok": 132,
+      "errores": [
+        "Esmeralda: HTTP 503 · {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1102/\",\"title\":\"Error 1102: Worker exceeded resource limits\",\"status\":503,\"detail\":\"A Worker script configured by the website owner exceeded its resource limits (CPU time or memory) and "
+      ]
     },
     "rutasMedidas": {
       "counter": "132 pares · https://arena.rone.dev/api/academy/heroes/{hero_identifier}/counters",
       "compatibility": "132 pares · https://arena.rone.dev/api/academy/heroes/{hero_identifier}/teammates"
     },
     "dano": {
-      "ok": 133,
+      "ok": 132,
       "conservados": 133,
       "sin": 0
     },
     "builds": {
       "pedidas": 163,
-      "heroes": 132,
-      "builds": 486,
-      "errores": [
-        "Lapu-Lapu/exp: HTTP 503 · {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1102/\",\"title\":\"Error 1102: Worker exceeded resource limits\",\"status\":503,\"detail\":\"A Worker script configured by the website owner exceeded its resource limits (CPU time or memory) and "
-      ],
-      "conservadas": 1
+      "heroes": 133,
+      "builds": 489,
+      "errores": [],
+      "conservadas": 0
     },
     "equipo": {
       "rutas": 2,
@@ -4565,28 +4569,32 @@
     },
     "lineas": {
       "pedidas": 163,
-      "heroes": 132,
-      "valores": 162,
-      "curvas": 162,
-      "errores": [
-        "Lapu-Lapu/exp: HTTP 503 · {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1102/\",\"title\":\"Error 1102: Worker exceeded resource limits\",\"status\":503,\"detail\":\"A Worker script configured by the website owner exceeded its resource limits (CPU time or memory) and "
-      ],
-      "conservados": 1,
-      "curvasConservadas": 1
+      "heroes": 133,
+      "valores": 163,
+      "curvas": 163,
+      "errores": [],
+      "conservados": 0,
+      "curvasConservadas": 0
     },
     "rangos": {
       "epic": "133 héroes",
       "legend": "133 héroes",
-      "mythic": "133 héroes",
+      "mythic": "fallo: HTTP 403 · <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" conten",
       "glory": "133 héroes"
     },
-    "reintentoEstadisticas": null,
+    "reintentoEstadisticas": {
+      "vueltas": 1,
+      "recuperados": [],
+      "sinRecuperar": [
+        "mythic"
+      ]
+    },
     "respaldoReintentado": null,
     "recientes": {
       "epic": "133 héroes",
       "legend": "133 héroes",
       "mythic": "133 héroes",
-      "glory": "fallo: HTTP 403 · <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" conten"
+      "glory": "133 héroes"
     },
     "tiers": "fallo: HTTP 403 en https://back.mlbb.gg/api/v1/heroes; conservo la anterior",
     "failed": [],
@@ -11009,6 +11017,806 @@
           "banRate": 0.027992,
           "heroId": 79
         }
+      },
+      "glory": {
+        "Masha": {
+          "winRate": 0.590503,
+          "pickRate": 0.006264,
+          "banRate": 0.634007,
+          "heroId": 88
+        },
+        "Argus": {
+          "winRate": 0.573029,
+          "pickRate": 0.005752,
+          "banRate": 0.007889,
+          "heroId": 45
+        },
+        "Marcel": {
+          "winRate": 0.566428,
+          "pickRate": 0.003464,
+          "banRate": 0.69091,
+          "heroId": 132
+        },
+        "Diggie": {
+          "winRate": 0.559356,
+          "pickRate": 0.002728,
+          "banRate": 0.059919,
+          "heroId": 48
+        },
+        "Khufra": {
+          "winRate": 0.553126,
+          "pickRate": 0.006057,
+          "banRate": 0.047983,
+          "heroId": 78
+        },
+        "Bruno": {
+          "winRate": 0.55084,
+          "pickRate": 0.010822,
+          "banRate": 0.008087,
+          "heroId": 12
+        },
+        "Floryn": {
+          "winRate": 0.539245,
+          "pickRate": 0.01227,
+          "banRate": 0.152908,
+          "heroId": 112
+        },
+        "Minotaur": {
+          "winRate": 0.537796,
+          "pickRate": 0.012947,
+          "banRate": 0.107842,
+          "heroId": 19
+        },
+        "Aulus": {
+          "winRate": 0.53549,
+          "pickRate": 0.005604,
+          "banRate": 0.099115,
+          "heroId": 108
+        },
+        "Valir": {
+          "winRate": 0.534047,
+          "pickRate": 0.013962,
+          "banRate": 0.054375,
+          "heroId": 57
+        },
+        "Rafaela": {
+          "winRate": 0.533981,
+          "pickRate": 0.007447,
+          "banRate": 0.077818,
+          "heroId": 14
+        },
+        "Irithel": {
+          "winRate": 0.53356,
+          "pickRate": 0.005141,
+          "banRate": 0.001256,
+          "heroId": 43
+        },
+        "Saber": {
+          "winRate": 0.533242,
+          "pickRate": 0.009108,
+          "banRate": 0.166253,
+          "heroId": 3
+        },
+        "Aldous": {
+          "winRate": 0.531928,
+          "pickRate": 0.004564,
+          "banRate": 0.004023,
+          "heroId": 64
+        },
+        "Xavier": {
+          "winRate": 0.529149,
+          "pickRate": 0.020476,
+          "banRate": 0.019948,
+          "heroId": 115
+        },
+        "Sun": {
+          "winRate": 0.527483,
+          "pickRate": 0.01468,
+          "banRate": 0.622094,
+          "heroId": 27
+        },
+        "Freya": {
+          "winRate": 0.527307,
+          "pickRate": 0.012665,
+          "banRate": 0.134865,
+          "heroId": 22
+        },
+        "Lolita": {
+          "winRate": 0.52727,
+          "pickRate": 0.000876,
+          "banRate": 0.00158,
+          "heroId": 20
+        },
+        "Obsidia": {
+          "winRate": 0.524284,
+          "pickRate": 0.022347,
+          "banRate": 0.668522,
+          "heroId": 130
+        },
+        "Fredrinn": {
+          "winRate": 0.524039,
+          "pickRate": 0.005778,
+          "banRate": 0.013283,
+          "heroId": 117
+        },
+        "Estes": {
+          "winRate": 0.524024,
+          "pickRate": 0.006045,
+          "banRate": 0.345862,
+          "heroId": 34
+        },
+        "Kalea": {
+          "winRate": 0.523528,
+          "pickRate": 0.008476,
+          "banRate": 0.146233,
+          "heroId": 128
+        },
+        "Carmilla": {
+          "winRate": 0.522762,
+          "pickRate": 0.015857,
+          "banRate": 0.365742,
+          "heroId": 92
+        },
+        "Minsitthar": {
+          "winRate": 0.521989,
+          "pickRate": 0.006093,
+          "banRate": 0.028412,
+          "heroId": 74
+        },
+        "Edith": {
+          "winRate": 0.520291,
+          "pickRate": 0.002466,
+          "banRate": 0.000743,
+          "heroId": 111
+        },
+        "Lunox": {
+          "winRate": 0.520034,
+          "pickRate": 0.008783,
+          "banRate": 0.019145,
+          "heroId": 68
+        },
+        "Gord": {
+          "winRate": 0.519389,
+          "pickRate": 0.004561,
+          "banRate": 0.001553,
+          "heroId": 23
+        },
+        "Barats": {
+          "winRate": 0.519011,
+          "pickRate": 0.006149,
+          "banRate": 0.023669,
+          "heroId": 99
+        },
+        "Ling": {
+          "winRate": 0.518235,
+          "pickRate": 0.009353,
+          "banRate": 0.007563,
+          "heroId": 84
+        },
+        "Melissa": {
+          "winRate": 0.517985,
+          "pickRate": 0.003918,
+          "banRate": 0.005162,
+          "heroId": 114
+        },
+        "Zhask": {
+          "winRate": 0.515716,
+          "pickRate": 0.002714,
+          "banRate": 0.00138,
+          "heroId": 50
+        },
+        "Benedetta": {
+          "winRate": 0.515374,
+          "pickRate": 0.005001,
+          "banRate": 0.003249,
+          "heroId": 97
+        },
+        "Bane": {
+          "winRate": 0.514923,
+          "pickRate": 0.004861,
+          "banRate": 0.001551,
+          "heroId": 11
+        },
+        "Hanabi": {
+          "winRate": 0.514659,
+          "pickRate": 0.017147,
+          "banRate": 0.017915,
+          "heroId": 60
+        },
+        "Dyrroth": {
+          "winRate": 0.513533,
+          "pickRate": 0.0113,
+          "banRate": 0.010496,
+          "heroId": 85
+        },
+        "Joy": {
+          "winRate": 0.512242,
+          "pickRate": 0.001959,
+          "banRate": 0.001697,
+          "heroId": 118
+        },
+        "Natan": {
+          "winRate": 0.512196,
+          "pickRate": 0.003871,
+          "banRate": 0.000842,
+          "heroId": 107
+        },
+        "Kadita": {
+          "winRate": 0.511776,
+          "pickRate": 0.008674,
+          "banRate": 0.018834,
+          "heroId": 75
+        },
+        "Yve": {
+          "winRate": 0.511745,
+          "pickRate": 0.000745,
+          "banRate": 0.000267,
+          "heroId": 101
+        },
+        "Guinevere": {
+          "winRate": 0.511298,
+          "pickRate": 0.011456,
+          "banRate": 0.014198,
+          "heroId": 80
+        },
+        "Moskov": {
+          "winRate": 0.510719,
+          "pickRate": 0.010981,
+          "banRate": 0.001651,
+          "heroId": 31
+        },
+        "Odette": {
+          "winRate": 0.510395,
+          "pickRate": 0.00417,
+          "banRate": 0.000859,
+          "heroId": 46
+        },
+        "Lukas": {
+          "winRate": 0.509778,
+          "pickRate": 0.007737,
+          "banRate": 0.200504,
+          "heroId": 127
+        },
+        "Cyclops": {
+          "winRate": 0.509063,
+          "pickRate": 0.007835,
+          "banRate": 0.005544,
+          "heroId": 33
+        },
+        "Popol and Kupa": {
+          "winRate": 0.508816,
+          "pickRate": 0.002278,
+          "banRate": 0.002867,
+          "heroId": 94
+        },
+        "Nolan": {
+          "winRate": 0.50705,
+          "pickRate": 0.02049,
+          "banRate": 0.461243,
+          "heroId": 122
+        },
+        "Faramis": {
+          "winRate": 0.507037,
+          "pickRate": 0.001186,
+          "banRate": 0.003664,
+          "heroId": 76
+        },
+        "Cecilion": {
+          "winRate": 0.506405,
+          "pickRate": 0.006997,
+          "banRate": 0.001146,
+          "heroId": 91
+        },
+        "Silvanna": {
+          "winRate": 0.506102,
+          "pickRate": 0.006755,
+          "banRate": 0.008474,
+          "heroId": 90
+        },
+        "Belerick": {
+          "winRate": 0.505731,
+          "pickRate": 0.016729,
+          "banRate": 0.571614,
+          "heroId": 70
+        },
+        "Kagura": {
+          "winRate": 0.505044,
+          "pickRate": 0.009761,
+          "banRate": 0.014915,
+          "heroId": 25
+        },
+        "Eudora": {
+          "winRate": 0.504651,
+          "pickRate": 0.016337,
+          "banRate": 0.317877,
+          "heroId": 15
+        },
+        "Gloo": {
+          "winRate": 0.504538,
+          "pickRate": 0.00751,
+          "banRate": 0.333809,
+          "heroId": 104
+        },
+        "Ixia": {
+          "winRate": 0.504138,
+          "pickRate": 0.007692,
+          "banRate": 0.005344,
+          "heroId": 121
+        },
+        "Beatrix": {
+          "winRate": 0.503388,
+          "pickRate": 0.00846,
+          "banRate": 0.004444,
+          "heroId": 105
+        },
+        "Natalia": {
+          "winRate": 0.503128,
+          "pickRate": 0.002478,
+          "banRate": 0.012776,
+          "heroId": 24
+        },
+        "Miya": {
+          "winRate": 0.50183,
+          "pickRate": 0.013946,
+          "banRate": 0.017239,
+          "heroId": 1
+        },
+        "Clint": {
+          "winRate": 0.5014,
+          "pickRate": 0.008841,
+          "banRate": 0.004108,
+          "heroId": 13
+        },
+        "Paquito": {
+          "winRate": 0.501325,
+          "pickRate": 0.013022,
+          "banRate": 0.090339,
+          "heroId": 103
+        },
+        "Alice": {
+          "winRate": 0.501134,
+          "pickRate": 0.008343,
+          "banRate": 0.078913,
+          "heroId": 4
+        },
+        "Leomord": {
+          "winRate": 0.5011,
+          "pickRate": 0.002728,
+          "banRate": 0.001922,
+          "heroId": 67
+        },
+        "Brody": {
+          "winRate": 0.500415,
+          "pickRate": 0.009916,
+          "banRate": 0.00988,
+          "heroId": 100
+        },
+        "Zetian": {
+          "winRate": 0.500379,
+          "pickRate": 0.018195,
+          "banRate": 0.034115,
+          "heroId": 129
+        },
+        "Yin": {
+          "winRate": 0.499196,
+          "pickRate": 0.003416,
+          "banRate": 0.005456,
+          "heroId": 113
+        },
+        "Terizla": {
+          "winRate": 0.499147,
+          "pickRate": 0.003229,
+          "banRate": 0.000789,
+          "heroId": 82
+        },
+        "Badang": {
+          "winRate": 0.498521,
+          "pickRate": 0.015107,
+          "banRate": 0.05846,
+          "heroId": 77
+        },
+        "Zhuxin": {
+          "winRate": 0.497737,
+          "pickRate": 0.00268,
+          "banRate": 0.00436,
+          "heroId": 125
+        },
+        "Karrie": {
+          "winRate": 0.497276,
+          "pickRate": 0.00641,
+          "banRate": 0.006499,
+          "heroId": 40
+        },
+        "Hirara": {
+          "winRate": 0.497247,
+          "pickRate": 0.007484,
+          "banRate": 0.838006,
+          "heroId": 133
+        },
+        "Akai": {
+          "winRate": 0.497233,
+          "pickRate": 0.003351,
+          "banRate": 0.00737,
+          "heroId": 9
+        },
+        "Kaja": {
+          "winRate": 0.49567,
+          "pickRate": 0.008371,
+          "banRate": 0.278011,
+          "heroId": 62
+        },
+        "Hanzo": {
+          "winRate": 0.495393,
+          "pickRate": 0.003762,
+          "banRate": 0.03099,
+          "heroId": 69
+        },
+        "Alucard": {
+          "winRate": 0.494832,
+          "pickRate": 0.003445,
+          "banRate": 0.001222,
+          "heroId": 7
+        },
+        "Sora": {
+          "winRate": 0.494828,
+          "pickRate": 0.008506,
+          "banRate": 0.033463,
+          "heroId": 131
+        },
+        "Angela": {
+          "winRate": 0.493398,
+          "pickRate": 0.018907,
+          "banRate": 0.114253,
+          "heroId": 55
+        },
+        "Vale": {
+          "winRate": 0.492919,
+          "pickRate": 0.003176,
+          "banRate": 0.000628,
+          "heroId": 66
+        },
+        "Khaleed": {
+          "winRate": 0.492842,
+          "pickRate": 0.001447,
+          "banRate": 0.000653,
+          "heroId": 98
+        },
+        "Karina": {
+          "winRate": 0.492413,
+          "pickRate": 0.008851,
+          "banRate": 0.068235,
+          "heroId": 8
+        },
+        "Julian": {
+          "winRate": 0.491623,
+          "pickRate": 0.005958,
+          "banRate": 0.003178,
+          "heroId": 116
+        },
+        "Ruby": {
+          "winRate": 0.491095,
+          "pickRate": 0.003738,
+          "banRate": 0.001574,
+          "heroId": 29
+        },
+        "Atlas": {
+          "winRate": 0.490541,
+          "pickRate": 0.009334,
+          "banRate": 0.069423,
+          "heroId": 93
+        },
+        "Uranus": {
+          "winRate": 0.490497,
+          "pickRate": 0.002867,
+          "banRate": 0.001471,
+          "heroId": 59
+        },
+        "Gusion": {
+          "winRate": 0.490383,
+          "pickRate": 0.011861,
+          "banRate": 0.019522,
+          "heroId": 56
+        },
+        "Aamon": {
+          "winRate": 0.490113,
+          "pickRate": 0.007368,
+          "banRate": 0.013689,
+          "heroId": 109
+        },
+        "Hilda": {
+          "winRate": 0.489151,
+          "pickRate": 0.004538,
+          "banRate": 0.051321,
+          "heroId": 35
+        },
+        "Suyou": {
+          "winRate": 0.488559,
+          "pickRate": 0.025509,
+          "banRate": 0.035292,
+          "heroId": 126
+        },
+        "X.Borg": {
+          "winRate": 0.48846,
+          "pickRate": 0.005282,
+          "banRate": 0.010174,
+          "heroId": 83
+        },
+        "Harith": {
+          "winRate": 0.488117,
+          "pickRate": 0.002186,
+          "banRate": 0.000482,
+          "heroId": 73
+        },
+        "Phoveus": {
+          "winRate": 0.487481,
+          "pickRate": 0.003055,
+          "banRate": 0.005085,
+          "heroId": 106
+        },
+        "Yu Zhong": {
+          "winRate": 0.487085,
+          "pickRate": 0.007854,
+          "banRate": 0.003307,
+          "heroId": 95
+        },
+        "Harley": {
+          "winRate": 0.486638,
+          "pickRate": 0.006436,
+          "banRate": 0.008699,
+          "heroId": 42
+        },
+        "Lesley": {
+          "winRate": 0.486605,
+          "pickRate": 0.021293,
+          "banRate": 0.065099,
+          "heroId": 53
+        },
+        "Vexana": {
+          "winRate": 0.48525,
+          "pickRate": 0.010145,
+          "banRate": 0.004036,
+          "heroId": 38
+        },
+        "Yi Sun-shin": {
+          "winRate": 0.484876,
+          "pickRate": 0.011124,
+          "banRate": 0.014039,
+          "heroId": 30
+        },
+        "Selena": {
+          "winRate": 0.48428,
+          "pickRate": 0.013252,
+          "banRate": 0.02962,
+          "heroId": 63
+        },
+        "Chip": {
+          "winRate": 0.484268,
+          "pickRate": 0.000556,
+          "banRate": 0.002196,
+          "heroId": 124
+        },
+        "Novaria": {
+          "winRate": 0.483438,
+          "pickRate": 0.011806,
+          "banRate": 0.021565,
+          "heroId": 119
+        },
+        "Thamuz": {
+          "winRate": 0.482548,
+          "pickRate": 0.005285,
+          "banRate": 0.004467,
+          "heroId": 72
+        },
+        "Aurora": {
+          "winRate": 0.482505,
+          "pickRate": 0.005408,
+          "banRate": 0.001351,
+          "heroId": 36
+        },
+        "Johnson": {
+          "winRate": 0.482344,
+          "pickRate": 0.005449,
+          "banRate": 0.008081,
+          "heroId": 32
+        },
+        "Layla": {
+          "winRate": 0.481922,
+          "pickRate": 0.009185,
+          "banRate": 0.005753,
+          "heroId": 18
+        },
+        "Cici": {
+          "winRate": 0.481792,
+          "pickRate": 0.00624,
+          "banRate": 0.006628,
+          "heroId": 123
+        },
+        "Hayabusa": {
+          "winRate": 0.480532,
+          "pickRate": 0.00777,
+          "banRate": 0.006202,
+          "heroId": 21
+        },
+        "Arlott": {
+          "winRate": 0.480338,
+          "pickRate": 0.006623,
+          "banRate": 0.011484,
+          "heroId": 120
+        },
+        "Claude": {
+          "winRate": 0.479946,
+          "pickRate": 0.009255,
+          "banRate": 0.001433,
+          "heroId": 65
+        },
+        "Alpha": {
+          "winRate": 0.479778,
+          "pickRate": 0.007489,
+          "banRate": 0.002092,
+          "heroId": 28
+        },
+        "Kimmy": {
+          "winRate": 0.479036,
+          "pickRate": 0.007998,
+          "banRate": 0.004704,
+          "heroId": 71
+        },
+        "Lylia": {
+          "winRate": 0.477413,
+          "pickRate": 0.005859,
+          "banRate": 0.002025,
+          "heroId": 86
+        },
+        "Jawhead": {
+          "winRate": 0.475994,
+          "pickRate": 0.002699,
+          "banRate": 0.001544,
+          "heroId": 54
+        },
+        "Martis": {
+          "winRate": 0.473737,
+          "pickRate": 0.004446,
+          "banRate": 0.002123,
+          "heroId": 58
+        },
+        "Wanwan": {
+          "winRate": 0.47212,
+          "pickRate": 0.001647,
+          "banRate": 0.000773,
+          "heroId": 89
+        },
+        "Lapu-Lapu": {
+          "winRate": 0.471133,
+          "pickRate": 0.003994,
+          "banRate": 0.001042,
+          "heroId": 37
+        },
+        "Hylos": {
+          "winRate": 0.470872,
+          "pickRate": 0.00249,
+          "banRate": 0.001078,
+          "heroId": 49
+        },
+        "Pharsa": {
+          "winRate": 0.470045,
+          "pickRate": 0.00229,
+          "banRate": 0.000468,
+          "heroId": 52
+        },
+        "Helcurt": {
+          "winRate": 0.467346,
+          "pickRate": 0.004682,
+          "banRate": 0.026289,
+          "heroId": 51
+        },
+        "Esmeralda": {
+          "winRate": 0.467333,
+          "pickRate": 0.008917,
+          "banRate": 0.01413,
+          "heroId": 81
+        },
+        "Roger": {
+          "winRate": 0.464065,
+          "pickRate": 0.002234,
+          "banRate": 0.000508,
+          "heroId": 39
+        },
+        "Chang'e": {
+          "winRate": 0.460835,
+          "pickRate": 0.004043,
+          "banRate": 0.000971,
+          "heroId": 61
+        },
+        "Grock": {
+          "winRate": 0.460187,
+          "pickRate": 0.003207,
+          "banRate": 0.005287,
+          "heroId": 44
+        },
+        "Luo Yi": {
+          "winRate": 0.459233,
+          "pickRate": 0.001349,
+          "banRate": 0.000374,
+          "heroId": 96
+        },
+        "Nana": {
+          "winRate": 0.453463,
+          "pickRate": 0.009195,
+          "banRate": 0.010145,
+          "heroId": 5
+        },
+        "Balmond": {
+          "winRate": 0.451756,
+          "pickRate": 0.003401,
+          "banRate": 0.001583,
+          "heroId": 2
+        },
+        "Tigreal": {
+          "winRate": 0.451099,
+          "pickRate": 0.017311,
+          "banRate": 0.056799,
+          "heroId": 6
+        },
+        "Zilong": {
+          "winRate": 0.450802,
+          "pickRate": 0.003304,
+          "banRate": 0.002515,
+          "heroId": 16
+        },
+        "Mathilda": {
+          "winRate": 0.44987,
+          "pickRate": 0.00172,
+          "banRate": 0.001947,
+          "heroId": 102
+        },
+        "Baxia": {
+          "winRate": 0.448307,
+          "pickRate": 0.000562,
+          "banRate": 0.000797,
+          "heroId": 87
+        },
+        "Chou": {
+          "winRate": 0.446263,
+          "pickRate": 0.010344,
+          "banRate": 0.021173,
+          "heroId": 26
+        },
+        "Valentina": {
+          "winRate": 0.445375,
+          "pickRate": 0.001704,
+          "banRate": 0.000982,
+          "heroId": 110
+        },
+        "Gatotkaca": {
+          "winRate": 0.441813,
+          "pickRate": 0.003213,
+          "banRate": 0.001164,
+          "heroId": 41
+        },
+        "Granger": {
+          "winRate": 0.438862,
+          "pickRate": 0.014112,
+          "banRate": 0.011289,
+          "heroId": 79
+        },
+        "Fanny": {
+          "winRate": 0.429692,
+          "pickRate": 0.00756,
+          "banRate": 0.017236,
+          "heroId": 17
+        },
+        "Lancelot": {
+          "winRate": 0.42143,
+          "pickRate": 0.004851,
+          "banRate": 0.001682,
+          "heroId": 47
+        },
+        "Franco": {
+          "winRate": 0.418899,
+          "pickRate": 0.007091,
+          "banRate": 0.01874,
+          "heroId": 10
+        }
       }
     }
   },
@@ -12534,7 +13342,7 @@
     "Karrie": {"gold":[{"objetos":[2008,2009,2006],"winRate":0.5616295044046286,"pickRate":0.1396137321486061,"emblema":"Fighter","hechizo":"Flicker","talentos":[112,721,132]},{"objetos":[2008,2009,2006],"winRate":0.5434586112284793,"pickRate":0.0472476621414749,"emblema":"Fighter","hechizo":"Purify","talentos":[111,721,132]},{"objetos":[2008,2009,2006],"winRate":0.5448268641088924,"pickRate":0.0844714541952576,"emblema":"Fighter","hechizo":"Flicker","talentos":[111,721,132]}]},
     "Roger": {"jungle":[{"objetos":[3005,2014,3012],"winRate":0.533271305496566,"pickRate":0.1201724101141577,"emblema":"Assassin","hechizo":"Retribution","talentos":[112,122,531]},{"objetos":[3005,3002,3003],"winRate":0.5431628094454335,"pickRate":0.0508200149365198,"emblema":"Assassin","hechizo":"Retribution","talentos":[112,122,531]},{"objetos":[3005,2014,3002],"winRate":0.5505229663687712,"pickRate":0.0560614531099968,"emblema":"Assassin","hechizo":"Retribution","talentos":[111,122,531]}]},
     "Vexana": {"mid":[{"objetos":[3105,3110,3101],"winRate":0.5484948865578253,"pickRate":0.0579415420611999,"emblema":"Mage","hechizo":"Flicker","talentos":[511,1221,131]},{"objetos":[3105,3110,3101],"winRate":0.5453833241592047,"pickRate":0.1118018742612023,"emblema":"Mage","hechizo":"Flicker","talentos":[511,121,131]},{"objetos":[3105,3110,3101],"winRate":0.5351936247356229,"pickRate":0.0241996612193666,"emblema":"Mage","hechizo":"Flicker","talentos":[511,1221,631]}]},
-    "Lapu-Lapu": {"exp":[{"objetos":[2013,2208,3204],"winRate":0.5655861289106672,"pickRate":0.0542451096002394,"emblema":"Fighter","hechizo":"Flicker","talentos":[111,721,731]},{"objetos":[2013,2208,3212],"winRate":0.5390024246622792,"pickRate":0.0454074143686077,"emblema":"Fighter","hechizo":"Flicker","talentos":[111,721,731]},{"objetos":[2013,3009,2208],"winRate":0.5480119979555053,"pickRate":0.0584665678671373,"emblema":"Fighter","hechizo":"Flicker","talentos":[111,721,731]}]},
+    "Lapu-Lapu": {"exp":[{"objetos":[2013,3009,2208],"winRate":0.5469215700219172,"pickRate":0.0604228462448674,"emblema":"Fighter","hechizo":"Flicker","talentos":[111,721,731]},{"objetos":[2013,2208,3212],"winRate":0.5390404929577465,"pickRate":0.0443777216024577,"emblema":"Fighter","hechizo":"Flicker","talentos":[111,721,731]},{"objetos":[2013,2208,3204],"winRate":0.5658552512243787,"pickRate":0.0538411926043902,"emblema":"Fighter","hechizo":"Flicker","talentos":[111,721,731]}]},
     "Aurora": {"mid":[{"objetos":[3105,3110,2112],"winRate":0.5324633174325222,"pickRate":0.0433309436470102,"emblema":"Mage","hechizo":"Flicker","talentos":[511,821,131]},{"objetos":[3108,3105,2112],"winRate":0.5435712905274201,"pickRate":0.0355381896294591,"emblema":"Mage","hechizo":"Flicker","talentos":[811,121,131]},{"objetos":[3105,3110,2112],"winRate":0.5361558843011702,"pickRate":0.0710992731516125,"emblema":"Mage","hechizo":"Flicker","talentos":[511,121,131]}]},
     "Hilda": {"roam":[{"objetos":[2212,3206,3204],"winRate":0.5682546007648908,"pickRate":0.1008232206831134,"emblema":"Tank","hechizo":"Revitalize","talentos":[811,121,331]},{"objetos":[2212,3206,3204],"winRate":0.5736484143192941,"pickRate":0.0508591833055039,"emblema":"Support","hechizo":"Revitalize","talentos":[111,121,331]},{"objetos":[2212,3206,3212],"winRate":0.5582083529490887,"pickRate":0.0364256289049332,"emblema":"Tank","hechizo":"Revitalize","talentos":[111,121,331]}],"exp":[{"objetos":[2212,3206,3204],"winRate":0.5804888004490025,"pickRate":0.0299320538254658,"emblema":"Support","hechizo":"Revitalize","talentos":[111,121,331]},{"objetos":[2212,3206,3204],"winRate":0.5762056660899654,"pickRate":0.0564950525593975,"emblema":"Tank","hechizo":"Revitalize","talentos":[811,121,331]},{"objetos":[2212,3206,3204],"winRate":0.5845615059098205,"pickRate":0.0209321256049714,"emblema":"Tank","hechizo":"Revitalize","talentos":[111,121,331]}]},
     "Estes": {"roam":[{"objetos":[3112,2106,3109],"winRate":0.5933805389125629,"pickRate":0.0488571406208827,"emblema":"Support","hechizo":"Purify","talentos":[611,321,831]},{"objetos":[3112,2106,3109],"winRate":0.6006272945393577,"pickRate":0.036100841914671,"emblema":"Support","hechizo":"Revitalize","talentos":[611,621,831]},{"objetos":[3112,2106,3109],"winRate":0.5860762389071031,"pickRate":0.0787014111919602,"emblema":"Support","hechizo":"Revitalize","talentos":[611,321,831]}]},
@@ -12801,7 +13609,7 @@
     "Karrie": {"gold":0.4981},
     "Roger": {"jungle":0.4827},
     "Vexana": {"mid":0.486},
-    "Lapu-Lapu": {"exp":0.4716},
+    "Lapu-Lapu": {"exp":0.4715},
     "Aurora": {"mid":0.4864},
     "Hilda": {"roam":0.4914,"exp":0.4884},
     "Estes": {"roam":0.52},
@@ -12936,7 +13744,7 @@
     "Karrie": {"gold":[0.4316,0.4785,0.5112,0.5334,0.5296,0.5242]},
     "Roger": {"jungle":[0.4423,0.4831,0.4928,0.4977,0.492,0.4953]},
     "Vexana": {"mid":[0.5252,0.4979,0.4846,0.4706,0.465,0.4661]},
-    "Lapu-Lapu": {"exp":[0.505,0.483,0.4679,0.456,0.4494,0.4565]},
+    "Lapu-Lapu": {"exp":[0.5052,0.4827,0.4681,0.4558,0.4492,0.4559]},
     "Aurora": {"mid":[0.5015,0.4911,0.4858,0.4783,0.4755,0.481]},
     "Hilda": {"roam":[0.4464,0.4726,0.4943,0.5081,0.5124,0.5198],"exp":[0.4376,0.4794,0.5029,0.5024,0.5061,0.5024]},
     "Estes": {"roam":[0.5823,0.5327,0.5064,0.4789,0.4794,0.4643]},
