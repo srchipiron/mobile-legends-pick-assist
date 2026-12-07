@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-06T23:30:40.612Z",
+  "generatedAt": "2026-12-07T17:08:01.979Z",
   "rank": "glory",
   "relaciones": {
     "rango": "mythic",
     "pedido": "glory",
     "coherencia": {
-      "counters": 0.8178001150729308,
-      "synergies": 0.7407972718384368
+      "counters": 0.8182408984434785,
+      "synergies": 0.7424251299613046
     },
     "ultima": {
       "rango": "mythic",
       "coherencia": {
-        "counters": 0.8178001150729308,
-        "synergies": 0.7407972718384368
+        "counters": 0.8182408984434785,
+        "synergies": 0.7424251299613046
       },
-      "fecha": "2026-12-06T23:30:40.579Z"
+      "fecha": "2026-12-07T17:08:01.955Z"
     },
     "motivo": "los cruces y parejas de glory no se parecen a los de mythic (r=0.74): pocas partidas en glory, normal unos días después de un reinicio de temporada",
-    "descargada": "2026-12-06T23:30:40.612Z"
+    "descargada": "2026-12-07T17:08:01.979Z"
   },
   "ranks": [
     "epic",
@@ -90,7 +90,7 @@
         "Finisher"
       ],
       "kitTexto": "3fbab5f2",
-      "kitCifras": "d678d97a"
+      "kitCifras": "3e96a462"
     },
     {
       "name": "Marcel",
@@ -119,7 +119,7 @@
         "Support"
       ],
       "kitTexto": "d2193a9f",
-      "kitCifras": "a6aa5868"
+      "kitCifras": "bf4199e6"
     },
     {
       "name": "Sora",
@@ -154,7 +154,7 @@
         "Burst"
       ],
       "kitTexto": "54b1c08e",
-      "kitCifras": "593492ef"
+      "kitCifras": "557e876b"
     },
     {
       "name": "Obsidia",
@@ -183,7 +183,7 @@
         "Damage"
       ],
       "kitTexto": "c521cf24",
-      "kitCifras": "d25a89aa"
+      "kitCifras": "f7925b56"
     },
     {
       "name": "Zetian",
@@ -213,7 +213,7 @@
         "Crowd Control"
       ],
       "kitTexto": "fdbd6406",
-      "kitCifras": "096bcb25"
+      "kitCifras": "16fa918a"
     },
     {
       "name": "Kalea",
@@ -248,7 +248,7 @@
         "Regen"
       ],
       "kitTexto": "c1eb025b",
-      "kitCifras": "31c06c54"
+      "kitCifras": "d5ab7be7"
     },
     {
       "name": "Lukas",
@@ -278,7 +278,7 @@
         "Damage"
       ],
       "kitTexto": "d8819b6a",
-      "kitCifras": "cd4f8eeb"
+      "kitCifras": "e679db93"
     },
     {
       "name": "Suyou",
@@ -307,7 +307,7 @@
         "Burst"
       ],
       "kitTexto": "498ab474",
-      "kitCifras": "79b4ff5e"
+      "kitCifras": "acdcbdf5"
     },
     {
       "name": "Zhuxin",
@@ -336,7 +336,7 @@
         "Crowd Control"
       ],
       "kitTexto": "13e02491",
-      "kitCifras": "6fc429c8"
+      "kitCifras": "b80947fb"
     },
     {
       "name": "Chip",
@@ -366,7 +366,7 @@
         "Crowd Control"
       ],
       "kitTexto": "2112a6d1",
-      "kitCifras": "3ae0424d"
+      "kitCifras": "2182edbf"
     },
     {
       "name": "Cici",
@@ -395,7 +395,7 @@
         "Regen"
       ],
       "kitTexto": "19bf3757",
-      "kitCifras": "abaa4b3e"
+      "kitCifras": "bc46a6cd"
     },
     {
       "name": "Nolan",
@@ -416,7 +416,7 @@
         "Burst"
       ],
       "kitTexto": "ee3d0663",
-      "kitCifras": "260d959c",
+      "kitCifras": "f5a10b3f",
       "habilidades": []
     },
     {
@@ -445,8 +445,8 @@
         "Finisher",
         "Damage"
       ],
-      "kitTexto": "ad4c89ff",
-      "kitCifras": "2f9b0c44"
+      "kitTexto": "731880dd",
+      "kitCifras": "9dd3934b"
     },
     {
       "name": "Arlott",
@@ -483,7 +483,7 @@
         "Burst"
       ],
       "kitTexto": "78bc4b52",
-      "kitCifras": "3683263b"
+      "kitCifras": "78053013"
     },
     {
       "name": "Novaria",
@@ -504,7 +504,7 @@
         "Poke"
       ],
       "kitTexto": "0a93698f",
-      "kitCifras": "58bc7243",
+      "kitCifras": "3425ab06",
       "habilidades": []
     },
     {
@@ -535,7 +535,7 @@
         "Damage"
       ],
       "kitTexto": "ba091d66",
-      "kitCifras": "fde4de8a"
+      "kitCifras": "a63cbce4"
     },
     {
       "name": "Fredrinn",
@@ -571,7 +571,7 @@
         "Chase"
       ],
       "kitTexto": "15a04260",
-      "kitCifras": "81c2408f"
+      "kitCifras": "53c4ced8"
     },
     {
       "name": "Julian",
@@ -607,7 +607,7 @@
         "Magic Damage"
       ],
       "kitTexto": "43dc3d52",
-      "kitCifras": "12257b0e"
+      "kitCifras": "cee39d20"
     },
     {
       "name": "Xavier",
@@ -628,7 +628,7 @@
         "Burst"
       ],
       "kitTexto": "8a03b576",
-      "kitCifras": "29150934",
+      "kitCifras": "c1c0d6b5",
       "habilidades": []
     },
     {
@@ -650,7 +650,7 @@
         "Damage"
       ],
       "kitTexto": "9d2e5c8a",
-      "kitCifras": "5897c198",
+      "kitCifras": "a2acfe74",
       "habilidades": []
     },
     {
@@ -687,7 +687,7 @@
         "Control"
       ],
       "kitTexto": "0b22aafb",
-      "kitCifras": "504a53fa"
+      "kitCifras": "36b97c15"
     },
     {
       "name": "Floryn",
@@ -716,7 +716,7 @@
         "Guard"
       ],
       "kitTexto": "319e3f25",
-      "kitCifras": "5c694c6e"
+      "kitCifras": "542c53af"
     },
     {
       "name": "Edith",
@@ -758,7 +758,7 @@
         "Burst"
       ],
       "kitTexto": "b6959e02",
-      "kitCifras": "1839b354"
+      "kitCifras": "2de8f5cf"
     },
     {
       "name": "Valentina",
@@ -787,7 +787,7 @@
         "Finisher"
       ],
       "kitTexto": "d3950ea4",
-      "kitCifras": "d3b3d8b8"
+      "kitCifras": "88026153"
     },
     {
       "name": "Aamon",
@@ -808,7 +808,7 @@
         "Magic Damage"
       ],
       "kitTexto": "cad5b97a",
-      "kitCifras": "49c2f513",
+      "kitCifras": "99a0472f",
       "habilidades": []
     },
     {
@@ -839,7 +839,7 @@
         "Charge"
       ],
       "kitTexto": "6ca69ea3",
-      "kitCifras": "24c32f87"
+      "kitCifras": "6511b2e6"
     },
     {
       "name": "Natan",
@@ -868,7 +868,7 @@
         "Magic Damage"
       ],
       "kitTexto": "865c2a8d",
-      "kitCifras": "a025506e"
+      "kitCifras": "8b432e78"
     },
     {
       "name": "Phoveus",
@@ -898,7 +898,7 @@
         "Damage"
       ],
       "kitTexto": "7e0b7f49",
-      "kitCifras": "39386251"
+      "kitCifras": "fa9fc2dd"
     },
     {
       "name": "Beatrix",
@@ -919,7 +919,7 @@
         "Damage"
       ],
       "kitTexto": "97bbde5f",
-      "kitCifras": "67ec6ab8",
+      "kitCifras": "a3503c4a",
       "habilidades": []
     },
     {
@@ -958,7 +958,7 @@
         "Control"
       ],
       "kitTexto": "77c6d69d",
-      "kitCifras": "f11b3a7a"
+      "kitCifras": "9d938a00"
     },
     {
       "name": "Paquito",
@@ -988,7 +988,7 @@
         "Damage"
       ],
       "kitTexto": "6380f6fd",
-      "kitCifras": "e80518c2"
+      "kitCifras": "c0f526e0"
     },
     {
       "name": "Mathilda",
@@ -1009,7 +1009,7 @@
         "Guard"
       ],
       "kitTexto": "d763bcc9",
-      "kitCifras": "f40909aa",
+      "kitCifras": "b2ad707f",
       "habilidades": []
     },
     {
@@ -1039,7 +1039,7 @@
         "Burst"
       ],
       "kitTexto": "780c982f",
-      "kitCifras": "aa2f36cf"
+      "kitCifras": "9167ad13"
     },
     {
       "name": "Brody",
@@ -1068,7 +1068,7 @@
         "Finisher"
       ],
       "kitTexto": "57d1211f",
-      "kitCifras": "25b4f5fe"
+      "kitCifras": "2dcefb2b"
     },
     {
       "name": "Barats",
@@ -1104,7 +1104,7 @@
         "Crowd Control"
       ],
       "kitTexto": "3901eed9",
-      "kitCifras": "0b33e766"
+      "kitCifras": "fed219ce"
     },
     {
       "name": "Khaleed",
@@ -1134,7 +1134,7 @@
         "Regen"
       ],
       "kitTexto": "2cecd43e",
-      "kitCifras": "858a47bc"
+      "kitCifras": "2c4b5b6c"
     },
     {
       "name": "Benedetta",
@@ -1155,7 +1155,7 @@
         "Burst"
       ],
       "kitTexto": "bb0e8043",
-      "kitCifras": "cbc6b3ad",
+      "kitCifras": "eacc17d2",
       "habilidades": []
     },
     {
@@ -1177,7 +1177,7 @@
         "Crowd Control"
       ],
       "kitTexto": "879f8907",
-      "kitCifras": "f3f3e4a7",
+      "kitCifras": "5bb70e84",
       "habilidades": []
     },
     {
@@ -1207,7 +1207,7 @@
         "Damage"
       ],
       "kitTexto": "51eda9ce",
-      "kitCifras": "c63f047b"
+      "kitCifras": "6641a443"
     },
     {
       "name": "Popol and Kupa",
@@ -1243,7 +1243,7 @@
         "Burst"
       ],
       "kitTexto": "16a75051",
-      "kitCifras": "34ef7a3e"
+      "kitCifras": "67a8ac56"
     },
     {
       "name": "Atlas",
@@ -1279,7 +1279,7 @@
         "Initiator"
       ],
       "kitTexto": "dd8c9323",
-      "kitCifras": "957bbb26"
+      "kitCifras": "d419d963"
     },
     {
       "name": "Carmilla",
@@ -1314,7 +1314,7 @@
         "Damage"
       ],
       "kitTexto": "c3070d5d",
-      "kitCifras": "0d1ebb45"
+      "kitCifras": "0c18e975"
     },
     {
       "name": "Cecilion",
@@ -1344,7 +1344,7 @@
         "Burst"
       ],
       "kitTexto": "aad96fac",
-      "kitCifras": "e0fb474d"
+      "kitCifras": "1cc38c51"
     },
     {
       "name": "Silvanna",
@@ -1380,7 +1380,7 @@
         "Magic Damage"
       ],
       "kitTexto": "931c18c3",
-      "kitCifras": "ecfbf885"
+      "kitCifras": "5d6ad925"
     },
     {
       "name": "Wanwan",
@@ -1417,7 +1417,7 @@
         "Burst"
       ],
       "kitTexto": "7e16a54e",
-      "kitCifras": "998f005d"
+      "kitCifras": "b5c5789b"
     },
     {
       "name": "Masha",
@@ -1446,7 +1446,7 @@
         "Damage"
       ],
       "kitTexto": "81450747",
-      "kitCifras": "24f39d9f"
+      "kitCifras": "53a6e709"
     },
     {
       "name": "Baxia",
@@ -1476,7 +1476,7 @@
         "Damage"
       ],
       "kitTexto": "5129cfd3",
-      "kitCifras": "9440ec75"
+      "kitCifras": "579d0a03"
     },
     {
       "name": "Lylia",
@@ -1497,7 +1497,7 @@
         "Damage"
       ],
       "kitTexto": "18f80c12",
-      "kitCifras": "fdd2cccf",
+      "kitCifras": "240ab0ac",
       "habilidades": []
     },
     {
@@ -1520,7 +1520,7 @@
         "Burst"
       ],
       "kitTexto": "e31a1877",
-      "kitCifras": "56e505c6",
+      "kitCifras": "4f21939a",
       "habilidades": []
     },
     {
@@ -1550,7 +1550,7 @@
         "Burst"
       ],
       "kitTexto": "2834541d",
-      "kitCifras": "34f8e9cc"
+      "kitCifras": "7feb4b05"
     },
     {
       "name": "X.Borg",
@@ -1585,7 +1585,7 @@
         "Burst"
       ],
       "kitTexto": "d2248b22",
-      "kitCifras": "ea9c9d17"
+      "kitCifras": "c9b3d738"
     },
     {
       "name": "Terizla",
@@ -1615,7 +1615,7 @@
         "Crowd Control"
       ],
       "kitTexto": "6b7668bc",
-      "kitCifras": "3e0017c2"
+      "kitCifras": "27c2ef14"
     },
     {
       "name": "Esmeralda",
@@ -1636,7 +1636,7 @@
         "Mixed Damage"
       ],
       "kitTexto": "28de55bf",
-      "kitCifras": "f2e07e93",
+      "kitCifras": "ea607fd8",
       "habilidades": []
     },
     {
@@ -1672,7 +1672,7 @@
         "Magic Damage"
       ],
       "kitTexto": "9c6e2226",
-      "kitCifras": "9c16797a"
+      "kitCifras": "2f175e39"
     },
     {
       "name": "Granger",
@@ -1693,7 +1693,7 @@
         "Finisher"
       ],
       "kitTexto": "5f378d4b",
-      "kitCifras": "3b28b1f9",
+      "kitCifras": "8b1c6663",
       "habilidades": []
     },
     {
@@ -1730,7 +1730,7 @@
         "Crowd Control"
       ],
       "kitTexto": "7123a52f",
-      "kitCifras": "77d70a96"
+      "kitCifras": "0424c013"
     },
     {
       "name": "Badang",
@@ -1760,7 +1760,7 @@
         "Burst"
       ],
       "kitTexto": "a149ef31",
-      "kitCifras": "a62eb1a7"
+      "kitCifras": "36389e75"
     },
     {
       "name": "Faramis",
@@ -1797,7 +1797,7 @@
         "Charge"
       ],
       "kitTexto": "4952c1bb",
-      "kitCifras": "d6c7eb3c"
+      "kitCifras": "e2a1e2c2"
     },
     {
       "name": "Kadita",
@@ -1833,7 +1833,7 @@
         "Charge"
       ],
       "kitTexto": "f3b4b532",
-      "kitCifras": "f5ea252c"
+      "kitCifras": "18bcc244"
     },
     {
       "name": "Minsitthar",
@@ -1868,7 +1868,7 @@
         "Crowd Control"
       ],
       "kitTexto": "37949d6c",
-      "kitCifras": "f60c5383"
+      "kitCifras": "28724482"
     },
     {
       "name": "Harith",
@@ -1889,7 +1889,7 @@
         "Damage"
       ],
       "kitTexto": "a883affa",
-      "kitCifras": "c6f4ce0b",
+      "kitCifras": "1d68cbda",
       "habilidades": []
     },
     {
@@ -1912,7 +1912,7 @@
         "Damage"
       ],
       "kitTexto": "a9f03c5c",
-      "kitCifras": "e750877d",
+      "kitCifras": "8764c2ac",
       "habilidades": []
     },
     {
@@ -1950,7 +1950,7 @@
         "Magic Damage"
       ],
       "kitTexto": "d5622c4b",
-      "kitCifras": "28b862f0"
+      "kitCifras": "67e9beee"
     },
     {
       "name": "Belerick",
@@ -1987,7 +1987,7 @@
         "Regen"
       ],
       "kitTexto": "ea20b56c",
-      "kitCifras": "7ba29201"
+      "kitCifras": "d2f56c53"
     },
     {
       "name": "Hanzo",
@@ -2017,7 +2017,7 @@
         "Burst"
       ],
       "kitTexto": "93a85122",
-      "kitCifras": "2b16a3be"
+      "kitCifras": "dac9a961"
     },
     {
       "name": "Lunox",
@@ -2053,7 +2053,7 @@
         "Damage"
       ],
       "kitTexto": "c4362bde",
-      "kitCifras": "dbbb470e"
+      "kitCifras": "53a4ac37"
     },
     {
       "name": "Leomord",
@@ -2082,7 +2082,7 @@
         "Burst"
       ],
       "kitTexto": "9ef26069",
-      "kitCifras": "61ac7f95"
+      "kitCifras": "ec5bfe73"
     },
     {
       "name": "Vale",
@@ -2119,7 +2119,7 @@
         "Crowd Control"
       ],
       "kitTexto": "f95b289b",
-      "kitCifras": "e60a6465"
+      "kitCifras": "02c0c286"
     },
     {
       "name": "Claude",
@@ -2140,7 +2140,7 @@
         "Chase"
       ],
       "kitTexto": "32ad31d7",
-      "kitCifras": "ff9e5d32",
+      "kitCifras": "3715c1e5",
       "habilidades": []
     },
     {
@@ -2170,7 +2170,7 @@
         "Support"
       ],
       "kitTexto": "b91f6729",
-      "kitCifras": "7282b807"
+      "kitCifras": "405ce328"
     },
     {
       "name": "Selena",
@@ -2199,7 +2199,7 @@
         "Finisher"
       ],
       "kitTexto": "162394c4",
-      "kitCifras": "67b194d6"
+      "kitCifras": "ff1cdef6"
     },
     {
       "name": "Kaja",
@@ -2234,7 +2234,7 @@
         "Charge"
       ],
       "kitTexto": "ce05c4c4",
-      "kitCifras": "07ff13ee"
+      "kitCifras": "4d896ea7"
     },
     {
       "name": "Chang'e",
@@ -2255,7 +2255,7 @@
         "Burst"
       ],
       "kitTexto": "c6aeb327",
-      "kitCifras": "b4fc8d3b",
+      "kitCifras": "d0357e1f",
       "habilidades": []
     },
     {
@@ -2286,7 +2286,7 @@
         "Damage"
       ],
       "kitTexto": "0623c286",
-      "kitCifras": "518674e7"
+      "kitCifras": "4b776e20"
     },
     {
       "name": "Uranus",
@@ -2306,7 +2306,7 @@
         "Regen"
       ],
       "kitTexto": "51efc8e4",
-      "kitCifras": "ec4aef80",
+      "kitCifras": "2f605aa8",
       "habilidades": []
     },
     {
@@ -2338,7 +2338,7 @@
         "Charge"
       ],
       "kitTexto": "84bd7109",
-      "kitCifras": "631ae1e6"
+      "kitCifras": "a8b393c0"
     },
     {
       "name": "Valir",
@@ -2374,7 +2374,7 @@
         "Guard"
       ],
       "kitTexto": "e25b3713",
-      "kitCifras": "025cbeb0"
+      "kitCifras": "0a7ba8e0"
     },
     {
       "name": "Gusion",
@@ -2396,7 +2396,7 @@
         "Magic Damage"
       ],
       "kitTexto": "3ee75e2f",
-      "kitCifras": "1f74ce6a",
+      "kitCifras": "ab038e0d",
       "habilidades": []
     },
     {
@@ -2426,7 +2426,7 @@
         "Support"
       ],
       "kitTexto": "7f9890a6",
-      "kitCifras": "3167add4"
+      "kitCifras": "bc6a2f51"
     },
     {
       "name": "Jawhead",
@@ -2462,7 +2462,7 @@
         "Burst"
       ],
       "kitTexto": "a93c1fbc",
-      "kitCifras": "882ea5e6"
+      "kitCifras": "05413d5c"
     },
     {
       "name": "Lesley",
@@ -2491,7 +2491,7 @@
         "Burst"
       ],
       "kitTexto": "31e8617c",
-      "kitCifras": "622a778d"
+      "kitCifras": "854e177c"
     },
     {
       "name": "Pharsa",
@@ -2520,7 +2520,7 @@
         "Poke"
       ],
       "kitTexto": "1264119a",
-      "kitCifras": "d41f57f1"
+      "kitCifras": "33dfb042"
     },
     {
       "name": "Helcurt",
@@ -2550,7 +2550,7 @@
         "Burst"
       ],
       "kitTexto": "5dca8511",
-      "kitCifras": "79755d2b"
+      "kitCifras": "c476d80e"
     },
     {
       "name": "Zhask",
@@ -2580,7 +2580,7 @@
         "Damage"
       ],
       "kitTexto": "2b0dda1e",
-      "kitCifras": "cf42990c"
+      "kitCifras": "9b0cea22"
     },
     {
       "name": "Hylos",
@@ -2645,7 +2645,7 @@
         "Poke"
       ],
       "kitTexto": "746b1076",
-      "kitCifras": "2f9c6279"
+      "kitCifras": "91a9f1d2"
     },
     {
       "name": "Lancelot",
@@ -2666,7 +2666,7 @@
         "Burst"
       ],
       "kitTexto": "bc85030d",
-      "kitCifras": "c4da42d8",
+      "kitCifras": "d1204fa5",
       "habilidades": []
     },
     {
@@ -2696,7 +2696,7 @@
         "Poke"
       ],
       "kitTexto": "a2eebf7f",
-      "kitCifras": "b10fdcb6"
+      "kitCifras": "fe36bda2"
     },
     {
       "name": "Argus",
@@ -2731,7 +2731,7 @@
         "Burst"
       ],
       "kitTexto": "07517eb6",
-      "kitCifras": "c2c55c9b"
+      "kitCifras": "8fbe5146"
     },
     {
       "name": "Grock",
@@ -2768,7 +2768,7 @@
         "Initiator"
       ],
       "kitTexto": "8d01c44b",
-      "kitCifras": "8d887678"
+      "kitCifras": "439a4d92"
     },
     {
       "name": "Irithel",
@@ -2789,7 +2789,7 @@
         "Burst"
       ],
       "kitTexto": "f57420ad",
-      "kitCifras": "d1843086",
+      "kitCifras": "e6f7fc02",
       "habilidades": []
     },
     {
@@ -2812,7 +2812,7 @@
         "Poke"
       ],
       "kitTexto": "f641ad39",
-      "kitCifras": "6fabb8fb",
+      "kitCifras": "81ade1b0",
       "habilidades": []
     },
     {
@@ -2849,7 +2849,7 @@
         "Burst"
       ],
       "kitTexto": "bbf83c8f",
-      "kitCifras": "e973f78f"
+      "kitCifras": "6b370df7"
     },
     {
       "name": "Karrie",
@@ -2870,7 +2870,7 @@
         "Damage"
       ],
       "kitTexto": "12f846ee",
-      "kitCifras": "5998fa8f",
+      "kitCifras": "6100e505",
       "habilidades": []
     },
     {
@@ -2892,7 +2892,7 @@
         "Burst"
       ],
       "kitTexto": "627af010",
-      "kitCifras": "8c0ee56e",
+      "kitCifras": "dd98677e",
       "habilidades": []
     },
     {
@@ -2923,7 +2923,7 @@
         "Control"
       ],
       "kitTexto": "5bef0c10",
-      "kitCifras": "677dc6a2"
+      "kitCifras": "2608348e"
     },
     {
       "name": "Lapu-Lapu",
@@ -2953,7 +2953,7 @@
         "Burst"
       ],
       "kitTexto": "b1d4d2c5",
-      "kitCifras": "d4bf9e26"
+      "kitCifras": "eb262c1a"
     },
     {
       "name": "Aurora",
@@ -2990,7 +2990,7 @@
         "Poke"
       ],
       "kitTexto": "5c474bd7",
-      "kitCifras": "a5bc00d7"
+      "kitCifras": "ee7692e1"
     },
     {
       "name": "Hilda",
@@ -3026,7 +3026,7 @@
         "Regen"
       ],
       "kitTexto": "a73899eb",
-      "kitCifras": "c488e0b5"
+      "kitCifras": "d7dd32ed"
     },
     {
       "name": "Estes",
@@ -3047,7 +3047,7 @@
         "Guard"
       ],
       "kitTexto": "94cb6167",
-      "kitCifras": "87cea136",
+      "kitCifras": "a9092b29",
       "habilidades": []
     },
     {
@@ -3077,7 +3077,7 @@
         "Control"
       ],
       "kitTexto": "1903105a",
-      "kitCifras": "c78453d8"
+      "kitCifras": "11b81cd3"
     },
     {
       "name": "Johnson",
@@ -3113,7 +3113,7 @@
         "Crowd Control"
       ],
       "kitTexto": "42242a7f",
-      "kitCifras": "bd6b2b84"
+      "kitCifras": "f764a264"
     },
     {
       "name": "Moskov",
@@ -3142,7 +3142,7 @@
         "Chase"
       ],
       "kitTexto": "04ec42c8",
-      "kitCifras": "5d2530a5"
+      "kitCifras": "912bb6b5"
     },
     {
       "name": "Yi Sun-shin",
@@ -3171,7 +3171,7 @@
         "Chase"
       ],
       "kitTexto": "50e5829f",
-      "kitCifras": "c8813030"
+      "kitCifras": "35cf7981"
     },
     {
       "name": "Ruby",
@@ -3208,7 +3208,7 @@
         "Regen"
       ],
       "kitTexto": "d3643e08",
-      "kitCifras": "a25814f4"
+      "kitCifras": "fda753e8"
     },
     {
       "name": "Alpha",
@@ -3238,7 +3238,7 @@
         "Damage"
       ],
       "kitTexto": "a14bd096",
-      "kitCifras": "3099584c"
+      "kitCifras": "5dafbd51"
     },
     {
       "name": "Sun",
@@ -3260,7 +3260,7 @@
         "Damage"
       ],
       "kitTexto": "99b235bf",
-      "kitCifras": "21d5b896",
+      "kitCifras": "397eba79",
       "habilidades": []
     },
     {
@@ -3291,7 +3291,7 @@
         "Control"
       ],
       "kitTexto": "46b33722",
-      "kitCifras": "3e746e32"
+      "kitCifras": "ce082d86"
     },
     {
       "name": "Kagura",
@@ -3326,7 +3326,7 @@
         "Finisher"
       ],
       "kitTexto": "d2df21ca",
-      "kitCifras": "5021bad7"
+      "kitCifras": "f1d7981b"
     },
     {
       "name": "Natalia",
@@ -3348,7 +3348,7 @@
         "Finisher"
       ],
       "kitTexto": "e55fea7d",
-      "kitCifras": "17c6f671",
+      "kitCifras": "8b8aa333",
       "habilidades": []
     },
     {
@@ -3378,7 +3378,7 @@
         "Burst"
       ],
       "kitTexto": "f07249a4",
-      "kitCifras": "39ade10a"
+      "kitCifras": "3ef8b722"
     },
     {
       "name": "Freya",
@@ -3408,7 +3408,7 @@
         "Damage"
       ],
       "kitTexto": "be444ef3",
-      "kitCifras": "6f6f1f1a"
+      "kitCifras": "976a4cc8"
     },
     {
       "name": "Hayabusa",
@@ -3429,7 +3429,7 @@
         "Burst"
       ],
       "kitTexto": "309ff0d8",
-      "kitCifras": "50f36676",
+      "kitCifras": "cbef15e3",
       "habilidades": []
     },
     {
@@ -3466,7 +3466,7 @@
         "Crowd Control"
       ],
       "kitTexto": "fff5f318",
-      "kitCifras": "060c55dc"
+      "kitCifras": "e20644b5"
     },
     {
       "name": "Minotaur",
@@ -3501,7 +3501,7 @@
         "Crowd Control"
       ],
       "kitTexto": "a7c33f4a",
-      "kitCifras": "62e64fb4"
+      "kitCifras": "a02ca0b4"
     },
     {
       "name": "Layla",
@@ -3531,7 +3531,7 @@
         "Damage"
       ],
       "kitTexto": "70e1aeff",
-      "kitCifras": "aadb2769"
+      "kitCifras": "767a6ec7"
     },
     {
       "name": "Fanny",
@@ -3552,7 +3552,7 @@
         "Finisher"
       ],
       "kitTexto": "31352174",
-      "kitCifras": "7d776533",
+      "kitCifras": "c0e9e17d",
       "habilidades": []
     },
     {
@@ -3582,7 +3582,7 @@
         "Damage"
       ],
       "kitTexto": "0bea851e",
-      "kitCifras": "3a31f7ac"
+      "kitCifras": "eb836407"
     },
     {
       "name": "Eudora",
@@ -3611,7 +3611,7 @@
         "Burst"
       ],
       "kitTexto": "5cf4ed81",
-      "kitCifras": "4f58e0f5"
+      "kitCifras": "9f2aa3aa"
     },
     {
       "name": "Rafaela",
@@ -3641,7 +3641,7 @@
         "Guard"
       ],
       "kitTexto": "8899e9cc",
-      "kitCifras": "8ae12f78"
+      "kitCifras": "62b08138"
     },
     {
       "name": "Clint",
@@ -3670,7 +3670,7 @@
         "Burst"
       ],
       "kitTexto": "44d0ae48",
-      "kitCifras": "459aee7a"
+      "kitCifras": "8c7ee81f"
     },
     {
       "name": "Bruno",
@@ -3699,7 +3699,7 @@
         "Burst"
       ],
       "kitTexto": "a2227823",
-      "kitCifras": "0a62fa87"
+      "kitCifras": "285dcd5c"
     },
     {
       "name": "Bane",
@@ -3729,7 +3729,7 @@
         "Burst"
       ],
       "kitTexto": "c3af1c88",
-      "kitCifras": "3d7e0b5d"
+      "kitCifras": "7e79421d"
     },
     {
       "name": "Franco",
@@ -3764,7 +3764,7 @@
         "Control"
       ],
       "kitTexto": "d24c4e10",
-      "kitCifras": "2b44a4f8"
+      "kitCifras": "052a8cfa"
     },
     {
       "name": "Akai",
@@ -3801,7 +3801,7 @@
         "Crowd Control"
       ],
       "kitTexto": "0fbcb545",
-      "kitCifras": "cc442595"
+      "kitCifras": "12bfa600"
     },
     {
       "name": "Karina",
@@ -3822,7 +3822,7 @@
         "Magic Damage"
       ],
       "kitTexto": "4bf4e324",
-      "kitCifras": "7f7b2fd3",
+      "kitCifras": "e03ed525",
       "habilidades": []
     },
     {
@@ -3844,7 +3844,7 @@
         "Damage"
       ],
       "kitTexto": "66782bbf",
-      "kitCifras": "2c407699",
+      "kitCifras": "4ef299d9",
       "habilidades": []
     },
     {
@@ -3880,7 +3880,7 @@
         "Crowd Control"
       ],
       "kitTexto": "bbd75fe6",
-      "kitCifras": "0e202032"
+      "kitCifras": "afbd0936"
     },
     {
       "name": "Nana",
@@ -3915,7 +3915,7 @@
         "Burst"
       ],
       "kitTexto": "2e8f2e3a",
-      "kitCifras": "f48a760c"
+      "kitCifras": "b7ec0213"
     },
     {
       "name": "Alice",
@@ -3946,7 +3946,7 @@
         "Regen"
       ],
       "kitTexto": "6ac93013",
-      "kitCifras": "d08beda9"
+      "kitCifras": "b69e2561"
     },
     {
       "name": "Saber",
@@ -3976,7 +3976,7 @@
         "Finisher"
       ],
       "kitTexto": "3d2e7e2b",
-      "kitCifras": "31d08c0e"
+      "kitCifras": "0dec6d80"
     },
     {
       "name": "Balmond",
@@ -3998,7 +3998,7 @@
         "Regen"
       ],
       "kitTexto": "fdc4db50",
-      "kitCifras": "20200455",
+      "kitCifras": "344b070b",
       "habilidades": []
     },
     {
@@ -4035,7 +4035,7 @@
         "Damage"
       ],
       "kitTexto": "cb3cd9d1",
-      "kitCifras": "5e7b5aa9"
+      "kitCifras": "db2146e5"
     }
   ],
   "newHeroes": [],
@@ -4079,6 +4079,11 @@
       "name": "Cici",
       "antes": "fisico|Damage,Regen|181164f1",
       "ahora": "fisico|Damage,Regen|19bf3757"
+    },
+    {
+      "name": "Ixia",
+      "antes": "fisico|Damage,Finisher|ad4c89ff",
+      "ahora": "fisico|Damage,Finisher|731880dd"
     },
     {
       "name": "Novaria",
@@ -4498,7 +4503,7 @@
     "parche": {
       "comparables": 133,
       "cambiados": 0,
-      "reescrito": false
+      "reescrito": true
     },
     "routes": {
       "rank": "GET https://arena.rone.dev/api/heroes/rank (days, rank, sort_field, sort_order, size, index, lang)",
@@ -4529,39 +4534,43 @@
       "porNombre": 0,
       "ok": 132,
       "errores": [
-        "Gloo: HTTP 503 · {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1102/\",\"title\":\"Error 1102: Worker exceeded resource limits\",\"status\":503,\"detail\":\"A Worker script configured by the website owner exceeded its resource limits (CPU time or memory) and ",
-        "Angela: HTTP 503 · {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1102/\",\"title\":\"Error 1102: Worker exceeded resource limits\",\"status\":503,\"detail\":\"A Worker script configured by the website owner exceeded its resource limits (CPU time or memory) and ",
-        "Gord: HTTP 503 · {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1102/\",\"title\":\"Error 1102: Worker exceeded resource limits\",\"status\":503,\"detail\":\"A Worker script configured by the website owner exceeded its resource limits (CPU time or memory) and ",
-        "Guinevere: HTTP 403 · <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
+        "Tigreal: HTTP 503 · {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1102/\",\"title\":\"Error 1102: Worker exceeded resource limits\",\"status\":503,\"detail\":\"A Worker script configured by the website owner exceeded its resource limits (CPU time or memory) and ",
+        "Chang'e: HTTP 503 · {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1102/\",\"title\":\"Error 1102: Worker exceeded resource limits\",\"status\":503,\"detail\":\"A Worker script configured by the website owner exceeded its resource limits (CPU time or memory) and ",
+        "Hayabusa: HTTP 503 · {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1102/\",\"title\":\"Error 1102: Worker exceeded resource limits\",\"status\":503,\"detail\":\"A Worker script configured by the website owner exceeded its resource limits (CPU time or memory) and ",
+        "Phoveus: HTTP 503 · {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1102/\",\"title\":\"Error 1102: Worker exceeded resource limits\",\"status\":503,\"detail\":\"A Worker script configured by the website owner exceeded its resource limits (CPU time or memory) and "
       ],
       "ejemplos": [
         "Akai vs Karrie 47.5%, Lylia 50.4%, Arlott 49.5%",
         "Atlas vs Granger 49.4%, Chip 49.1%, Terizla 50.8%"
       ],
       "rutaCambiada": [],
-      "reintentados": 7,
-      "recuperados": 6
+      "reintentados": 5,
+      "recuperados": 4
     },
     "speciality": {
       "pedidos": 133,
-      "ok": 133,
-      "errores": []
+      "ok": 132,
+      "errores": [
+        "Hylos: HTTP 503 · {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1102/\",\"title\":\"Error 1102: Worker exceeded resource limits\",\"status\":503,\"detail\":\"A Worker script configured by the website owner exceeded its resource limits (CPU time or memory) and "
+      ]
     },
     "rutasMedidas": {
       "counter": "132 pares · https://arena.rone.dev/api/academy/heroes/{hero_identifier}/counters",
       "compatibility": "132 pares · https://arena.rone.dev/api/academy/heroes/{hero_identifier}/teammates"
     },
     "dano": {
-      "ok": 133,
+      "ok": 132,
       "conservados": 133,
       "sin": 0
     },
     "builds": {
       "pedidas": 163,
-      "heroes": 133,
-      "builds": 489,
-      "errores": [],
-      "conservadas": 0
+      "heroes": 132,
+      "builds": 486,
+      "errores": [
+        "Valentina/mid: HTTP 503 · {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1102/\",\"title\":\"Error 1102: Worker exceeded resource limits\",\"status\":503,\"detail\":\"A Worker script configured by the website owner exceeded its resource limits (CPU time or memory) and "
+      ],
+      "conservadas": 1
     },
     "equipo": {
       "rutas": 2,
@@ -4587,7 +4596,7 @@
     "respaldoReintentado": null,
     "recientes": {
       "epic": "133 héroes",
-      "legend": "fallo: HTTP 403 · <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" conten",
+      "legend": "133 héroes",
       "mythic": "133 héroes",
       "glory": "133 héroes"
     },
@@ -9413,6 +9422,806 @@
           "heroId": 110
         }
       },
+      "legend": {
+        "Argus": {
+          "winRate": 0.564691,
+          "pickRate": 0.006438,
+          "banRate": 0.021485,
+          "heroId": 45
+        },
+        "Marcel": {
+          "winRate": 0.56088,
+          "pickRate": 0.001085,
+          "banRate": 0.048497,
+          "heroId": 132
+        },
+        "Sun": {
+          "winRate": 0.55856,
+          "pickRate": 0.018985,
+          "banRate": 0.369735,
+          "heroId": 27
+        },
+        "Lolita": {
+          "winRate": 0.555994,
+          "pickRate": 0.000556,
+          "banRate": 0.002788,
+          "heroId": 20
+        },
+        "Masha": {
+          "winRate": 0.552078,
+          "pickRate": 0.001395,
+          "banRate": 0.027315,
+          "heroId": 88
+        },
+        "Belerick": {
+          "winRate": 0.5515,
+          "pickRate": 0.016607,
+          "banRate": 0.467581,
+          "heroId": 70
+        },
+        "Khufra": {
+          "winRate": 0.548711,
+          "pickRate": 0.001076,
+          "banRate": 0.005019,
+          "heroId": 78
+        },
+        "Minotaur": {
+          "winRate": 0.545406,
+          "pickRate": 0.004468,
+          "banRate": 0.068496,
+          "heroId": 19
+        },
+        "Hanabi": {
+          "winRate": 0.545381,
+          "pickRate": 0.040152,
+          "banRate": 0.091989,
+          "heroId": 60
+        },
+        "Floryn": {
+          "winRate": 0.545327,
+          "pickRate": 0.005673,
+          "banRate": 0.101195,
+          "heroId": 112
+        },
+        "Ling": {
+          "winRate": 0.544599,
+          "pickRate": 0.003036,
+          "banRate": 0.005713,
+          "heroId": 84
+        },
+        "Edith": {
+          "winRate": 0.544479,
+          "pickRate": 0.00236,
+          "banRate": 0.001598,
+          "heroId": 111
+        },
+        "Carmilla": {
+          "winRate": 0.543517,
+          "pickRate": 0.00621,
+          "banRate": 0.031116,
+          "heroId": 92
+        },
+        "Gloo": {
+          "winRate": 0.543459,
+          "pickRate": 0.004986,
+          "banRate": 0.305602,
+          "heroId": 104
+        },
+        "Rafaela": {
+          "winRate": 0.540004,
+          "pickRate": 0.005939,
+          "banRate": 0.059693,
+          "heroId": 14
+        },
+        "Valir": {
+          "winRate": 0.539721,
+          "pickRate": 0.013277,
+          "banRate": 0.06036,
+          "heroId": 57
+        },
+        "Hilda": {
+          "winRate": 0.538623,
+          "pickRate": 0.007809,
+          "banRate": 0.366219,
+          "heroId": 35
+        },
+        "Benedetta": {
+          "winRate": 0.538343,
+          "pickRate": 0.00239,
+          "banRate": 0.004951,
+          "heroId": 97
+        },
+        "Minsitthar": {
+          "winRate": 0.535874,
+          "pickRate": 0.005894,
+          "banRate": 0.028879,
+          "heroId": 74
+        },
+        "Atlas": {
+          "winRate": 0.535152,
+          "pickRate": 0.003952,
+          "banRate": 0.04598,
+          "heroId": 93
+        },
+        "Aldous": {
+          "winRate": 0.534718,
+          "pickRate": 0.007079,
+          "banRate": 0.014764,
+          "heroId": 64
+        },
+        "Popol and Kupa": {
+          "winRate": 0.531642,
+          "pickRate": 0.003846,
+          "banRate": 0.005949,
+          "heroId": 94
+        },
+        "Estes": {
+          "winRate": 0.531529,
+          "pickRate": 0.005761,
+          "banRate": 0.675161,
+          "heroId": 34
+        },
+        "Zhask": {
+          "winRate": 0.530548,
+          "pickRate": 0.004634,
+          "banRate": 0.011965,
+          "heroId": 50
+        },
+        "Khaleed": {
+          "winRate": 0.530047,
+          "pickRate": 0.000826,
+          "banRate": 0.00123,
+          "heroId": 98
+        },
+        "Obsidia": {
+          "winRate": 0.525355,
+          "pickRate": 0.013506,
+          "banRate": 0.319009,
+          "heroId": 130
+        },
+        "Silvanna": {
+          "winRate": 0.523317,
+          "pickRate": 0.01724,
+          "banRate": 0.060201,
+          "heroId": 90
+        },
+        "Natalia": {
+          "winRate": 0.523262,
+          "pickRate": 0.00397,
+          "banRate": 0.033772,
+          "heroId": 24
+        },
+        "Gord": {
+          "winRate": 0.522648,
+          "pickRate": 0.007874,
+          "banRate": 0.015451,
+          "heroId": 23
+        },
+        "Bruno": {
+          "winRate": 0.521665,
+          "pickRate": 0.00303,
+          "banRate": 0.004205,
+          "heroId": 12
+        },
+        "Johnson": {
+          "winRate": 0.520931,
+          "pickRate": 0.0113,
+          "banRate": 0.048078,
+          "heroId": 32
+        },
+        "Lunox": {
+          "winRate": 0.519838,
+          "pickRate": 0.00196,
+          "banRate": 0.011759,
+          "heroId": 68
+        },
+        "Bane": {
+          "winRate": 0.518451,
+          "pickRate": 0.004141,
+          "banRate": 0.007149,
+          "heroId": 11
+        },
+        "Cyclops": {
+          "winRate": 0.518392,
+          "pickRate": 0.00869,
+          "banRate": 0.01248,
+          "heroId": 33
+        },
+        "Zetian": {
+          "winRate": 0.517707,
+          "pickRate": 0.010115,
+          "banRate": 0.059197,
+          "heroId": 129
+        },
+        "Irithel": {
+          "winRate": 0.517127,
+          "pickRate": 0.003661,
+          "banRate": 0.006162,
+          "heroId": 43
+        },
+        "Terizla": {
+          "winRate": 0.516224,
+          "pickRate": 0.003498,
+          "banRate": 0.003981,
+          "heroId": 82
+        },
+        "Diggie": {
+          "winRate": 0.515257,
+          "pickRate": 0.00107,
+          "banRate": 0.011192,
+          "heroId": 48
+        },
+        "X.Borg": {
+          "winRate": 0.515231,
+          "pickRate": 0.005428,
+          "banRate": 0.032602,
+          "heroId": 83
+        },
+        "Akai": {
+          "winRate": 0.514448,
+          "pickRate": 0.003147,
+          "banRate": 0.011568,
+          "heroId": 9
+        },
+        "Vale": {
+          "winRate": 0.514139,
+          "pickRate": 0.008552,
+          "banRate": 0.005535,
+          "heroId": 66
+        },
+        "Uranus": {
+          "winRate": 0.514,
+          "pickRate": 0.002539,
+          "banRate": 0.006326,
+          "heroId": 59
+        },
+        "Kagura": {
+          "winRate": 0.513434,
+          "pickRate": 0.003904,
+          "banRate": 0.01195,
+          "heroId": 25
+        },
+        "Yve": {
+          "winRate": 0.512825,
+          "pickRate": 0.000203,
+          "banRate": 0.000733,
+          "heroId": 101
+        },
+        "Hirara": {
+          "winRate": 0.512754,
+          "pickRate": 0.003009,
+          "banRate": 0.243507,
+          "heroId": 133
+        },
+        "Barats": {
+          "winRate": 0.512522,
+          "pickRate": 0.003559,
+          "banRate": 0.007507,
+          "heroId": 99
+        },
+        "Guinevere": {
+          "winRate": 0.51243,
+          "pickRate": 0.004976,
+          "banRate": 0.02547,
+          "heroId": 80
+        },
+        "Aulus": {
+          "winRate": 0.509994,
+          "pickRate": 0.002393,
+          "banRate": 0.020099,
+          "heroId": 108
+        },
+        "Angela": {
+          "winRate": 0.509358,
+          "pickRate": 0.014448,
+          "banRate": 0.168071,
+          "heroId": 55
+        },
+        "Lylia": {
+          "winRate": 0.508076,
+          "pickRate": 0.005148,
+          "banRate": 0.009498,
+          "heroId": 86
+        },
+        "Hylos": {
+          "winRate": 0.506524,
+          "pickRate": 0.002645,
+          "banRate": 0.004477,
+          "heroId": 49
+        },
+        "Hanzo": {
+          "winRate": 0.506132,
+          "pickRate": 0.003214,
+          "banRate": 0.044929,
+          "heroId": 69
+        },
+        "Roger": {
+          "winRate": 0.50546,
+          "pickRate": 0.002449,
+          "banRate": 0.001804,
+          "heroId": 39
+        },
+        "Leomord": {
+          "winRate": 0.504425,
+          "pickRate": 0.001421,
+          "banRate": 0.016637,
+          "heroId": 67
+        },
+        "Fredrinn": {
+          "winRate": 0.503939,
+          "pickRate": 0.002389,
+          "banRate": 0.026505,
+          "heroId": 117
+        },
+        "Lukas": {
+          "winRate": 0.503629,
+          "pickRate": 0.003488,
+          "banRate": 0.053678,
+          "heroId": 127
+        },
+        "Eudora": {
+          "winRate": 0.50353,
+          "pickRate": 0.018507,
+          "banRate": 0.406495,
+          "heroId": 15
+        },
+        "Julian": {
+          "winRate": 0.503419,
+          "pickRate": 0.009067,
+          "banRate": 0.018219,
+          "heroId": 116
+        },
+        "Chang'e": {
+          "winRate": 0.502781,
+          "pickRate": 0.008279,
+          "banRate": 0.008015,
+          "heroId": 61
+        },
+        "Suyou": {
+          "winRate": 0.502197,
+          "pickRate": 0.009414,
+          "banRate": 0.020774,
+          "heroId": 126
+        },
+        "Natan": {
+          "winRate": 0.501875,
+          "pickRate": 0.002105,
+          "banRate": 0.002403,
+          "heroId": 107
+        },
+        "Beatrix": {
+          "winRate": 0.501103,
+          "pickRate": 0.003421,
+          "banRate": 0.005998,
+          "heroId": 105
+        },
+        "Brody": {
+          "winRate": 0.500619,
+          "pickRate": 0.003724,
+          "banRate": 0.011982,
+          "heroId": 100
+        },
+        "Layla": {
+          "winRate": 0.500473,
+          "pickRate": 0.02642,
+          "banRate": 0.041326,
+          "heroId": 18
+        },
+        "Vexana": {
+          "winRate": 0.4993,
+          "pickRate": 0.021983,
+          "banRate": 0.028517,
+          "heroId": 38
+        },
+        "Cici": {
+          "winRate": 0.498185,
+          "pickRate": 0.005617,
+          "banRate": 0.023789,
+          "heroId": 123
+        },
+        "Alice": {
+          "winRate": 0.498179,
+          "pickRate": 0.004998,
+          "banRate": 0.203672,
+          "heroId": 4
+        },
+        "Badang": {
+          "winRate": 0.497619,
+          "pickRate": 0.0118,
+          "banRate": 0.016074,
+          "heroId": 77
+        },
+        "Karina": {
+          "winRate": 0.497605,
+          "pickRate": 0.010905,
+          "banRate": 0.088327,
+          "heroId": 8
+        },
+        "Selena": {
+          "winRate": 0.497586,
+          "pickRate": 0.006879,
+          "banRate": 0.034909,
+          "heroId": 63
+        },
+        "Yin": {
+          "winRate": 0.497574,
+          "pickRate": 0.010173,
+          "banRate": 0.053837,
+          "heroId": 113
+        },
+        "Kadita": {
+          "winRate": 0.497527,
+          "pickRate": 0.005283,
+          "banRate": 0.03609,
+          "heroId": 75
+        },
+        "Novaria": {
+          "winRate": 0.497073,
+          "pickRate": 0.009612,
+          "banRate": 0.052442,
+          "heroId": 119
+        },
+        "Faramis": {
+          "winRate": 0.497019,
+          "pickRate": 0.000324,
+          "banRate": 0.002196,
+          "heroId": 76
+        },
+        "Saber": {
+          "winRate": 0.496497,
+          "pickRate": 0.015536,
+          "banRate": 0.438542,
+          "heroId": 3
+        },
+        "Ruby": {
+          "winRate": 0.496153,
+          "pickRate": 0.002145,
+          "banRate": 0.006566,
+          "heroId": 29
+        },
+        "Cecilion": {
+          "winRate": 0.496095,
+          "pickRate": 0.006053,
+          "banRate": 0.003318,
+          "heroId": 91
+        },
+        "Kalea": {
+          "winRate": 0.495876,
+          "pickRate": 0.003586,
+          "banRate": 0.00932,
+          "heroId": 128
+        },
+        "Ixia": {
+          "winRate": 0.495208,
+          "pickRate": 0.009556,
+          "banRate": 0.01873,
+          "heroId": 121
+        },
+        "Yi Sun-shin": {
+          "winRate": 0.493905,
+          "pickRate": 0.005265,
+          "banRate": 0.020735,
+          "heroId": 30
+        },
+        "Xavier": {
+          "winRate": 0.492955,
+          "pickRate": 0.007639,
+          "banRate": 0.007081,
+          "heroId": 115
+        },
+        "Lapu-Lapu": {
+          "winRate": 0.492826,
+          "pickRate": 0.00193,
+          "banRate": 0.006659,
+          "heroId": 37
+        },
+        "Paquito": {
+          "winRate": 0.492463,
+          "pickRate": 0.007734,
+          "banRate": 0.078132,
+          "heroId": 103
+        },
+        "Alpha": {
+          "winRate": 0.491118,
+          "pickRate": 0.023054,
+          "banRate": 0.020317,
+          "heroId": 28
+        },
+        "Alucard": {
+          "winRate": 0.490274,
+          "pickRate": 0.005191,
+          "banRate": 0.005778,
+          "heroId": 7
+        },
+        "Nolan": {
+          "winRate": 0.489631,
+          "pickRate": 0.011727,
+          "banRate": 0.175591,
+          "heroId": 122
+        },
+        "Sora": {
+          "winRate": 0.489609,
+          "pickRate": 0.003848,
+          "banRate": 0.066672,
+          "heroId": 131
+        },
+        "Thamuz": {
+          "winRate": 0.489154,
+          "pickRate": 0.015676,
+          "banRate": 0.047289,
+          "heroId": 72
+        },
+        "Aamon": {
+          "winRate": 0.489122,
+          "pickRate": 0.0111,
+          "banRate": 0.07603,
+          "heroId": 109
+        },
+        "Yu Zhong": {
+          "winRate": 0.48874,
+          "pickRate": 0.004208,
+          "banRate": 0.016382,
+          "heroId": 95
+        },
+        "Claude": {
+          "winRate": 0.488584,
+          "pickRate": 0.003867,
+          "banRate": 0.003954,
+          "heroId": 65
+        },
+        "Odette": {
+          "winRate": 0.488539,
+          "pickRate": 0.007795,
+          "banRate": 0.006561,
+          "heroId": 46
+        },
+        "Kaja": {
+          "winRate": 0.48833,
+          "pickRate": 0.002307,
+          "banRate": 0.024207,
+          "heroId": 62
+        },
+        "Phoveus": {
+          "winRate": 0.488,
+          "pickRate": 0.001933,
+          "banRate": 0.020439,
+          "heroId": 106
+        },
+        "Melissa": {
+          "winRate": 0.487778,
+          "pickRate": 0.004607,
+          "banRate": 0.016982,
+          "heroId": 114
+        },
+        "Nana": {
+          "winRate": 0.4874,
+          "pickRate": 0.027478,
+          "banRate": 0.092591,
+          "heroId": 5
+        },
+        "Miya": {
+          "winRate": 0.487358,
+          "pickRate": 0.03694,
+          "banRate": 0.077236,
+          "heroId": 1
+        },
+        "Grock": {
+          "winRate": 0.487139,
+          "pickRate": 0.003941,
+          "banRate": 0.009524,
+          "heroId": 44
+        },
+        "Freya": {
+          "winRate": 0.48685,
+          "pickRate": 0.011077,
+          "banRate": 0.112585,
+          "heroId": 22
+        },
+        "Helcurt": {
+          "winRate": 0.486373,
+          "pickRate": 0.009212,
+          "banRate": 0.07415,
+          "heroId": 51
+        },
+        "Karrie": {
+          "winRate": 0.486084,
+          "pickRate": 0.005343,
+          "banRate": 0.014891,
+          "heroId": 40
+        },
+        "Esmeralda": {
+          "winRate": 0.485128,
+          "pickRate": 0.005657,
+          "banRate": 0.032514,
+          "heroId": 81
+        },
+        "Clint": {
+          "winRate": 0.484682,
+          "pickRate": 0.004262,
+          "banRate": 0.010218,
+          "heroId": 13
+        },
+        "Aurora": {
+          "winRate": 0.484383,
+          "pickRate": 0.011277,
+          "banRate": 0.010746,
+          "heroId": 36
+        },
+        "Gusion": {
+          "winRate": 0.484024,
+          "pickRate": 0.01192,
+          "banRate": 0.053687,
+          "heroId": 56
+        },
+        "Joy": {
+          "winRate": 0.482498,
+          "pickRate": 0.000699,
+          "banRate": 0.002565,
+          "heroId": 118
+        },
+        "Zhuxin": {
+          "winRate": 0.480569,
+          "pickRate": 0.000535,
+          "banRate": 0.002718,
+          "heroId": 125
+        },
+        "Lesley": {
+          "winRate": 0.480336,
+          "pickRate": 0.019174,
+          "banRate": 0.170678,
+          "heroId": 53
+        },
+        "Harley": {
+          "winRate": 0.479544,
+          "pickRate": 0.01071,
+          "banRate": 0.077221,
+          "heroId": 42
+        },
+        "Jawhead": {
+          "winRate": 0.479368,
+          "pickRate": 0.005632,
+          "banRate": 0.008554,
+          "heroId": 54
+        },
+        "Luo Yi": {
+          "winRate": 0.477629,
+          "pickRate": 0.001548,
+          "banRate": 0.001252,
+          "heroId": 96
+        },
+        "Chip": {
+          "winRate": 0.477196,
+          "pickRate": 0.000236,
+          "banRate": 0.002646,
+          "heroId": 124
+        },
+        "Dyrroth": {
+          "winRate": 0.476957,
+          "pickRate": 0.028308,
+          "banRate": 0.032161,
+          "heroId": 85
+        },
+        "Kimmy": {
+          "winRate": 0.475794,
+          "pickRate": 0.005661,
+          "banRate": 0.007557,
+          "heroId": 71
+        },
+        "Pharsa": {
+          "winRate": 0.475705,
+          "pickRate": 0.004338,
+          "banRate": 0.005338,
+          "heroId": 52
+        },
+        "Mathilda": {
+          "winRate": 0.475115,
+          "pickRate": 0.000643,
+          "banRate": 0.001483,
+          "heroId": 102
+        },
+        "Baxia": {
+          "winRate": 0.472561,
+          "pickRate": 0.00045,
+          "banRate": 0.001115,
+          "heroId": 87
+        },
+        "Balmond": {
+          "winRate": 0.472017,
+          "pickRate": 0.011784,
+          "banRate": 0.009039,
+          "heroId": 2
+        },
+        "Hayabusa": {
+          "winRate": 0.471671,
+          "pickRate": 0.005847,
+          "banRate": 0.031989,
+          "heroId": 21
+        },
+        "Wanwan": {
+          "winRate": 0.470184,
+          "pickRate": 0.000946,
+          "banRate": 0.00245,
+          "heroId": 89
+        },
+        "Moskov": {
+          "winRate": 0.468145,
+          "pickRate": 0.00628,
+          "banRate": 0.005277,
+          "heroId": 31
+        },
+        "Zilong": {
+          "winRate": 0.467937,
+          "pickRate": 0.015028,
+          "banRate": 0.011058,
+          "heroId": 16
+        },
+        "Harith": {
+          "winRate": 0.466658,
+          "pickRate": 0.000606,
+          "banRate": 0.000668,
+          "heroId": 73
+        },
+        "Gatotkaca": {
+          "winRate": 0.46631,
+          "pickRate": 0.010855,
+          "banRate": 0.008053,
+          "heroId": 41
+        },
+        "Arlott": {
+          "winRate": 0.465755,
+          "pickRate": 0.003012,
+          "banRate": 0.006187,
+          "heroId": 120
+        },
+        "Martis": {
+          "winRate": 0.465665,
+          "pickRate": 0.008421,
+          "banRate": 0.008464,
+          "heroId": 58
+        },
+        "Tigreal": {
+          "winRate": 0.465007,
+          "pickRate": 0.024301,
+          "banRate": 0.102937,
+          "heroId": 6
+        },
+        "Chou": {
+          "winRate": 0.449816,
+          "pickRate": 0.010893,
+          "banRate": 0.041714,
+          "heroId": 26
+        },
+        "Franco": {
+          "winRate": 0.44282,
+          "pickRate": 0.01533,
+          "banRate": 0.052414,
+          "heroId": 10
+        },
+        "Lancelot": {
+          "winRate": 0.441928,
+          "pickRate": 0.003852,
+          "banRate": 0.011519,
+          "heroId": 47
+        },
+        "Fanny": {
+          "winRate": 0.438905,
+          "pickRate": 0.004496,
+          "banRate": 0.029368,
+          "heroId": 17
+        },
+        "Granger": {
+          "winRate": 0.419288,
+          "pickRate": 0.012322,
+          "banRate": 0.039317,
+          "heroId": 79
+        },
+        "Valentina": {
+          "winRate": 0.41635,
+          "pickRate": 0.000313,
+          "banRate": 0.000816,
+          "heroId": 110
+        }
+      },
       "mythic": {
         "Argus": {
           "winRate": 0.578443,
@@ -11166,7 +11975,7 @@
     "Franco": {"Freya":0.5084,"Kaja":0.4911,"Alpha":0.4976,"Clint":0.5034,"Julian":0.5041,"Nolan":0.5024,"Fanny":0.5233,"Selena":0.5038,"Jawhead":0.5026,"Minotaur":0.5071,"Balmond":0.4992,"Kimmy":0.4994,"Phoveus":0.5086,"Vexana":0.4951,"Angela":0.5296,"Martis":0.5084,"Khufra":0.5081,"Khaleed":0.4964,"Moskov":0.5027,"Chang'e":0.497,"Vale":0.4964,"Barats":0.4949,"Obsidia":0.5002,"Atlas":0.4907,"Cecilion":0.4941,"Guinevere":0.5031,"Gord":0.4921,"Paquito":0.505,"Odette":0.494,"Popol and Kupa":0.4848,"Marcel":0.4985,"Zilong":0.4999,"Natan":0.4936,"Johnson":0.4827,"Luo Yi":0.4983,"Kalea":0.5067,"Aamon":0.4892,"Hanabi":0.4923,"Natalia":0.5083,"Granger":0.5069,"Chip":0.4941,"Arlott":0.5069,"Lunox":0.5132,"Irithel":0.4919,"Layla":0.4943,"Melissa":0.4974,"Gloo":0.4988,"Floryn":0.5235,"Baxia":0.4914,"Carmilla":0.4967,"Yu Zhong":0.5047,"Zhuxin":0.5006,"Aurora":0.499,"Silvanna":0.5012,"Lukas":0.5072,"Thamuz":0.5107,"Kagura":0.5064,"Saber":0.5016,"Aulus":0.5115,"Joy":0.5104,"Ixia":0.5036,"Xavier":0.5031,"Brody":0.5064,"Cyclops":0.5024,"Argus":0.4916,"Fredrinn":0.4902,"Hilda":0.502,"Alucard":0.5061,"Eudora":0.5058,"Zhask":0.4858,"Edith":0.4994,"Estes":0.5248,"Kadita":0.5125,"Helcurt":0.5107,"Akai":0.5081,"Sora":0.4991,"Valentina":0.5198,"X.Borg":0.4896,"Lylia":0.499,"Chou":0.5101,"Yi Sun-shin":0.5011,"Uranus":0.4981,"Harley":0.503,"Pharsa":0.4997,"Hayabusa":0.5068,"Tigreal":0.4808,"Karina":0.498,"Hanzo":0.4803,"Claude":0.5137,"Hylos":0.4969,"Roger":0.5002,"Mathilda":0.5126,"Aldous":0.5008,"Yin":0.515,"Minsitthar":0.4999,"Cici":0.5051,"Alice":0.5017,"Bane":0.4909,"Beatrix":0.509,"Dyrroth":0.5023,"Zetian":0.4947,"Lancelot":0.5006,"Benedetta":0.5149,"Masha":0.4951,"Esmeralda":0.4979,"Faramis":0.5117,"Lolita":0.4922,"Leomord":0.4955,"Suyou":0.4995,"Belerick":0.4955,"Ling":0.5024,"Wanwan":0.5126,"Hirara":0.5037,"Miya":0.4954,"Rafaela":0.5142,"Terizla":0.4978,"Bruno":0.5015,"Valir":0.5041,"Lesley":0.502,"Nana":0.4973,"Novaria":0.4975,"Gusion":0.5,"Yve":0.5175,"Harith":0.511,"Karrie":0.5115,"Badang":0.4958,"Diggie":0.5496,"Grock":0.4881,"Sun":0.479,"Gatotkaca":0.4972,"Ruby":0.4935,"Lapu-Lapu":0.5079},
     "Fredrinn": {"Valir":0.4513,"Lolita":0.5123,"Hilda":0.5019,"Yi Sun-shin":0.5086,"Yu Zhong":0.4941,"Obsidia":0.502,"Lunox":0.5181,"Ling":0.514,"Valentina":0.4861,"Wanwan":0.5068,"Pharsa":0.494,"Granger":0.5064,"Eudora":0.5114,"Zhask":0.5104,"Zilong":0.5022,"Helcurt":0.5056,"Suyou":0.5067,"Xavier":0.4981,"Freya":0.4993,"Nolan":0.4971,"Yve":0.4901,"Fanny":0.5105,"Irithel":0.5049,"Gatotkaca":0.4893,"Alucard":0.5312,"Alpha":0.4731,"Gusion":0.5176,"Hylos":0.4918,"Kadita":0.5107,"Kalea":0.5019,"Harith":0.5404,"Lancelot":0.4923,"Claude":0.5108,"Tigreal":0.5061,"Baxia":0.4777,"Kagura":0.5088,"Layla":0.4986,"Beatrix":0.4925,"Alice":0.4888,"Masha":0.4921,"Kimmy":0.4891,"Diggie":0.491,"Karina":0.5043,"Marcel":0.4898,"Grock":0.4877,"Nana":0.5012,"Benedetta":0.5034,"Hirara":0.5149,"Chou":0.5191,"Jawhead":0.5135,"Hanzo":0.4805,"Natan":0.4955,"Akai":0.4837,"Leomord":0.4932,"Lesley":0.5039,"X.Borg":0.4651,"Khaleed":0.5159,"Hanabi":0.4865,"Sora":0.5044,"Gloo":0.5273,"Lylia":0.4927,"Brody":0.5134,"Dyrroth":0.4926,"Cici":0.482,"Sun":0.5126,"Floryn":0.4979,"Yin":0.4914,"Joy":0.5169,"Franco":0.5098,"Aldous":0.5074,"Carmilla":0.4794,"Selena":0.5153,"Angela":0.4858,"Hayabusa":0.5326,"Ixia":0.4865,"Esmeralda":0.5174,"Badang":0.4995,"Lapu-Lapu":0.5002,"Chip":0.4856,"Arlott":0.5069,"Estes":0.4978,"Zetian":0.5079,"Argus":0.5188,"Chang'e":0.4966,"Mathilda":0.5087,"Guinevere":0.4942,"Moskov":0.5072,"Melissa":0.4997,"Johnson":0.5074,"Saber":0.5319,"Terizla":0.5023,"Harley":0.5039,"Ruby":0.5088,"Clint":0.5042,"Thamuz":0.4908,"Silvanna":0.5049,"Minotaur":0.5096,"Atlas":0.4833,"Miya":0.5142,"Rafaela":0.5003,"Aamon":0.4981,"Gord":0.4753,"Cyclops":0.5182,"Kaja":0.4871,"Vexana":0.4891,"Balmond":0.4771,"Bane":0.4941,"Popol and Kupa":0.5032,"Julian":0.5014,"Barats":0.4878,"Lukas":0.5043,"Paquito":0.5176,"Minsitthar":0.4945,"Phoveus":0.4778,"Cecilion":0.4827,"Aurora":0.4897,"Aulus":0.4918,"Zhuxin":0.4971,"Vale":0.502,"Natalia":0.5217,"Khufra":0.473,"Karrie":0.4618,"Novaria":0.5059,"Uranus":0.4978,"Luo Yi":0.481,"Bruno":0.5071,"Edith":0.4856,"Belerick":0.4919,"Faramis":0.5094,"Odette":0.5175,"Martis":0.4901,"Roger":0.4974},
     "Gatotkaca": {"Kalea":0.4952,"Esmeralda":0.4988,"Kaja":0.4975,"Hylos":0.4924,"X.Borg":0.4753,"Sora":0.5121,"Moskov":0.5025,"Gusion":0.4961,"Natan":0.4896,"Luo Yi":0.4877,"Freya":0.5063,"Nana":0.4991,"Clint":0.4932,"Alpha":0.4855,"Vexana":0.5008,"Uranus":0.4845,"Faramis":0.5056,"Joy":0.5017,"Gloo":0.497,"Badang":0.5158,"Lolita":0.4956,"Floryn":0.4857,"Jawhead":0.5137,"Ixia":0.5076,"Aulus":0.5072,"Diggie":0.4915,"Atlas":0.5179,"Selena":0.5002,"Obsidia":0.5002,"Bane":0.4917,"Zhuxin":0.4925,"Chang'e":0.4884,"Aurora":0.5069,"Natalia":0.4836,"Guinevere":0.4916,"Hayabusa":0.4969,"Masha":0.4971,"Yu Zhong":0.5018,"Saber":0.5122,"Lesley":0.4682,"Bruno":0.5009,"Valir":0.49,"Zilong":0.5196,"Beatrix":0.4936,"Yin":0.5137,"Mathilda":0.4852,"Vale":0.5013,"Kadita":0.5058,"Zetian":0.498,"Harley":0.4892,"Popol and Kupa":0.4899,"Minsitthar":0.5151,"Minotaur":0.5027,"Fredrinn":0.5107,"Lunox":0.4982,"Kimmy":0.4812,"Yve":0.4907,"Martis":0.4977,"Grock":0.4997,"Miya":0.5182,"Ruby":0.503,"Angela":0.4868,"Alice":0.4913,"Rafaela":0.4922,"Xavier":0.4949,"Karrie":0.4874,"Estes":0.4917,"Silvanna":0.5098,"Arlott":0.5147,"Khaleed":0.5023,"Karina":0.4871,"Cici":0.4974,"Irithel":0.4998,"Helcurt":0.4971,"Franco":0.5028,"Aldous":0.476,"Odette":0.5216,"Barats":0.5084,"Paquito":0.5067,"Julian":0.4985,"Chip":0.4997,"Phoveus":0.4955,"Argus":0.5176,"Leomord":0.4977,"Akai":0.4989,"Sun":0.4927,"Baxia":0.4768,"Suyou":0.5019,"Pharsa":0.5038,"Aamon":0.4907,"Lukas":0.5097,"Lancelot":0.5029,"Hanzo":0.505,"Balmond":0.4864,"Eudora":0.5044,"Wanwan":0.5127,"Johnson":0.5141,"Edith":0.5069,"Granger":0.485,"Thamuz":0.4983,"Benedetta":0.5055,"Belerick":0.4925,"Roger":0.5103,"Claude":0.5019,"Kagura":0.5039,"Hanabi":0.5146,"Zhask":0.5026,"Alucard":0.516,"Lylia":0.4882,"Hilda":0.4882,"Fanny":0.496,"Layla":0.5047,"Terizla":0.5073,"Cyclops":0.5038,"Yi Sun-shin":0.5029,"Lapu-Lapu":0.4943,"Nolan":0.5039,"Marcel":0.4912,"Valentina":0.5082,"Chou":0.4983,"Cecilion":0.4939,"Tigreal":0.511,"Brody":0.5005,"Carmilla":0.4949,"Harith":0.4777,"Melissa":0.5075,"Novaria":0.4912,"Hirara":0.5032,"Gord":0.4909,"Khufra":0.4941,"Ling":0.4939,"Dyrroth":0.5023},
-    "Gloo": {"Minsitthar":0.5043,"Balmond":0.5013,"Tigreal":0.5046,"Gord":0.5124,"Odette":0.5128,"Freya":0.4895,"Atlas":0.5191,"Alucard":0.4808,"X.Borg":0.4952,"Angela":0.4851,"Johnson":0.5272,"Irithel":0.4904,"Alice":0.4562,"Wanwan":0.4719,"Obsidia":0.5012,"Zhask":0.497,"Belerick":0.4928,"Ixia":0.5057,"Floryn":0.4998,"Nolan":0.5013,"Aurora":0.5006,"Pharsa":0.505,"Yin":0.5159,"Khufra":0.5088,"Aldous":0.4901,"Kagura":0.5073,"Beatrix":0.5013,"Hanabi":0.5026,"Karina":0.522,"Bruno":0.4977,"Yu Zhong":0.479,"Arlott":0.5099,"Hayabusa":0.5082,"Mathilda":0.5041,"Saber":0.4982,"Hilda":0.5018,"Grock":0.4988,"Zetian":0.5156,"Luo Yi":0.5053,"Baxia":0.5052,"Julian":0.4884,"Yi Sun-shin":0.5091,"Hanzo":0.4937,"Dyrroth":0.4973,"Benedetta":0.5031,"Chang'e":0.5092,"Jawhead":0.5189,"Lesley":0.5232,"Uranus":0.5009,"Melissa":0.4922,"Lylia":0.5062,"Zhuxin":0.4875,"Esmeralda":0.5124,"Terizla":0.505,"Lunox":0.4619,"Paquito":0.5171,"Granger":0.5273,"Zilong":0.5011,"Selena":0.5194,"Kalea":0.4989,"Ling":0.4699,"Natan":0.4573,"Guinevere":0.5086,"Leomord":0.5006,"Hirara":0.4827,"Lukas":0.4939,"Helcurt":0.4989,"Kadita":0.5048,"Yve":0.4861,"Rafaela":0.4964,"Clint":0.519,"Fredrinn":0.4727,"Miya":0.4825,"Sora":0.4993,"Joy":0.4949,"Claude":0.501,"Karrie":0.479,"Martis":0.493,"Cecilion":0.4972,"Alpha":0.4949,"Bane":0.4965,"Estes":0.4887,"Kaja":0.4856,"Nana":0.5147,"Roger":0.4997,"Phoveus":0.4967,"Natalia":0.5014,"Ruby":0.464,"Valentina":0.5096,"Chip":0.508,"Edith":0.5024,"Hylos":0.5097,"Marcel":0.4913,"Valir":0.488,"Kimmy":0.4853,"Popol and Kupa":0.4987,"Diggie":0.5189,"Aulus":0.4685,"Cici":0.4759,"Argus":0.5086,"Brody":0.5106,"Lapu-Lapu":0.4991,"Carmilla":0.4812,"Khaleed":0.4918,"Layla":0.4987,"Faramis":0.4335,"Barats":0.4956,"Franco":0.5012,"Masha":0.4843,"Moskov":0.4645,"Fanny":0.4681,"Gatotkaca":0.503,"Aamon":0.5341,"Minotaur":0.5196,"Vexana":0.473,"Harith":0.5059,"Harley":0.5179,"Cyclops":0.5052,"Silvanna":0.4947,"Vale":0.5099,"Suyou":0.4983,"Badang":0.4932,"Xavier":0.488,"Lancelot":0.4871,"Lolita":0.5252,"Akai":0.5128,"Eudora":0.5065,"Gusion":0.5158,"Sun":0.5002,"Thamuz":0.5008,"Chou":0.4979,"Novaria":0.5157},
+    "Gloo": {"Esmeralda":0.5124,"Ruby":0.464,"Hanabi":0.5026,"Bane":0.4965,"Cici":0.4759,"Layla":0.4987,"Yu Zhong":0.479,"Terizla":0.505,"Zilong":0.5011,"Gord":0.5124,"Popol and Kupa":0.4987,"Yve":0.4861,"Aamon":0.5341,"Alucard":0.4808,"Miya":0.4825,"Natan":0.4573,"Irithel":0.4904,"Nana":0.5147,"Rafaela":0.4964,"Zhask":0.497,"Guinevere":0.5086,"Minsitthar":0.5043,"Granger":0.5273,"Alpha":0.4949,"Cyclops":0.5052,"Vale":0.5099,"Yi Sun-shin":0.5091,"Atlas":0.5191,"Tigreal":0.5046,"Sun":0.5002,"Johnson":0.5272,"Paquito":0.5171,"Floryn":0.4998,"Argus":0.5086,"Khaleed":0.4918,"Vexana":0.473,"Hanzo":0.4937,"Selena":0.5194,"Joy":0.4949,"Aldous":0.4901,"Faramis":0.4335,"Mathilda":0.5041,"Estes":0.4887,"Hirara":0.4827,"Natalia":0.5014,"Uranus":0.5009,"Xavier":0.488,"Khufra":0.5088,"Kimmy":0.4853,"Sora":0.4993,"Beatrix":0.5013,"Aulus":0.4685,"Ling":0.4699,"Lesley":0.5232,"Luo Yi":0.5053,"Cecilion":0.4972,"Lylia":0.5062,"Helcurt":0.4989,"Dyrroth":0.4973,"Kalea":0.4989,"Thamuz":0.5008,"Moskov":0.4645,"Valentina":0.5096,"Pharsa":0.505,"Fanny":0.4681,"Saber":0.4982,"Lapu-Lapu":0.4991,"Hayabusa":0.5082,"Julian":0.4884,"Baxia":0.5052,"Odette":0.5128,"Kagura":0.5073,"Lukas":0.4939,"Barats":0.4956,"Grock":0.4988,"Yin":0.5159,"Karina":0.522,"Martis":0.493,"Karrie":0.479,"Phoveus":0.4967,"Novaria":0.5157,"Gusion":0.5158,"Valir":0.488,"Hilda":0.5018,"Kaja":0.4856,"Eudora":0.5065,"Clint":0.519,"Harith":0.5059,"Akai":0.5128,"Melissa":0.4922,"Belerick":0.4928,"Edith":0.5024,"Marcel":0.4913,"Nolan":0.5013,"Carmilla":0.4812,"Lancelot":0.4871,"Freya":0.4895,"Suyou":0.4983,"Jawhead":0.5189,"Chou":0.4979,"Hylos":0.5097,"Balmond":0.5013,"Arlott":0.5099,"Masha":0.4843,"Zhuxin":0.4875,"Gatotkaca":0.503,"Badang":0.4932,"Claude":0.501,"Franco":0.5012,"X.Borg":0.4952,"Chip":0.508,"Angela":0.4851,"Ixia":0.5057,"Leomord":0.5006,"Obsidia":0.5012,"Fredrinn":0.4727,"Aurora":0.5006,"Chang'e":0.5092,"Bruno":0.4977,"Lunox":0.4619,"Wanwan":0.4719,"Minotaur":0.5196,"Harley":0.5179,"Roger":0.4997,"Alice":0.4562,"Diggie":0.5189,"Silvanna":0.4947,"Zetian":0.5156,"Kadita":0.5048,"Lolita":0.5252,"Brody":0.5106,"Benedetta":0.5031},
     "Grock": {"Balmond":0.5013,"Aldous":0.4991,"Melissa":0.4965,"Lylia":0.4821,"Hirara":0.5047,"Harith":0.5019,"Yin":0.5115,"Benedetta":0.5085,"Atlas":0.5,"Barats":0.5107,"Yi Sun-shin":0.5078,"Gord":0.4901,"Granger":0.5117,"Carmilla":0.4942,"X.Borg":0.4844,"Karrie":0.481,"Floryn":0.4912,"Bruno":0.5049,"Diggie":0.5292,"Aurora":0.4971,"Alpha":0.4906,"Saber":0.5027,"Alice":0.4732,"Brody":0.5209,"Natan":0.4892,"Paquito":0.5062,"Arlott":0.5074,"Zetian":0.4985,"Phoveus":0.4963,"Vexana":0.503,"Ixia":0.5026,"Selena":0.5034,"Marcel":0.486,"Lancelot":0.5003,"Thamuz":0.4981,"Cecilion":0.4866,"Minotaur":0.4971,"Nolan":0.4977,"Gloo":0.5012,"Aamon":0.4855,"Helcurt":0.4971,"Ling":0.5024,"Uranus":0.4853,"Kagura":0.5028,"Khufra":0.5128,"Hanzo":0.4898,"Luo Yi":0.4865,"Miya":0.5055,"Mathilda":0.4946,"Sora":0.5015,"Argus":0.5134,"Cyclops":0.4943,"Chang'e":0.5065,"Freya":0.5011,"Kimmy":0.4879,"Terizla":0.5032,"Lapu-Lapu":0.4935,"Belerick":0.5035,"Lolita":0.5159,"Zhask":0.4986,"Zilong":0.5059,"Jawhead":0.5058,"Julian":0.4947,"Badang":0.5066,"Leomord":0.5047,"Hylos":0.4893,"Cici":0.4853,"Novaria":0.4955,"Sun":0.4963,"Esmeralda":0.4768,"Vale":0.5063,"Lesley":0.5021,"Kadita":0.5032,"Aulus":0.4922,"Gatotkaca":0.5003,"Fredrinn":0.5123,"Fanny":0.5144,"Natalia":0.4825,"Edith":0.4952,"Minsitthar":0.4947,"Yve":0.4976,"Hanabi":0.4787,"Angela":0.478,"Johnson":0.5194,"Xavier":0.494,"Clint":0.5023,"Wanwan":0.498,"Kalea":0.4944,"Valir":0.4881,"Khaleed":0.5106,"Beatrix":0.5144,"Moskov":0.497,"Franco":0.5119,"Tigreal":0.5018,"Ruby":0.5095,"Martis":0.5053,"Chip":0.4617,"Lunox":0.4961,"Irithel":0.5039,"Silvanna":0.5102,"Faramis":0.4936,"Zhuxin":0.4869,"Kaja":0.4779,"Rafaela":0.506,"Suyou":0.5018,"Yu Zhong":0.5049,"Layla":0.5133,"Claude":0.4934,"Joy":0.4903,"Hilda":0.4984,"Lukas":0.4981,"Dyrroth":0.5011,"Alucard":0.5015,"Odette":0.5078,"Popol and Kupa":0.5087,"Masha":0.4926,"Pharsa":0.4974,"Guinevere":0.4963,"Valentina":0.5204,"Karina":0.5001,"Bane":0.5083,"Chou":0.4984,"Eudora":0.5159,"Gusion":0.4969,"Akai":0.5231,"Harley":0.4995,"Roger":0.4986,"Estes":0.5,"Obsidia":0.4984,"Hayabusa":0.4968,"Baxia":0.5303,"Nana":0.5054},
     "Hilda": {"Harith":0.5231,"Hayabusa":0.5117,"Gord":0.4962,"Lolita":0.4982,"Clint":0.505,"Miya":0.5038,"Khaleed":0.5111,"Beatrix":0.5068,"Fredrinn":0.4981,"Xavier":0.4977,"Zilong":0.5118,"Odette":0.4792,"Valentina":0.5078,"Lukas":0.5083,"Alpha":0.4758,"Ruby":0.4909,"Edith":0.4982,"Tigreal":0.4913,"Aldous":0.4956,"Minotaur":0.4958,"Floryn":0.4984,"Leomord":0.4996,"Baxia":0.486,"Johnson":0.4956,"Silvanna":0.4952,"Vexana":0.4995,"Vale":0.5155,"Phoveus":0.4877,"Faramis":0.5032,"Bane":0.4943,"Luo Yi":0.494,"Hanabi":0.4969,"Alucard":0.5086,"Yve":0.4904,"Terizla":0.5023,"Hirara":0.4954,"Julian":0.4886,"Lunox":0.49,"Claude":0.4961,"Belerick":0.5118,"Kimmy":0.4808,"Arlott":0.5125,"Yi Sun-shin":0.5103,"Brody":0.4954,"Zetian":0.5102,"Marcel":0.5026,"Angela":0.4815,"Lancelot":0.5144,"Moskov":0.4999,"Aulus":0.5015,"Chang'e":0.5086,"Benedetta":0.5198,"Masha":0.5017,"Novaria":0.5222,"Ixia":0.4939,"Paquito":0.5107,"Selena":0.5007,"Aamon":0.475,"Martis":0.5012,"Zhask":0.4987,"Nana":0.5039,"Barats":0.5013,"Roger":0.5035,"Badang":0.4956,"Bruno":0.4973,"Natalia":0.5115,"Suyou":0.5055,"Thamuz":0.4943,"Freya":0.4936,"Diggie":0.531,"Natan":0.4901,"Balmond":0.4919,"Hylos":0.4928,"Alice":0.4813,"Lapu-Lapu":0.5142,"Gusion":0.5134,"Lylia":0.5086,"Wanwan":0.5032,"Uranus":0.5064,"X.Borg":0.4878,"Helcurt":0.5263,"Khufra":0.4885,"Atlas":0.4886,"Kadita":0.5108,"Granger":0.5272,"Joy":0.496,"Yu Zhong":0.5058,"Sun":0.4823,"Kagura":0.515,"Zhuxin":0.479,"Cyclops":0.4882,"Jawhead":0.5086,"Layla":0.5094,"Saber":0.5147,"Irithel":0.5199,"Aurora":0.4946,"Kalea":0.494,"Lesley":0.483,"Gatotkaca":0.5118,"Guinevere":0.4906,"Ling":0.5239,"Pharsa":0.5025,"Karina":0.4971,"Obsidia":0.5044,"Melissa":0.4886,"Chou":0.5124,"Valir":0.4876,"Akai":0.509,"Esmeralda":0.4792,"Nolan":0.5186,"Chip":0.4704,"Hanzo":0.5076,"Kaja":0.4983,"Cici":0.4912,"Fanny":0.515,"Dyrroth":0.4945,"Minsitthar":0.4876,"Argus":0.5023,"Mathilda":0.5028,"Popol and Kupa":0.4865,"Karrie":0.4782,"Franco":0.498,"Yin":0.5164,"Gloo":0.4982,"Eudora":0.5054,"Carmilla":0.4865,"Grock":0.5016,"Harley":0.5173,"Estes":0.4806,"Cecilion":0.4977,"Sora":0.5015,"Rafaela":0.4903},
     "Hylos": {"Odette":0.4952,"Silvanna":0.5138,"Faramis":0.5127,"Zetian":0.4988,"Kimmy":0.4797,"Franco":0.5031,"Bane":0.493,"Natalia":0.4993,"Valir":0.4729,"Sun":0.4951,"Yve":0.4865,"Yi Sun-shin":0.4937,"Vexana":0.4992,"Grock":0.5107,"Ruby":0.4894,"Thamuz":0.5062,"Mathilda":0.4966,"Granger":0.5,"Suyou":0.4957,"Guinevere":0.4965,"Masha":0.5078,"Zhask":0.4994,"Diggie":0.5177,"Angela":0.4883,"Chou":0.503,"Aldous":0.5048,"Luo Yi":0.4902,"Hanabi":0.4901,"Alice":0.4906,"Claude":0.4943,"Fanny":0.5038,"Cyclops":0.5031,"Brody":0.5103,"Lancelot":0.4996,"Roger":0.5001,"Baxia":0.5106,"Cecilion":0.4859,"Yin":0.5093,"Minsitthar":0.5075,"Barats":0.5171,"Aurora":0.4972,"Lapu-Lapu":0.5032,"X.Borg":0.4712,"Beatrix":0.5001,"Freya":0.5067,"Benedetta":0.489,"Kagura":0.5126,"Sora":0.5027,"Lunox":0.4841,"Fredrinn":0.5082,"Gatotkaca":0.5076,"Miya":0.5116,"Edith":0.5121,"Karrie":0.4676,"Lukas":0.5162,"Floryn":0.4927,"Khufra":0.5216,"Hilda":0.5072,"Valentina":0.5,"Akai":0.5145,"Khaleed":0.4857,"Esmeralda":0.5089,"Hirara":0.4995,"Carmilla":0.4938,"Chang'e":0.4933,"Selena":0.5141,"Irithel":0.5022,"Jawhead":0.5036,"Clint":0.4998,"Argus":0.5132,"Gord":0.4886,"Dyrroth":0.4938,"Natan":0.4963,"Uranus":0.5049,"Cici":0.4795,"Gloo":0.4903,"Arlott":0.5079,"Karina":0.4942,"Harley":0.5002,"Harith":0.5086,"Saber":0.5133,"Balmond":0.4912,"Melissa":0.4972,"Layla":0.5163,"Yu Zhong":0.4936,"Nolan":0.4959,"Wanwan":0.4984,"Pharsa":0.5023,"Leomord":0.5149,"Zhuxin":0.4878,"Lylia":0.4899,"Aulus":0.5069,"Martis":0.503,"Terizla":0.4874,"Xavier":0.4825,"Zilong":0.5034,"Hanzo":0.5016,"Vale":0.5186,"Bruno":0.5006,"Popol and Kupa":0.4944,"Obsidia":0.5069,"Julian":0.5052,"Helcurt":0.501,"Lesley":0.4919,"Rafaela":0.4775,"Kaja":0.4995,"Belerick":0.5082,"Minotaur":0.5116,"Chip":0.5151,"Gusion":0.5154,"Tigreal":0.4998,"Estes":0.4794,"Hayabusa":0.4929,"Nana":0.5102,"Phoveus":0.5042,"Johnson":0.5067,"Novaria":0.503,"Paquito":0.4967,"Alucard":0.5122,"Marcel":0.4862,"Alpha":0.4897,"Ixia":0.4916,"Kadita":0.506,"Lolita":0.4946,"Aamon":0.4964,"Eudora":0.5125,"Joy":0.511,"Badang":0.5031,"Ling":0.5023,"Moskov":0.4959,"Atlas":0.5115,"Kalea":0.5035},
@@ -11301,7 +12110,7 @@
     "Franco": {"Jawhead":0.5048,"Eudora":0.4957,"Minotaur":0.4068,"Gord":0.5057,"Aamon":0.5057,"Moskov":0.4954,"Lolita":0.43,"Valir":0.5035,"Suyou":0.4994,"Luo Yi":0.4992,"Fanny":0.4991,"Obsidia":0.4986,"Kaja":0.4523,"Beatrix":0.5046,"Novaria":0.5038,"Selena":0.4862,"Valentina":0.5,"Karrie":0.5033,"Hanzo":0.4986,"Chou":0.5001,"Layla":0.5081,"Harley":0.4986,"Leomord":0.488,"Kadita":0.4978,"Gusion":0.4968,"Martis":0.5003,"Bruno":0.5036,"Roger":0.4948,"Yu Zhong":0.4934,"Chang'e":0.5055,"Ruby":0.4974,"Argus":0.5034,"Vexana":0.5049,"Khufra":0.4377,"Marcel":0.4363,"Kalea":0.4825,"Cici":0.5003,"Vale":0.498,"Estes":0.4126,"Baxia":0.491,"Zetian":0.497,"Uranus":0.506,"Zhuxin":0.4819,"Kagura":0.4887,"Carmilla":0.4579,"Phoveus":0.4978,"Akai":0.5039,"Sora":0.493,"Alpha":0.5036,"Zhask":0.5084,"Balmond":0.4989,"Lylia":0.506,"Alice":0.503,"Julian":0.5076,"Aurora":0.5032,"Lancelot":0.4997,"Melissa":0.496,"Miya":0.5055,"Rafaela":0.4429,"Silvanna":0.5121,"Hilda":0.4789,"Minsitthar":0.5033,"Benedetta":0.4963,"Gatotkaca":0.4946,"Clint":0.4899,"Atlas":0.4017,"Sun":0.5065,"Aulus":0.4994,"Lapu-Lapu":0.4996,"Ling":0.4995,"Khaleed":0.4486,"Hylos":0.4292,"Wanwan":0.5007,"Odette":0.4986,"Natan":0.5037,"Claude":0.4967,"Terizla":0.502,"Ixia":0.4996,"Saber":0.5221,"Karina":0.4963,"Lesley":0.4882,"Arlott":0.5017,"Yve":0.4778,"Cyclops":0.5087,"Paquito":0.4965,"Hanabi":0.5126,"Barats":0.4891,"Zilong":0.5058,"Esmeralda":0.5034,"Aldous":0.5093,"Thamuz":0.4931,"Belerick":0.4682,"Johnson":0.4004,"Diggie":0.3719,"Lunox":0.4926,"Chip":0.2594,"Yi Sun-shin":0.4994,"Faramis":0.5189,"Angela":0.4561,"Bane":0.5099,"Tigreal":0.4265,"Harith":0.4854,"Edith":0.5041,"Popol and Kupa":0.4964,"Floryn":0.4227,"Freya":0.5,"Granger":0.4896,"Masha":0.4845,"Lukas":0.4927,"Mathilda":0.4697,"Irithel":0.5009,"Pharsa":0.5032,"Gloo":0.4924,"Alucard":0.5036,"Guinevere":0.5012,"Yin":0.5064,"Xavier":0.5052,"Helcurt":0.5063,"Kimmy":0.4942,"Brody":0.4899,"Joy":0.5062,"Hayabusa":0.5012,"Grock":0.3881,"Natalia":0.4994,"Cecilion":0.4968,"Fredrinn":0.4889,"X.Borg":0.5029,"Hirara":0.492,"Nolan":0.4998,"Nana":0.5015,"Dyrroth":0.5009,"Badang":0.4903},
     "Fredrinn": {"Ixia":0.5091,"Aamon":0.4719,"Kimmy":0.5104,"Hilda":0.4751,"Lapu-Lapu":0.4935,"Harith":0.4725,"Claude":0.4968,"Irithel":0.4909,"Chip":0.5036,"Carmilla":0.4817,"Harley":0.4575,"Argus":0.502,"Thamuz":0.4888,"Popol and Kupa":0.4837,"Paquito":0.4978,"Faramis":0.4988,"Franco":0.4889,"Odette":0.4966,"Lesley":0.4982,"Clint":0.4916,"Beatrix":0.5036,"Barats":0.4804,"Chou":0.5085,"Lukas":0.4789,"Floryn":0.5132,"Johnson":0.4906,"Ling":0.4513,"Nana":0.5019,"Sora":0.4956,"Esmeralda":0.484,"Natan":0.5085,"Eudora":0.499,"Kagura":0.4998,"Aulus":0.4284,"Alice":0.4745,"Yi Sun-shin":0.4533,"Zetian":0.4908,"Guinevere":0.5027,"Gusion":0.4838,"Cecilion":0.5016,"Aldous":0.5052,"Mathilda":0.4991,"Leomord":0.4772,"Balmond":0.4843,"Jawhead":0.4945,"Karrie":0.5042,"Phoveus":0.4971,"Gatotkaca":0.4825,"Baxia":0.4856,"Marcel":0.476,"Hylos":0.4808,"Valentina":0.4754,"Melissa":0.4955,"Helcurt":0.5089,"Akai":0.4736,"Valir":0.5066,"Selena":0.503,"Martis":0.497,"Suyou":0.4707,"Nolan":0.4535,"Badang":0.4949,"Arlott":0.5115,"Sun":0.4969,"Moskov":0.5007,"Khaleed":0.469,"Yin":0.4879,"Estes":0.5123,"Alucard":0.4683,"Atlas":0.4882,"Zhuxin":0.4978,"Rafaela":0.4981,"Luo Yi":0.5052,"Minotaur":0.4777,"Karina":0.4641,"Hirara":0.4674,"Lylia":0.5052,"Bane":0.4742,"Grock":0.4838,"Minsitthar":0.5093,"Julian":0.4985,"Hanabi":0.5047,"Roger":0.4475,"Obsidia":0.5043,"Brody":0.5032,"Natalia":0.5078,"Miya":0.4969,"Xavier":0.4991,"Novaria":0.5075,"Joy":0.4907,"Silvanna":0.5059,"Yve":0.5255,"Ruby":0.5043,"Tigreal":0.4745,"Layla":0.5011,"Saber":0.4543,"Zhask":0.4898,"Dyrroth":0.499,"Terizla":0.502,"Edith":0.483,"Uranus":0.4756,"Kaja":0.5043,"Masha":0.4959,"Granger":0.5075,"X.Borg":0.4988,"Benedetta":0.5046,"Diggie":0.5208,"Kalea":0.4816,"Khufra":0.4642,"Yu Zhong":0.4975,"Zilong":0.5041,"Chang'e":0.5026,"Cyclops":0.4837,"Belerick":0.4802,"Freya":0.4955,"Bruno":0.4984,"Vexana":0.5036,"Cici":0.4969,"Alpha":0.4827,"Pharsa":0.5024,"Hanzo":0.443,"Lolita":0.4757,"Vale":0.502,"Kadita":0.4997,"Lancelot":0.4491,"Lunox":0.4958,"Hayabusa":0.442,"Angela":0.542,"Gord":0.5108,"Aurora":0.4941,"Fanny":0.4624,"Wanwan":0.498,"Gloo":0.492},
     "Gatotkaca": {"Wanwan":0.5099,"Zhuxin":0.5007,"Suyou":0.4969,"Kadita":0.5007,"Sora":0.4955,"Aurora":0.5015,"Khaleed":0.4928,"Barats":0.4877,"Valir":0.5058,"Yu Zhong":0.4866,"Alpha":0.5089,"Moskov":0.5083,"Cecilion":0.4998,"Kalea":0.5127,"Martis":0.497,"Cyclops":0.5055,"Ixia":0.4905,"Brody":0.4969,"Atlas":0.4998,"Irithel":0.4994,"Lylia":0.496,"Hylos":0.5149,"Rafaela":0.5242,"Beatrix":0.4902,"Obsidia":0.5065,"Chou":0.5011,"Hanabi":0.5016,"Minotaur":0.5063,"Freya":0.4916,"Minsitthar":0.5038,"Guinevere":0.495,"Dyrroth":0.4947,"Benedetta":0.4865,"Clint":0.4943,"Lapu-Lapu":0.4863,"Natalia":0.5192,"Gloo":0.5004,"Johnson":0.5093,"Cici":0.4977,"Roger":0.4999,"Hirara":0.4968,"Silvanna":0.509,"Chang'e":0.5,"Odette":0.4942,"Miya":0.5034,"Gord":0.5042,"Selena":0.4956,"Yve":0.5054,"Bruno":0.5059,"Floryn":0.5224,"Thamuz":0.4942,"Helcurt":0.5061,"Esmeralda":0.4914,"Fanny":0.5034,"Hilda":0.5014,"Terizla":0.4856,"Ling":0.5056,"Carmilla":0.5244,"Aulus":0.5057,"Popol and Kupa":0.5041,"Natan":0.5005,"Granger":0.4953,"Julian":0.4984,"Valentina":0.5093,"Lukas":0.4948,"Baxia":0.4899,"Melissa":0.5019,"Uranus":0.4916,"Badang":0.5016,"X.Borg":0.5018,"Khufra":0.5014,"Balmond":0.4954,"Karrie":0.4994,"Zilong":0.4957,"Paquito":0.4995,"Belerick":0.5008,"Bane":0.5032,"Hayabusa":0.5022,"Harley":0.5015,"Jawhead":0.5069,"Estes":0.524,"Pharsa":0.4988,"Grock":0.4863,"Aldous":0.5001,"Novaria":0.5053,"Franco":0.4946,"Argus":0.4976,"Lolita":0.4957,"Lancelot":0.498,"Hanzo":0.5026,"Mathilda":0.5303,"Kimmy":0.496,"Joy":0.4924,"Nolan":0.5007,"Xavier":0.5012,"Alucard":0.5088,"Kaja":0.4965,"Diggie":0.5108,"Eudora":0.4983,"Aamon":0.5045,"Kagura":0.4953,"Harith":0.4945,"Zetian":0.5056,"Alice":0.4999,"Edith":0.4939,"Leomord":0.4886,"Saber":0.5203,"Ruby":0.4924,"Luo Yi":0.4997,"Vexana":0.4977,"Tigreal":0.4928,"Layla":0.496,"Fredrinn":0.4825,"Angela":0.5439,"Phoveus":0.487,"Claude":0.5023,"Marcel":0.5101,"Gusion":0.4951,"Yin":0.4954,"Vale":0.5025,"Lesley":0.5052,"Masha":0.4987,"Karina":0.4967,"Chip":0.4771,"Sun":0.5041,"Yi Sun-shin":0.4998,"Faramis":0.5084,"Zhask":0.5007,"Nana":0.5013,"Lunox":0.4925,"Akai":0.4863,"Arlott":0.4988},
-    "Gloo": {"Rafaela":0.4918,"Luo Yi":0.4835,"Baxia":0.4787,"Selena":0.5014,"Belerick":0.472,"Mathilda":0.4887,"Argus":0.5168,"Gusion":0.5029,"Valentina":0.4916,"Floryn":0.5036,"Irithel":0.5016,"Bruno":0.5073,"Atlas":0.4675,"Kalea":0.4965,"Hirara":0.4959,"Fanny":0.5031,"Karrie":0.502,"Kaja":0.4709,"Yin":0.5099,"Kadita":0.5021,"Gatotkaca":0.5004,"Roger":0.4952,"Brody":0.4977,"Gord":0.4994,"Barats":0.4986,"Alpha":0.5067,"Chip":0.4869,"Terizla":0.4972,"Estes":0.4825,"Natalia":0.5076,"Sora":0.4895,"Minotaur":0.4573,"Nolan":0.5103,"Suyou":0.5076,"Kimmy":0.5043,"Layla":0.5006,"Carmilla":0.4815,"Lukas":0.4931,"Eudora":0.5049,"Dyrroth":0.5029,"Diggie":0.4723,"Edith":0.5038,"Yu Zhong":0.4915,"Leomord":0.4867,"Natan":0.5011,"Bane":0.5036,"Lancelot":0.5013,"Ixia":0.4901,"Vexana":0.5035,"Kagura":0.4958,"Paquito":0.5025,"Hilda":0.4787,"X.Borg":0.5135,"Joy":0.4758,"Phoveus":0.4881,"Julian":0.5083,"Helcurt":0.5139,"Valir":0.5043,"Marcel":0.484,"Yi Sun-shin":0.5018,"Khufra":0.444,"Johnson":0.4814,"Xavier":0.4946,"Grock":0.4786,"Freya":0.4985,"Aldous":0.5211,"Hylos":0.4762,"Angela":0.5124,"Guinevere":0.5092,"Pharsa":0.5019,"Sun":0.5121,"Hanabi":0.5026,"Esmeralda":0.4864,"Zhuxin":0.4944,"Cecilion":0.4956,"Khaleed":0.4935,"Lylia":0.4955,"Aurora":0.5003,"Granger":0.4932,"Karina":0.4936,"Balmond":0.4907,"Claude":0.5013,"Ling":0.498,"Chou":0.5174,"Lesley":0.5007,"Thamuz":0.5032,"Faramis":0.4777,"Masha":0.4935,"Zhask":0.4927,"Lunox":0.496,"Benedetta":0.5044,"Vale":0.4999,"Wanwan":0.4994,"Obsidia":0.5031,"Lapu-Lapu":0.4932,"Aulus":0.4966,"Alucard":0.4972,"Hanzo":0.5074,"Novaria":0.5055,"Harley":0.5118,"Martis":0.4884,"Arlott":0.5047,"Minsitthar":0.5171,"Uranus":0.4914,"Clint":0.5017,"Popol and Kupa":0.5045,"Saber":0.5168,"Lolita":0.4681,"Harith":0.4992,"Cyclops":0.5031,"Silvanna":0.5069,"Melissa":0.5031,"Nana":0.4978,"Akai":0.4912,"Zilong":0.519,"Fredrinn":0.492,"Jawhead":0.4989,"Chang'e":0.5003,"Yve":0.5122,"Aamon":0.5069,"Ruby":0.4995,"Hayabusa":0.5077,"Tigreal":0.4729,"Franco":0.4924,"Moskov":0.5085,"Alice":0.4813,"Zetian":0.4952,"Cici":0.5036,"Miya":0.5119,"Odette":0.4833,"Badang":0.4965,"Beatrix":0.4911},
+    "Gloo": {"Xavier":0.4946,"Martis":0.4884,"Atlas":0.4675,"Leomord":0.4867,"Kimmy":0.5043,"Hilda":0.4787,"Phoveus":0.4881,"Hylos":0.4762,"Paquito":0.5025,"Brody":0.4977,"Benedetta":0.5044,"Lylia":0.4955,"Hanabi":0.5026,"Harley":0.5118,"Vale":0.4999,"Zhuxin":0.4944,"Miya":0.5119,"Popol and Kupa":0.5045,"Arlott":0.5047,"Aamon":0.5069,"Granger":0.4932,"Irithel":0.5016,"Valir":0.5043,"Vexana":0.5035,"Aldous":0.5211,"Chip":0.4869,"Suyou":0.5076,"Zhask":0.4927,"Khufra":0.444,"Selena":0.5014,"Khaleed":0.4935,"Melissa":0.5031,"Yu Zhong":0.4915,"Clint":0.5017,"Hayabusa":0.5077,"Novaria":0.5055,"Layla":0.5006,"Minotaur":0.4573,"Roger":0.4952,"Akai":0.4912,"Helcurt":0.5139,"Beatrix":0.4911,"Lukas":0.4931,"Yi Sun-shin":0.5018,"Estes":0.4825,"Johnson":0.4814,"Aurora":0.5003,"Bane":0.5036,"Julian":0.5083,"Natalia":0.5076,"Lunox":0.496,"Alucard":0.4972,"Diggie":0.4723,"Valentina":0.4916,"Lancelot":0.5013,"Guinevere":0.5092,"Chou":0.5174,"Terizla":0.4972,"Alpha":0.5067,"Badang":0.4965,"Natan":0.5011,"Yve":0.5122,"Silvanna":0.5069,"Karina":0.4936,"Joy":0.4758,"Lolita":0.4681,"Aulus":0.4966,"Chang'e":0.5003,"Grock":0.4786,"Cici":0.5036,"Baxia":0.4787,"Wanwan":0.4994,"Harith":0.4992,"Sora":0.4895,"Cecilion":0.4956,"Tigreal":0.4729,"Obsidia":0.5031,"Karrie":0.502,"Marcel":0.484,"Gatotkaca":0.5004,"Ling":0.498,"Hanzo":0.5074,"Minsitthar":0.5171,"Fanny":0.5031,"Freya":0.4985,"Edith":0.5038,"Hirara":0.4959,"Pharsa":0.5019,"Masha":0.4935,"Zilong":0.519,"Odette":0.4833,"Cyclops":0.5031,"Claude":0.5013,"Uranus":0.4914,"Carmilla":0.4815,"Gusion":0.5029,"Argus":0.5168,"X.Borg":0.5135,"Dyrroth":0.5029,"Sun":0.5121,"Moskov":0.5085,"Nolan":0.5103,"Jawhead":0.4989,"Nana":0.4978,"Balmond":0.4907,"Bruno":0.5073,"Thamuz":0.5032,"Mathilda":0.4887,"Franco":0.4924,"Barats":0.4986,"Belerick":0.472,"Rafaela":0.4918,"Eudora":0.5049,"Floryn":0.5036,"Kadita":0.5021,"Angela":0.5124,"Ruby":0.4995,"Lesley":0.5007,"Gord":0.4994,"Esmeralda":0.4864,"Lapu-Lapu":0.4932,"Luo Yi":0.4835,"Kalea":0.4965,"Fredrinn":0.492,"Kagura":0.4958,"Kaja":0.4709,"Ixia":0.4901,"Zetian":0.4952,"Alice":0.4813,"Yin":0.5099,"Saber":0.5168,"Faramis":0.4777},
     "Grock": {"Claude":0.5012,"Sun":0.5041,"Lancelot":0.4916,"Argus":0.4995,"Harith":0.5103,"Valir":0.508,"Popol and Kupa":0.4926,"Lunox":0.4982,"Tigreal":0.4297,"Jawhead":0.5049,"Kadita":0.5112,"Saber":0.5235,"Irithel":0.4923,"Yu Zhong":0.5,"Harley":0.5061,"Ixia":0.4905,"Lukas":0.4941,"Martis":0.4937,"Eudora":0.5013,"Aulus":0.4955,"Natalia":0.5001,"Luo Yi":0.4849,"Diggie":0.4542,"Rafaela":0.4381,"Belerick":0.4596,"Angela":0.485,"Roger":0.5012,"Fanny":0.5039,"Ling":0.5048,"Fredrinn":0.4838,"Karina":0.4978,"Yi Sun-shin":0.4928,"Phoveus":0.5065,"Masha":0.4816,"Alpha":0.5019,"Beatrix":0.4923,"Minotaur":0.4111,"Chou":0.516,"Yve":0.4796,"Guinevere":0.5139,"Johnson":0.389,"Alucard":0.4981,"Terizla":0.4912,"Cici":0.5076,"Karrie":0.5027,"Estes":0.4334,"Zilong":0.5113,"Nana":0.4962,"Cyclops":0.5055,"Lapu-Lapu":0.4825,"Lolita":0.4189,"Aurora":0.4987,"Suyou":0.4979,"Atlas":0.4192,"Uranus":0.4793,"Aldous":0.5033,"Gatotkaca":0.4863,"Novaria":0.5043,"Badang":0.4918,"Hayabusa":0.5008,"Kaja":0.442,"Khufra":0.3722,"Aamon":0.5102,"Zhask":0.5021,"Dyrroth":0.4987,"Natan":0.5021,"Carmilla":0.4418,"Balmond":0.4974,"Brody":0.4973,"Barats":0.4875,"Marcel":0.4164,"Minsitthar":0.5057,"Odette":0.4882,"Valentina":0.4946,"Layla":0.4998,"Faramis":0.492,"Kagura":0.5053,"Alice":0.4965,"Esmeralda":0.4927,"Vale":0.5021,"Melissa":0.4984,"Hanabi":0.5081,"Ruby":0.4963,"Arlott":0.512,"Pharsa":0.5043,"Mathilda":0.4323,"Franco":0.3881,"Gord":0.497,"Wanwan":0.4797,"Moskov":0.5095,"Bane":0.5028,"Benedetta":0.4966,"Sora":0.4929,"Nolan":0.5028,"Cecilion":0.5009,"Hilda":0.4662,"Clint":0.5026,"Zhuxin":0.4884,"Kalea":0.5118,"Akai":0.4667,"Yin":0.496,"Leomord":0.4918,"Silvanna":0.5123,"Lylia":0.4934,"Freya":0.5014,"Hylos":0.4165,"Bruno":0.506,"Selena":0.4967,"Chip":0.3746,"Chang'e":0.505,"Julian":0.5055,"Obsidia":0.4994,"Zetian":0.5003,"Helcurt":0.5115,"Thamuz":0.5022,"Granger":0.4971,"Hanzo":0.5047,"X.Borg":0.4984,"Kimmy":0.4997,"Vexana":0.501,"Hirara":0.4941,"Miya":0.4991,"Xavier":0.4999,"Khaleed":0.4685,"Lesley":0.5036,"Edith":0.505,"Paquito":0.5046,"Gloo":0.4786,"Gusion":0.5077,"Floryn":0.4563,"Joy":0.4841,"Baxia":0.4919},
     "Hilda": {"Sora":0.5067,"Leomord":0.4806,"Balmond":0.4961,"Arlott":0.5037,"Franco":0.4789,"Edith":0.5033,"Aldous":0.5004,"X.Borg":0.5143,"Belerick":0.4707,"Roger":0.4938,"Khufra":0.4487,"Paquito":0.4962,"Odette":0.4902,"Brody":0.4905,"Eudora":0.4924,"Phoveus":0.4865,"Yve":0.4791,"Carmilla":0.459,"Suyou":0.4986,"Helcurt":0.5105,"Layla":0.5025,"Kagura":0.4956,"Grock":0.4662,"Estes":0.472,"Saber":0.5193,"Natan":0.4977,"Rafaela":0.483,"Barats":0.4938,"Akai":0.4844,"Benedetta":0.5069,"Claude":0.4957,"Lapu-Lapu":0.4996,"Argus":0.5069,"Popol and Kupa":0.4988,"Irithel":0.5029,"Yu Zhong":0.4954,"Hanabi":0.5071,"Terizla":0.503,"Melissa":0.4997,"Sun":0.5103,"Zetian":0.507,"Valentina":0.4843,"Kimmy":0.493,"Zilong":0.5105,"Novaria":0.509,"Kadita":0.498,"Johnson":0.4747,"Dyrroth":0.5036,"Aurora":0.5049,"Yi Sun-shin":0.5045,"Tigreal":0.4694,"Hayabusa":0.5056,"Uranus":0.4851,"Khaleed":0.4554,"Bruno":0.498,"Harith":0.4963,"Lukas":0.4848,"Miya":0.5002,"Fredrinn":0.4751,"Minsitthar":0.5201,"Angela":0.5005,"Hirara":0.4967,"Ling":0.5092,"Alucard":0.4915,"Freya":0.487,"Badang":0.4987,"Ixia":0.5013,"Esmeralda":0.4827,"Aulus":0.498,"Kaja":0.4802,"Atlas":0.4688,"Mathilda":0.454,"Clint":0.4969,"Chip":0.4313,"Cecilion":0.4943,"Yin":0.5131,"Zhask":0.4966,"Jawhead":0.5055,"Gusion":0.506,"Xavier":0.5131,"Chang'e":0.5063,"Nolan":0.5088,"Baxia":0.4731,"Bane":0.5147,"Minotaur":0.4631,"Wanwan":0.4989,"Nana":0.5031,"Silvanna":0.5187,"Lylia":0.4967,"Obsidia":0.4947,"Vexana":0.5026,"Masha":0.4832,"Alice":0.4957,"Julian":0.5026,"Marcel":0.4822,"Vale":0.5081,"Lancelot":0.5018,"Floryn":0.4785,"Karina":0.4934,"Harley":0.5078,"Chou":0.5114,"Lolita":0.4673,"Lunox":0.481,"Moskov":0.5067,"Gloo":0.4787,"Hylos":0.4681,"Martis":0.4955,"Hanzo":0.5202,"Thamuz":0.4935,"Pharsa":0.4965,"Aamon":0.5049,"Zhuxin":0.4933,"Valir":0.5053,"Beatrix":0.4984,"Selena":0.4924,"Granger":0.4991,"Cyclops":0.4937,"Fanny":0.5037,"Diggie":0.4716,"Gord":0.5103,"Guinevere":0.5091,"Luo Yi":0.5055,"Lesley":0.5056,"Cici":0.4953,"Alpha":0.5057,"Gatotkaca":0.5014,"Joy":0.5014,"Karrie":0.4922,"Faramis":0.4937,"Ruby":0.4955,"Natalia":0.5011,"Kalea":0.4767},
     "Hylos": {"Kimmy":0.503,"Bane":0.4986,"Vexana":0.5025,"Joy":0.5031,"Paquito":0.5022,"Bruno":0.4851,"Nana":0.4993,"Popol and Kupa":0.5094,"Yin":0.4984,"Angela":0.5295,"Luo Yi":0.5021,"Hirara":0.4964,"Cici":0.4966,"Aamon":0.5017,"Xavier":0.508,"Gusion":0.504,"Fredrinn":0.4808,"Zhask":0.5026,"Hanabi":0.5099,"Moskov":0.499,"Faramis":0.4924,"Dyrroth":0.4977,"Minsitthar":0.5092,"Leomord":0.4919,"Chang'e":0.5057,"Khaleed":0.4769,"Diggie":0.5115,"Kaja":0.4924,"Alice":0.4887,"Franco":0.4292,"Grock":0.4165,"Masha":0.4734,"Thamuz":0.4992,"Sora":0.4975,"Karina":0.5024,"Gloo":0.4762,"Miya":0.5014,"Eudora":0.4939,"Floryn":0.5363,"Atlas":0.4865,"Carmilla":0.4943,"Gatotkaca":0.5149,"Natalia":0.5268,"Aurora":0.4982,"Yve":0.4641,"Julian":0.5048,"Edith":0.4963,"Estes":0.5161,"Guinevere":0.4953,"Valir":0.5005,"Minotaur":0.4452,"Aldous":0.5065,"Lunox":0.4988,"Layla":0.4995,"Odette":0.4909,"Arlott":0.4968,"Roger":0.4972,"Silvanna":0.5202,"Harley":0.5056,"Selena":0.492,"Chip":0.497,"Marcel":0.501,"Lukas":0.4918,"Alucard":0.5023,"Terizla":0.4938,"Ling":0.4954,"Vale":0.5067,"Kagura":0.5032,"Argus":0.5023,"Lylia":0.501,"Yi Sun-shin":0.4993,"Akai":0.4793,"Cyclops":0.4968,"Lesley":0.4978,"Chou":0.5134,"Harith":0.492,"Lancelot":0.5,"Irithel":0.5047,"Natan":0.4991,"Balmond":0.4947,"Barats":0.485,"Freya":0.498,"Granger":0.493,"Gord":0.5058,"Wanwan":0.4813,"Suyou":0.5014,"Mathilda":0.4614,"Cecilion":0.5009,"Ruby":0.4953,"Tigreal":0.4722,"Clint":0.4989,"Melissa":0.4983,"Helcurt":0.5228,"Novaria":0.5055,"Phoveus":0.4807,"Hanzo":0.5182,"Kalea":0.4999,"Fanny":0.507,"Martis":0.4862,"Brody":0.4916,"Sun":0.5071,"Yu Zhong":0.493,"Hilda":0.4681,"Esmeralda":0.4883,"Badang":0.4902,"Benedetta":0.5037,"Zhuxin":0.5031,"Obsidia":0.5008,"Saber":0.5192,"Beatrix":0.4953,"Belerick":0.475,"Uranus":0.4809,"Baxia":0.5026,"Khufra":0.498,"Rafaela":0.493,"Lolita":0.5785,"Zetian":0.4986,"Aulus":0.5039,"Ixia":0.5056,"Karrie":0.4966,"Claude":0.4923,"Hayabusa":0.504,"Nolan":0.5008,"Lapu-Lapu":0.493,"Kadita":0.5037,"Pharsa":0.502,"Johnson":0.4729,"Alpha":0.5008,"Valentina":0.4965,"Jawhead":0.5053,"X.Borg":0.4982,"Zilong":0.504},
@@ -12979,11 +13788,6 @@
   },
   "historia": [
     {
-      "fecha": "2026-11-27",
-      "glory": {"Masha":[0.588,0.0065],"Argus":[0.574,0.0055],"Marcel":[0.569,0.0036],"Diggie":[0.561,0.0028],"Khufra":[0.549,0.006],"Bruno":[0.544,0.0101],"Floryn":[0.54,0.0125],"Saber":[0.537,0.0087],"Minotaur":[0.536,0.0135],"Valir":[0.535,0.0133],"Aldous":[0.533,0.0041],"Xavier":[0.533,0.0183],"Irithel":[0.533,0.005],"Rafaela":[0.533,0.008],"Aulus":[0.531,0.0075],"Sun":[0.531,0.015],"Estes":[0.526,0.0063],"Obsidia":[0.525,0.0236],"Fredrinn":[0.525,0.0052],"Melissa":[0.524,0.0042],"Lolita":[0.524,0.0009],"Edith":[0.524,0.0026],"Carmilla":[0.522,0.0163],"Minsitthar":[0.521,0.0061],"Gord":[0.519,0.0045],"Lunox":[0.519,0.0094],"Freya":[0.519,0.0132],"Kalea":[0.518,0.0092],"Ling":[0.518,0.0092],"Zhask":[0.517,0.0026],"Yve":[0.516,0.0008],"Bane":[0.516,0.0028],"Benedetta":[0.516,0.0049],"Barats":[0.516,0.0071],"Natan":[0.515,0.004],"Hanabi":[0.514,0.0161],"Dyrroth":[0.514,0.0109],"Moskov":[0.514,0.011],"Guinevere":[0.513,0.0105],"Odette":[0.511,0.0042],"Kadita":[0.511,0.0088],"Cyclops":[0.511,0.0079],"Lukas":[0.508,0.0089],"Cecilion":[0.506,0.007],"Ixia":[0.506,0.0076],"Faramis":[0.505,0.0013],"Beatrix":[0.505,0.0083],"Nolan":[0.505,0.0249],"Belerick":[0.505,0.0173],"Kagura":[0.504,0.0112],"Natalia":[0.503,0.0024],"Alice":[0.503,0.0097],"Silvanna":[0.503,0.0062],"Eudora":[0.502,0.0165],"Paquito":[0.502,0.0137],"Clint":[0.502,0.0092],"Zetian":[0.501,0.0184],"Gloo":[0.501,0.0074],"Miya":[0.501,0.0135],"Leomord":[0.5,0.0032],"Yin":[0.499,0.0032],"Brody":[0.499,0.0102],"Terizla":[0.499,0.0033],"Badang":[0.499,0.0147],"Aamon":[0.497,0.0066],"Angela":[0.496,0.0194],"Kaja":[0.496,0.0091],"Sora":[0.496,0.0087],"Zhuxin":[0.495,0.0033],"Hirara":[0.495,0.0077],"Suyou":[0.494,0.0164],"Joy":[0.494,0.002],"Alucard":[0.494,0.0037],"Akai":[0.493,0.0032],"Julian":[0.493,0.0059],"Hanzo":[0.493,0.0036],"Karina":[0.491,0.0089],"Karrie":[0.49,0.0062],"Ruby":[0.49,0.0037],"X.Borg":[0.49,0.0054],"Gusion":[0.489,0.0115],"Khaleed":[0.489,0.0015],"Atlas":[0.489,0.01],"Vale":[0.489,0.003],"Lesley":[0.488,0.0201],"Harley":[0.488,0.0065],"Popol and Kupa":[0.487,0.0032],"Harith":[0.487,0.002],"Uranus":[0.487,0.0028],"Yu Zhong":[0.487,0.008],"Aurora":[0.487,0.0047],"Hilda":[0.487,0.0041],"Phoveus":[0.486,0.0032],"Yi Sun-shin":[0.485,0.0112],"Cici":[0.485,0.0075],"Claude":[0.485,0.0096],"Vexana":[0.484,0.0106],"Hayabusa":[0.484,0.0074],"Selena":[0.483,0.0138],"Thamuz":[0.483,0.006],"Novaria":[0.483,0.0112],"Layla":[0.483,0.0094],"Chip":[0.482,0.0005],"Alpha":[0.481,0.0081],"Kimmy":[0.481,0.0088],"Arlott":[0.48,0.0066],"Johnson":[0.48,0.0049],"Lylia":[0.476,0.0049],"Jawhead":[0.476,0.0025],"Martis":[0.474,0.0047],"Lapu-Lapu":[0.471,0.0041],"Wanwan":[0.471,0.0016],"Hylos":[0.47,0.0024],"Helcurt":[0.467,0.0044],"Pharsa":[0.466,0.0023],"Esmeralda":[0.465,0.0091],"Roger":[0.463,0.0024],"Luo Yi":[0.463,0.0015],"Chang'e":[0.46,0.004],"Baxia":[0.46,0.0005],"Grock":[0.458,0.003],"Nana":[0.452,0.0089],"Tigreal":[0.451,0.0165],"Balmond":[0.45,0.0033],"Zilong":[0.448,0.0032],"Chou":[0.446,0.0101],"Valentina":[0.446,0.0019],"Gatotkaca":[0.442,0.0032],"Granger":[0.44,0.0138],"Mathilda":[0.44,0.0018],"Fanny":[0.43,0.0076],"Lancelot":[0.422,0.0049],"Franco":[0.405,0.0065]},
-      "mythic": {"Argus":[0.579,0.0055],"Masha":[0.574,0.0025],"Marcel":[0.572,0.0017],"Sun":[0.552,0.0199],"Lolita":[0.552,0.0007],"Minotaur":[0.551,0.0067],"Rafaela":[0.546,0.0068],"Aldous":[0.546,0.0078],"Khufra":[0.543,0.0018],"Valir":[0.543,0.0135],"Edith":[0.542,0.0027],"Gloo":[0.541,0.0054],"Floryn":[0.54,0.007],"Carmilla":[0.54,0.0092],"Hanabi":[0.54,0.0319],"Belerick":[0.539,0.0142],"Zhask":[0.537,0.0041],"Obsidia":[0.535,0.0168],"Irithel":[0.534,0.004],"Estes":[0.534,0.0055],"Hilda":[0.531,0.0078],"Minsitthar":[0.53,0.0063],"Ling":[0.528,0.0048],"Cyclops":[0.528,0.0094],"Diggie":[0.527,0.0015],"Gord":[0.527,0.0069],"Silvanna":[0.526,0.015],"Natalia":[0.525,0.0045],"Atlas":[0.523,0.0069],"Aulus":[0.523,0.0037],"Benedetta":[0.523,0.0036],"Bruno":[0.522,0.0039],"Khaleed":[0.521,0.001],"Zetian":[0.521,0.0134],"Barats":[0.517,0.0044],"Bane":[0.517,0.003],"Terizla":[0.516,0.0036],"Lunox":[0.515,0.0035],"Johnson":[0.513,0.0102],"Akai":[0.513,0.0037],"Saber":[0.511,0.0122],"Vale":[0.511,0.0068],"Xavier":[0.511,0.009],"Popol and Kupa":[0.511,0.004],"Kagura":[0.51,0.0056],"Yve":[0.508,0.0003],"Natan":[0.508,0.0024],"X.Borg":[0.507,0.0061],"Uranus":[0.506,0.0029],"Badang":[0.506,0.0128],"Hanzo":[0.504,0.0037],"Angela":[0.504,0.016],"Guinevere":[0.503,0.0066],"Eudora":[0.503,0.0172],"Lukas":[0.503,0.0049],"Ixia":[0.502,0.009],"Layla":[0.502,0.0234],"Yin":[0.502,0.0072],"Julian":[0.501,0.0083],"Miya":[0.5,0.026],"Kadita":[0.5,0.0068],"Alice":[0.5,0.0071],"Hylos":[0.499,0.0032],"Roger":[0.499,0.003],"Karina":[0.499,0.0117],"Cici":[0.499,0.006],"Fredrinn":[0.499,0.0029],"Lylia":[0.498,0.0042],"Vexana":[0.498,0.018],"Odette":[0.498,0.006],"Hirara":[0.498,0.0047],"Thamuz":[0.497,0.0107],"Cecilion":[0.497,0.0058],"Aamon":[0.497,0.01],"Leomord":[0.497,0.0022],"Suyou":[0.496,0.0092],"Faramis":[0.495,0.0006],"Alucard":[0.495,0.0059],"Kalea":[0.493,0.0046],"Brody":[0.493,0.0062],"Melissa":[0.493,0.0043],"Ruby":[0.493,0.0027],"Paquito":[0.493,0.0096],"Clint":[0.492,0.0059],"Chang'e":[0.492,0.0079],"Novaria":[0.491,0.0136],"Aurora":[0.491,0.0064],"Sora":[0.491,0.005],"Karrie":[0.49,0.0054],"Beatrix":[0.49,0.0047],"Moskov":[0.49,0.0074],"Kaja":[0.49,0.0039],"Nolan":[0.489,0.0173],"Claude":[0.489,0.006],"Freya":[0.488,0.0097],"Helcurt":[0.488,0.0086],"Alpha":[0.488,0.0159],"Selena":[0.487,0.0113],"Jawhead":[0.486,0.005],"Lapu-Lapu":[0.486,0.003],"Yu Zhong":[0.484,0.0054],"Gusion":[0.484,0.015],"Harley":[0.483,0.0108],"Yi Sun-shin":[0.483,0.0073],"Lesley":[0.483,0.022],"Dyrroth":[0.481,0.017],"Hayabusa":[0.481,0.0076],"Esmeralda":[0.48,0.008],"Phoveus":[0.48,0.0026],"Wanwan":[0.479,0.0012],"Zhuxin":[0.478,0.0008],"Nana":[0.476,0.0213],"Martis":[0.473,0.0065],"Grock":[0.473,0.0041],"Balmond":[0.473,0.0081],"Luo Yi":[0.471,0.0017],"Kimmy":[0.471,0.0073],"Zilong":[0.471,0.0092],"Chip":[0.469,0.0003],"Pharsa":[0.469,0.0034],"Arlott":[0.465,0.0045],"Baxia":[0.456,0.0005],"Joy":[0.455,0.0008],"Tigreal":[0.452,0.0251],"Gatotkaca":[0.451,0.0074],"Chou":[0.451,0.012],"Mathilda":[0.448,0.0009],"Harith":[0.448,0.0009],"Lancelot":[0.43,0.005],"Franco":[0.421,0.0121],"Fanny":[0.419,0.006],"Valentina":[0.415,0.0006],"Granger":[0.408,0.0133]}
-    },
-    {
       "fecha": "2026-11-28",
       "glory": {"Masha":[0.589,0.0065],"Argus":[0.574,0.0056],"Marcel":[0.569,0.0036],"Diggie":[0.561,0.0028],"Khufra":[0.549,0.006],"Bruno":[0.545,0.0101],"Floryn":[0.54,0.0125],"Saber":[0.537,0.0088],"Minotaur":[0.536,0.0134],"Valir":[0.534,0.0133],"Rafaela":[0.533,0.0079],"Aldous":[0.533,0.0042],"Irithel":[0.533,0.0051],"Xavier":[0.532,0.0185],"Aulus":[0.531,0.0074],"Sun":[0.531,0.0149],"Estes":[0.526,0.0063],"Obsidia":[0.525,0.0234],"Fredrinn":[0.525,0.0053],"Lolita":[0.524,0.0009],"Melissa":[0.524,0.0042],"Edith":[0.524,0.0026],"Carmilla":[0.522,0.0162],"Minsitthar":[0.521,0.0061],"Freya":[0.52,0.0131],"Gord":[0.519,0.0045],"Lunox":[0.519,0.0093],"Kalea":[0.518,0.0091],"Ling":[0.518,0.0093],"Zhask":[0.517,0.0026],"Benedetta":[0.517,0.0049],"Bane":[0.516,0.0031],"Barats":[0.516,0.007],"Yve":[0.515,0.0008],"Hanabi":[0.515,0.0162],"Natan":[0.514,0.004],"Dyrroth":[0.514,0.011],"Moskov":[0.514,0.011],"Guinevere":[0.513,0.0107],"Kadita":[0.512,0.0088],"Odette":[0.512,0.0042],"Cyclops":[0.511,0.0079],"Lukas":[0.508,0.0088],"Cecilion":[0.506,0.007],"Ixia":[0.506,0.0076],"Faramis":[0.505,0.0013],"Nolan":[0.505,0.0244],"Beatrix":[0.505,0.0083],"Belerick":[0.505,0.0173],"Kagura":[0.504,0.0113],"Natalia":[0.503,0.0024],"Alice":[0.503,0.0096],"Silvanna":[0.503,0.0063],"Eudora":[0.502,0.0164],"Paquito":[0.502,0.0136],"Clint":[0.501,0.0092],"Zetian":[0.501,0.0184],"Gloo":[0.501,0.0074],"Miya":[0.5,0.0135],"Leomord":[0.5,0.0032],"Yin":[0.499,0.0033],"Badang":[0.499,0.0148],"Brody":[0.499,0.0102],"Terizla":[0.499,0.0033],"Zhuxin":[0.496,0.0032],"Kaja":[0.496,0.009],"Angela":[0.496,0.0193],"Sora":[0.495,0.0087],"Hirara":[0.495,0.0077],"Aamon":[0.495,0.0069],"Joy":[0.494,0.002],"Suyou":[0.494,0.0165],"Alucard":[0.494,0.0037],"Akai":[0.494,0.0033],"Julian":[0.493,0.0059],"Hanzo":[0.492,0.0036],"Karrie":[0.492,0.0062],"Karina":[0.49,0.0089],"Ruby":[0.49,0.0037],"X.Borg":[0.49,0.0054],"Khaleed":[0.49,0.0015],"Gusion":[0.489,0.0116],"Atlas":[0.489,0.0099],"Vale":[0.489,0.003],"Popol and Kupa":[0.489,0.003],"Harley":[0.488,0.0065],"Lesley":[0.487,0.0203],"Uranus":[0.487,0.0028],"Yu Zhong":[0.487,0.008],"Harith":[0.487,0.002],"Aurora":[0.486,0.0047],"Hilda":[0.486,0.0042],"Phoveus":[0.486,0.0032],"Yi Sun-shin":[0.485,0.0112],"Vexana":[0.485,0.0105],"Claude":[0.484,0.0096],"Cici":[0.484,0.0073],"Hayabusa":[0.484,0.0074],"Selena":[0.483,0.0137],"Thamuz":[0.483,0.006],"Novaria":[0.483,0.0113],"Layla":[0.483,0.0094],"Chip":[0.481,0.0005],"Kimmy":[0.481,0.0087],"Arlott":[0.481,0.0065],"Alpha":[0.481,0.008],"Johnson":[0.48,0.0049],"Lylia":[0.476,0.0049],"Jawhead":[0.476,0.0025],"Martis":[0.474,0.0047],"Lapu-Lapu":[0.471,0.0041],"Wanwan":[0.471,0.0016],"Hylos":[0.47,0.0025],"Helcurt":[0.468,0.0044],"Pharsa":[0.467,0.0023],"Esmeralda":[0.466,0.0091],"Roger":[0.464,0.0024],"Luo Yi":[0.463,0.0015],"Chang'e":[0.46,0.004],"Baxia":[0.459,0.0005],"Grock":[0.459,0.003],"Nana":[0.452,0.009],"Tigreal":[0.451,0.0166],"Balmond":[0.45,0.0033],"Zilong":[0.448,0.0032],"Chou":[0.446,0.0101],"Valentina":[0.446,0.0019],"Gatotkaca":[0.442,0.0032],"Granger":[0.44,0.0138],"Mathilda":[0.44,0.0018],"Fanny":[0.43,0.0076],"Lancelot":[0.422,0.0049],"Franco":[0.405,0.0066]},
       "mythic": {"Argus":[0.579,0.0056],"Masha":[0.573,0.0024],"Marcel":[0.572,0.0017],"Lolita":[0.554,0.0007],"Sun":[0.553,0.0199],"Minotaur":[0.551,0.0066],"Rafaela":[0.546,0.0067],"Aldous":[0.545,0.0079],"Khufra":[0.544,0.0018],"Valir":[0.543,0.0135],"Edith":[0.542,0.0027],"Gloo":[0.541,0.0054],"Hanabi":[0.54,0.0321],"Belerick":[0.54,0.0141],"Carmilla":[0.54,0.0091],"Floryn":[0.539,0.0069],"Zhask":[0.537,0.0042],"Obsidia":[0.534,0.0167],"Irithel":[0.533,0.004],"Estes":[0.533,0.0054],"Hilda":[0.532,0.0078],"Minsitthar":[0.53,0.0063],"Ling":[0.529,0.0048],"Diggie":[0.528,0.0015],"Cyclops":[0.528,0.0094],"Gord":[0.526,0.007],"Silvanna":[0.526,0.0152],"Natalia":[0.525,0.0045],"Atlas":[0.524,0.0068],"Benedetta":[0.523,0.0035],"Bruno":[0.523,0.0039],"Aulus":[0.522,0.0036],"Khaleed":[0.522,0.001],"Zetian":[0.52,0.0133],"Barats":[0.518,0.0044],"Bane":[0.517,0.0032],"Terizla":[0.516,0.0036],"Lunox":[0.515,0.0034],"Johnson":[0.513,0.0102],"Akai":[0.513,0.0037],"Yve":[0.511,0.0003],"Popol and Kupa":[0.511,0.0039],"Vale":[0.511,0.0068],"Saber":[0.511,0.0123],"Kagura":[0.51,0.0055],"Natan":[0.509,0.0024],"Xavier":[0.509,0.0092],"X.Borg":[0.507,0.0062],"Uranus":[0.506,0.0029],"Badang":[0.506,0.0127],"Hanzo":[0.504,0.0037],"Angela":[0.503,0.016],"Eudora":[0.503,0.0173],"Guinevere":[0.503,0.0067],"Lukas":[0.502,0.0048],"Ixia":[0.502,0.009],"Yin":[0.502,0.0072],"Layla":[0.502,0.0232],"Julian":[0.501,0.0083],"Hylos":[0.5,0.0032],"Kadita":[0.5,0.0067],"Roger":[0.499,0.003],"Fredrinn":[0.499,0.0029],"Miya":[0.499,0.0262],"Alice":[0.499,0.0069],"Karina":[0.499,0.0118],"Cici":[0.498,0.0059],"Vexana":[0.498,0.018],"Odette":[0.498,0.006],"Lylia":[0.498,0.0042],"Cecilion":[0.497,0.0058],"Thamuz":[0.497,0.0108],"Hirara":[0.497,0.0047],"Leomord":[0.497,0.0022],"Suyou":[0.496,0.0092],"Aamon":[0.496,0.0105],"Alucard":[0.495,0.0058],"Faramis":[0.494,0.0005],"Kalea":[0.494,0.0045],"Brody":[0.494,0.0061],"Ruby":[0.493,0.0027],"Melissa":[0.493,0.0043],"Paquito":[0.492,0.0096],"Chang'e":[0.492,0.0079],"Clint":[0.491,0.0059],"Aurora":[0.491,0.0065],"Karrie":[0.491,0.0054],"Novaria":[0.491,0.0136],"Moskov":[0.49,0.0074],"Sora":[0.49,0.0049],"Kaja":[0.49,0.0039],"Nolan":[0.49,0.0169],"Beatrix":[0.49,0.0047],"Claude":[0.489,0.0059],"Freya":[0.488,0.0096],"Helcurt":[0.488,0.0086],"Alpha":[0.488,0.0159],"Selena":[0.487,0.0112],"Lapu-Lapu":[0.487,0.003],"Jawhead":[0.486,0.0051],"Gusion":[0.484,0.015],"Yu Zhong":[0.483,0.0054],"Yi Sun-shin":[0.483,0.0073],"Harley":[0.483,0.0108],"Lesley":[0.483,0.0221],"Dyrroth":[0.481,0.0171],"Esmeralda":[0.481,0.008],"Hayabusa":[0.48,0.0076],"Phoveus":[0.48,0.0026],"Wanwan":[0.477,0.0012],"Nana":[0.476,0.0213],"Zhuxin":[0.475,0.0008],"Grock":[0.474,0.0041],"Balmond":[0.473,0.0082],"Martis":[0.473,0.0064],"Kimmy":[0.471,0.0072],"Luo Yi":[0.471,0.0017],"Chip":[0.471,0.0003],"Zilong":[0.471,0.0093],"Pharsa":[0.469,0.0035],"Arlott":[0.466,0.0045],"Baxia":[0.458,0.0005],"Joy":[0.454,0.0008],"Tigreal":[0.453,0.0252],"Gatotkaca":[0.452,0.0074],"Chou":[0.451,0.012],"Mathilda":[0.45,0.0009],"Harith":[0.447,0.0009],"Lancelot":[0.43,0.005],"Franco":[0.421,0.0121],"Fanny":[0.42,0.006],"Valentina":[0.416,0.0006],"Granger":[0.408,0.0133]}
@@ -13014,6 +13818,11 @@
     },
     {
       "fecha": "2026-12-06",
+      "glory": {"Masha":[0.59,0.0062],"Argus":[0.573,0.0058],"Marcel":[0.567,0.0034],"Diggie":[0.559,0.0028],"Khufra":[0.553,0.006],"Bruno":[0.55,0.0107],"Floryn":[0.539,0.0126],"Minotaur":[0.538,0.0128],"Rafaela":[0.535,0.0076],"Aulus":[0.534,0.0057],"Saber":[0.534,0.009],"Valir":[0.534,0.0139],"Irithel":[0.533,0.0051],"Aldous":[0.531,0.0046],"Xavier":[0.528,0.0206],"Lolita":[0.528,0.0009],"Sun":[0.527,0.0147],"Freya":[0.526,0.0133],"Fredrinn":[0.525,0.006],"Estes":[0.524,0.0061],"Obsidia":[0.524,0.0223],"Kalea":[0.523,0.0084],"Carmilla":[0.523,0.0158],"Minsitthar":[0.522,0.0061],"Edith":[0.521,0.0025],"Lunox":[0.52,0.0089],"Melissa":[0.52,0.0039],"Barats":[0.52,0.0062],"Gord":[0.519,0.0045],"Ling":[0.517,0.0094],"Zhask":[0.516,0.0027],"Bane":[0.516,0.0049],"Hanabi":[0.515,0.017],"Benedetta":[0.515,0.005],"Dyrroth":[0.513,0.0112],"Natan":[0.512,0.0039],"Yve":[0.512,0.0008],"Guinevere":[0.512,0.0115],"Kadita":[0.512,0.0088],"Moskov":[0.51,0.0109],"Cyclops":[0.51,0.0078],"Odette":[0.51,0.0043],"Lukas":[0.51,0.0079],"Faramis":[0.508,0.0012],"Nolan":[0.507,0.0207],"Silvanna":[0.506,0.0067],"Cecilion":[0.506,0.0072],"Joy":[0.506,0.0024],"Belerick":[0.506,0.0165],"Kagura":[0.506,0.0102],"Popol and Kupa":[0.505,0.0026],"Ixia":[0.504,0.0077],"Eudora":[0.504,0.0162],"Gloo":[0.504,0.0075],"Beatrix":[0.503,0.0085],"Natalia":[0.503,0.0025],"Clint":[0.502,0.0088],"Leomord":[0.502,0.0028],"Miya":[0.501,0.0138],"Paquito":[0.501,0.013],"Alice":[0.501,0.0084],"Zetian":[0.501,0.0181],"Brody":[0.5,0.0099],"Terizla":[0.5,0.0032],"Yin":[0.499,0.0035],"Badang":[0.498,0.0149],"Zhuxin":[0.498,0.0027],"Karrie":[0.497,0.0064],"Hirara":[0.497,0.0076],"Akai":[0.497,0.0033],"Kaja":[0.496,0.0083],"Sora":[0.495,0.0086],"Hanzo":[0.495,0.0037],"Alucard":[0.495,0.0035],"Khaleed":[0.494,0.0014],"Angela":[0.494,0.0191],"Vale":[0.493,0.0031],"Karina":[0.492,0.0091],"Julian":[0.492,0.0059],"Atlas":[0.491,0.0093],"Ruby":[0.491,0.0037],"Uranus":[0.49,0.0028],"Aamon":[0.49,0.0073],"Gusion":[0.489,0.0119],"Suyou":[0.489,0.0229],"Hilda":[0.489,0.0045],"X.Borg":[0.488,0.0052],"Yu Zhong":[0.488,0.008],"Lesley":[0.487,0.0212],"Harley":[0.486,0.0064],"Harith":[0.486,0.0022],"Phoveus":[0.486,0.0031],"Vexana":[0.486,0.0101],"Yi Sun-shin":[0.485,0.0111],"Thamuz":[0.484,0.0054],"Selena":[0.484,0.0132],"Aurora":[0.483,0.0052],"Novaria":[0.483,0.0118],"Layla":[0.483,0.0092],"Chip":[0.482,0.0006],"Johnson":[0.482,0.0054],"Cici":[0.482,0.0062],"Hayabusa":[0.481,0.0078],"Claude":[0.48,0.0092],"Alpha":[0.48,0.0075],"Arlott":[0.479,0.0066],"Kimmy":[0.479,0.008],"Lylia":[0.477,0.0056],"Jawhead":[0.477,0.0027],"Martis":[0.475,0.0044],"Wanwan":[0.471,0.0016],"Hylos":[0.471,0.0025],"Lapu-Lapu":[0.471,0.004],"Pharsa":[0.469,0.0023],"Helcurt":[0.468,0.0047],"Esmeralda":[0.467,0.0089],"Roger":[0.465,0.0022],"Chang'e":[0.462,0.004],"Luo Yi":[0.461,0.0014],"Grock":[0.46,0.0032],"Baxia":[0.454,0.0005],"Nana":[0.454,0.0092],"Balmond":[0.453,0.0034],"Tigreal":[0.451,0.0172],"Zilong":[0.451,0.0034],"Mathilda":[0.448,0.002],"Chou":[0.446,0.0103],"Valentina":[0.445,0.0017],"Gatotkaca":[0.442,0.0032],"Granger":[0.44,0.0143],"Fanny":[0.429,0.0076],"Lancelot":[0.421,0.0049],"Franco":[0.418,0.0074]},
+      "mythic": {"Argus":[0.58,0.0057],"Masha":[0.572,0.0022],"Marcel":[0.57,0.0016],"Sun":[0.555,0.0197],"Lolita":[0.554,0.0007],"Minotaur":[0.55,0.0062],"Khufra":[0.547,0.0017],"Rafaela":[0.547,0.0066],"Gloo":[0.544,0.0056],"Valir":[0.542,0.0139],"Aldous":[0.542,0.0081],"Hanabi":[0.542,0.0338],"Belerick":[0.541,0.0141],"Edith":[0.54,0.0027],"Carmilla":[0.538,0.0089],"Zhask":[0.538,0.0043],"Floryn":[0.537,0.0067],"Hilda":[0.535,0.0077],"Obsidia":[0.534,0.0163],"Estes":[0.532,0.0053],"Irithel":[0.532,0.004],"Minsitthar":[0.532,0.0062],"Khaleed":[0.53,0.001],"Ling":[0.53,0.0046],"Silvanna":[0.528,0.0158],"Atlas":[0.527,0.0062],"Gord":[0.526,0.0072],"Cyclops":[0.524,0.0095],"Bruno":[0.524,0.0039],"Benedetta":[0.523,0.0034],"Natalia":[0.523,0.0044],"Aulus":[0.522,0.0029],"Diggie":[0.521,0.0015],"Popol and Kupa":[0.521,0.0035],"Barats":[0.52,0.004],"Zetian":[0.52,0.0128],"Lunox":[0.516,0.0032],"Johnson":[0.515,0.0105],"Akai":[0.515,0.0036],"Terizla":[0.515,0.0035],"Bane":[0.514,0.0049],"Kagura":[0.512,0.005],"Vale":[0.512,0.0071],"Saber":[0.509,0.0127],"X.Borg":[0.508,0.006],"Eudora":[0.507,0.0176],"Natan":[0.507,0.0023],"Uranus":[0.506,0.0028],"Badang":[0.504,0.0126],"Hanzo":[0.503,0.0037],"Fredrinn":[0.503,0.0031],"Yin":[0.503,0.0078],"Angela":[0.503,0.0155],"Guinevere":[0.502,0.0067],"Lukas":[0.502,0.0043],"Hylos":[0.502,0.0031],"Xavier":[0.501,0.0098],"Layla":[0.501,0.0225],"Julian":[0.501,0.0084],"Miya":[0.5,0.0272],"Roger":[0.5,0.0028],"Kadita":[0.499,0.0065],"Karina":[0.499,0.0121],"Ixia":[0.499,0.0094],"Hirara":[0.499,0.0044],"Odette":[0.498,0.0062],"Yve":[0.498,0.0003],"Lylia":[0.497,0.0045],"Vexana":[0.497,0.0177],"Brody":[0.497,0.0057],"Cici":[0.496,0.0055],"Alice":[0.496,0.0062],"Thamuz":[0.496,0.0107],"Ruby":[0.495,0.0026],"Kalea":[0.495,0.0042],"Chang'e":[0.495,0.0079],"Cecilion":[0.494,0.0059],"Leomord":[0.494,0.0018],"Suyou":[0.494,0.0123],"Alucard":[0.494,0.0055],"Aamon":[0.494,0.0121],"Kaja":[0.493,0.0035],"Novaria":[0.492,0.0138],"Paquito":[0.491,0.0092],"Clint":[0.491,0.0057],"Karrie":[0.49,0.0056],"Freya":[0.49,0.0096],"Beatrix":[0.489,0.0046],"Melissa":[0.489,0.0043],"Nolan":[0.489,0.0146],"Aurora":[0.489,0.0074],"Selena":[0.489,0.0105],"Sora":[0.488,0.0048],"Helcurt":[0.487,0.009],"Alpha":[0.487,0.016],"Faramis":[0.486,0.0005],"Jawhead":[0.486,0.0053],"Moskov":[0.486,0.0072],"Yu Zhong":[0.485,0.0053],"Lapu-Lapu":[0.484,0.0029],"Gusion":[0.483,0.0147],"Claude":[0.483,0.0056],"Yi Sun-shin":[0.482,0.007],"Esmeralda":[0.482,0.0075],"Phoveus":[0.482,0.0024],"Harley":[0.482,0.0108],"Dyrroth":[0.481,0.0178],"Lesley":[0.48,0.0223],"Nana":[0.478,0.0216],"Grock":[0.478,0.0041],"Zhuxin":[0.477,0.0007],"Wanwan":[0.475,0.0012],"Chip":[0.475,0.0003],"Hayabusa":[0.474,0.0075],"Balmond":[0.472,0.0085],"Martis":[0.472,0.0062],"Luo Yi":[0.471,0.0015],"Zilong":[0.471,0.01],"Pharsa":[0.471,0.0035],"Kimmy":[0.47,0.0068],"Joy":[0.468,0.0009],"Arlott":[0.464,0.0044],"Baxia":[0.463,0.0005],"Mathilda":[0.457,0.0009],"Gatotkaca":[0.455,0.0076],"Tigreal":[0.453,0.0249],"Harith":[0.448,0.0009],"Chou":[0.448,0.0122],"Franco":[0.433,0.0127],"Lancelot":[0.428,0.0047],"Fanny":[0.42,0.0059],"Valentina":[0.418,0.0005],"Granger":[0.408,0.0131]}
+    },
+    {
+      "fecha": "2026-12-07",
       "glory": {"Masha":[0.59,0.0062],"Argus":[0.573,0.0058],"Marcel":[0.567,0.0034],"Diggie":[0.559,0.0028],"Khufra":[0.553,0.006],"Bruno":[0.55,0.0107],"Floryn":[0.539,0.0126],"Minotaur":[0.538,0.0128],"Rafaela":[0.535,0.0076],"Aulus":[0.534,0.0057],"Saber":[0.534,0.009],"Valir":[0.534,0.0139],"Irithel":[0.533,0.0051],"Aldous":[0.531,0.0046],"Xavier":[0.528,0.0206],"Lolita":[0.528,0.0009],"Sun":[0.527,0.0147],"Freya":[0.526,0.0133],"Fredrinn":[0.525,0.006],"Estes":[0.524,0.0061],"Obsidia":[0.524,0.0223],"Kalea":[0.523,0.0084],"Carmilla":[0.523,0.0158],"Minsitthar":[0.522,0.0061],"Edith":[0.521,0.0025],"Lunox":[0.52,0.0089],"Melissa":[0.52,0.0039],"Barats":[0.52,0.0062],"Gord":[0.519,0.0045],"Ling":[0.517,0.0094],"Zhask":[0.516,0.0027],"Bane":[0.516,0.0049],"Hanabi":[0.515,0.017],"Benedetta":[0.515,0.005],"Dyrroth":[0.513,0.0112],"Natan":[0.512,0.0039],"Yve":[0.512,0.0008],"Guinevere":[0.512,0.0115],"Kadita":[0.512,0.0088],"Moskov":[0.51,0.0109],"Cyclops":[0.51,0.0078],"Odette":[0.51,0.0043],"Lukas":[0.51,0.0079],"Faramis":[0.508,0.0012],"Nolan":[0.507,0.0207],"Silvanna":[0.506,0.0067],"Cecilion":[0.506,0.0072],"Joy":[0.506,0.0024],"Belerick":[0.506,0.0165],"Kagura":[0.506,0.0102],"Popol and Kupa":[0.505,0.0026],"Ixia":[0.504,0.0077],"Eudora":[0.504,0.0162],"Gloo":[0.504,0.0075],"Beatrix":[0.503,0.0085],"Natalia":[0.503,0.0025],"Clint":[0.502,0.0088],"Leomord":[0.502,0.0028],"Miya":[0.501,0.0138],"Paquito":[0.501,0.013],"Alice":[0.501,0.0084],"Zetian":[0.501,0.0181],"Brody":[0.5,0.0099],"Terizla":[0.5,0.0032],"Yin":[0.499,0.0035],"Badang":[0.498,0.0149],"Zhuxin":[0.498,0.0027],"Karrie":[0.497,0.0064],"Hirara":[0.497,0.0076],"Akai":[0.497,0.0033],"Kaja":[0.496,0.0083],"Sora":[0.495,0.0086],"Hanzo":[0.495,0.0037],"Alucard":[0.495,0.0035],"Khaleed":[0.494,0.0014],"Angela":[0.494,0.0191],"Vale":[0.493,0.0031],"Karina":[0.492,0.0091],"Julian":[0.492,0.0059],"Atlas":[0.491,0.0093],"Ruby":[0.491,0.0037],"Uranus":[0.49,0.0028],"Aamon":[0.49,0.0073],"Gusion":[0.489,0.0119],"Suyou":[0.489,0.0229],"Hilda":[0.489,0.0045],"X.Borg":[0.488,0.0052],"Yu Zhong":[0.488,0.008],"Lesley":[0.487,0.0212],"Harley":[0.486,0.0064],"Harith":[0.486,0.0022],"Phoveus":[0.486,0.0031],"Vexana":[0.486,0.0101],"Yi Sun-shin":[0.485,0.0111],"Thamuz":[0.484,0.0054],"Selena":[0.484,0.0132],"Aurora":[0.483,0.0052],"Novaria":[0.483,0.0118],"Layla":[0.483,0.0092],"Chip":[0.482,0.0006],"Johnson":[0.482,0.0054],"Cici":[0.482,0.0062],"Hayabusa":[0.481,0.0078],"Claude":[0.48,0.0092],"Alpha":[0.48,0.0075],"Arlott":[0.479,0.0066],"Kimmy":[0.479,0.008],"Lylia":[0.477,0.0056],"Jawhead":[0.477,0.0027],"Martis":[0.475,0.0044],"Wanwan":[0.471,0.0016],"Hylos":[0.471,0.0025],"Lapu-Lapu":[0.471,0.004],"Pharsa":[0.469,0.0023],"Helcurt":[0.468,0.0047],"Esmeralda":[0.467,0.0089],"Roger":[0.465,0.0022],"Chang'e":[0.462,0.004],"Luo Yi":[0.461,0.0014],"Grock":[0.46,0.0032],"Baxia":[0.454,0.0005],"Nana":[0.454,0.0092],"Balmond":[0.453,0.0034],"Tigreal":[0.451,0.0172],"Zilong":[0.451,0.0034],"Mathilda":[0.448,0.002],"Chou":[0.446,0.0103],"Valentina":[0.445,0.0017],"Gatotkaca":[0.442,0.0032],"Granger":[0.44,0.0143],"Fanny":[0.429,0.0076],"Lancelot":[0.421,0.0049],"Franco":[0.418,0.0074]},
       "mythic": {"Argus":[0.58,0.0057],"Masha":[0.572,0.0022],"Marcel":[0.57,0.0016],"Sun":[0.555,0.0197],"Lolita":[0.554,0.0007],"Minotaur":[0.55,0.0062],"Khufra":[0.547,0.0017],"Rafaela":[0.547,0.0066],"Gloo":[0.544,0.0056],"Valir":[0.542,0.0139],"Aldous":[0.542,0.0081],"Hanabi":[0.542,0.0338],"Belerick":[0.541,0.0141],"Edith":[0.54,0.0027],"Carmilla":[0.538,0.0089],"Zhask":[0.538,0.0043],"Floryn":[0.537,0.0067],"Hilda":[0.535,0.0077],"Obsidia":[0.534,0.0163],"Estes":[0.532,0.0053],"Irithel":[0.532,0.004],"Minsitthar":[0.532,0.0062],"Khaleed":[0.53,0.001],"Ling":[0.53,0.0046],"Silvanna":[0.528,0.0158],"Atlas":[0.527,0.0062],"Gord":[0.526,0.0072],"Cyclops":[0.524,0.0095],"Bruno":[0.524,0.0039],"Benedetta":[0.523,0.0034],"Natalia":[0.523,0.0044],"Aulus":[0.522,0.0029],"Diggie":[0.521,0.0015],"Popol and Kupa":[0.521,0.0035],"Barats":[0.52,0.004],"Zetian":[0.52,0.0128],"Lunox":[0.516,0.0032],"Johnson":[0.515,0.0105],"Akai":[0.515,0.0036],"Terizla":[0.515,0.0035],"Bane":[0.514,0.0049],"Kagura":[0.512,0.005],"Vale":[0.512,0.0071],"Saber":[0.509,0.0127],"X.Borg":[0.508,0.006],"Eudora":[0.507,0.0176],"Natan":[0.507,0.0023],"Uranus":[0.506,0.0028],"Badang":[0.504,0.0126],"Hanzo":[0.503,0.0037],"Fredrinn":[0.503,0.0031],"Yin":[0.503,0.0078],"Angela":[0.503,0.0155],"Guinevere":[0.502,0.0067],"Lukas":[0.502,0.0043],"Hylos":[0.502,0.0031],"Xavier":[0.501,0.0098],"Layla":[0.501,0.0225],"Julian":[0.501,0.0084],"Miya":[0.5,0.0272],"Roger":[0.5,0.0028],"Kadita":[0.499,0.0065],"Karina":[0.499,0.0121],"Ixia":[0.499,0.0094],"Hirara":[0.499,0.0044],"Odette":[0.498,0.0062],"Yve":[0.498,0.0003],"Lylia":[0.497,0.0045],"Vexana":[0.497,0.0177],"Brody":[0.497,0.0057],"Cici":[0.496,0.0055],"Alice":[0.496,0.0062],"Thamuz":[0.496,0.0107],"Ruby":[0.495,0.0026],"Kalea":[0.495,0.0042],"Chang'e":[0.495,0.0079],"Cecilion":[0.494,0.0059],"Leomord":[0.494,0.0018],"Suyou":[0.494,0.0123],"Alucard":[0.494,0.0055],"Aamon":[0.494,0.0121],"Kaja":[0.493,0.0035],"Novaria":[0.492,0.0138],"Paquito":[0.491,0.0092],"Clint":[0.491,0.0057],"Karrie":[0.49,0.0056],"Freya":[0.49,0.0096],"Beatrix":[0.489,0.0046],"Melissa":[0.489,0.0043],"Nolan":[0.489,0.0146],"Aurora":[0.489,0.0074],"Selena":[0.489,0.0105],"Sora":[0.488,0.0048],"Helcurt":[0.487,0.009],"Alpha":[0.487,0.016],"Faramis":[0.486,0.0005],"Jawhead":[0.486,0.0053],"Moskov":[0.486,0.0072],"Yu Zhong":[0.485,0.0053],"Lapu-Lapu":[0.484,0.0029],"Gusion":[0.483,0.0147],"Claude":[0.483,0.0056],"Yi Sun-shin":[0.482,0.007],"Esmeralda":[0.482,0.0075],"Phoveus":[0.482,0.0024],"Harley":[0.482,0.0108],"Dyrroth":[0.481,0.0178],"Lesley":[0.48,0.0223],"Nana":[0.478,0.0216],"Grock":[0.478,0.0041],"Zhuxin":[0.477,0.0007],"Wanwan":[0.475,0.0012],"Chip":[0.475,0.0003],"Hayabusa":[0.474,0.0075],"Balmond":[0.472,0.0085],"Martis":[0.472,0.0062],"Luo Yi":[0.471,0.0015],"Zilong":[0.471,0.01],"Pharsa":[0.471,0.0035],"Kimmy":[0.47,0.0068],"Joy":[0.468,0.0009],"Arlott":[0.464,0.0044],"Baxia":[0.463,0.0005],"Mathilda":[0.457,0.0009],"Gatotkaca":[0.455,0.0076],"Tigreal":[0.453,0.0249],"Harith":[0.448,0.0009],"Chou":[0.448,0.0122],"Franco":[0.433,0.0127],"Lancelot":[0.428,0.0047],"Fanny":[0.42,0.0059],"Valentina":[0.418,0.0005],"Granger":[0.408,0.0131]}
     }
