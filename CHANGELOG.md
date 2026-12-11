@@ -8,6 +8,15 @@ que esto no se olvida.
 Criterio: `0.X.0` cuando cambia cómo decide la app o qué hace; `0.0.X` para
 correcciones.
 
+## 4.0.10
+
+- Nada cambia en la app: es una corrección de sus comprobaciones. La tier
+  list de mlbb.gg que traen los datos es del 26 de noviembre y, como pasa de
+  dos semanas, la app ya no la enseña en las tarjetas (así está pensado); una
+  prueba de navegador seguía esperándola y se quedó en rojo. Ahora comprueba
+  las dos cosas según la fecha: con tier vigente, que salga la letra; caducada,
+  que no salga.
+
 ## 4.0.9
 
 - Nada cambia en la app: es una corrección de sus comprobaciones. Con el meta
