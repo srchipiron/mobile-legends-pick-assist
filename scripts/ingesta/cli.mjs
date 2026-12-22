@@ -137,6 +137,11 @@ export async function main(argv = process.argv.slice(2)) {
   const speciality = { pedidos: heroList.length, ok: leidas.filter((f) => f.speciality).length, errores: fichas?.errores ?? [] };
   const dano = { ok: leidas.filter((f) => f.damage).length, conservados: heroList.filter((h) => h.damage && conDanoAntes.has(h.name)).length, sin: heroList.filter((h) => !h.damage).length };
   if (fichas) console.log(`  · fichas: ${leidas.length}/${heroList.length} heroes`);
+  if (fichas) {
+    const { total, nombres, muestra } = fichas.etiquetas;
+    const orden = Object.entries(nombres).sort((a, b) => b[1] - a[1]).slice(0, 25);
+    console.log(`  · etiquetas de ${total} habilidades: ${JSON.stringify(Object.fromEntries(orden))} · ${muestra}`);
+  }
   console.log(`  · tipo de dano: ${heroList.length - dano.sin}/${heroList.length} heroes`);
 
   // Cruces de TODOS los héroes (la app recomienda para las cinco líneas), con el mismo catálogo que la app.

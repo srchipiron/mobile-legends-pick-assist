@@ -97,6 +97,7 @@ test('1. con la API sana se llama a todo y sale lo servido, sin campos muertos n
   eq(d.counters.Atlas?.Layla, 0.53, 'no ha elegido la ruta con MÁS cruces');
   ok(/^4 pares .*academy/.test(d.diagnostics.rutasMedidas?.counter ?? ''), `rutas medidas: ${JSON.stringify(d.diagnostics.rutasMedidas)}`);
   eq(api.golpes.user ?? 0, 0, 'la ingesta ha llamado a una ruta de la cuenta (/api/user/)');
+  ok(/etiquetas de [1-9]\d* habilidades: \{[^}]*"CC":[1-9]/.test(salida), 'el registro no dice qué etiquetas de habilidad llegan');
   ok(!/prohibida|\/api\/user\//.test(salida + JSON.stringify(d.diagnostics)), 'el descubrimiento ofrece una ruta de la cuenta como candidata');
   eq(d.synergies.Atlas?.Tigreal, 0.48);
   const obj = d.equipment?.['90001'];

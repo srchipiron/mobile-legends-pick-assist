@@ -8,6 +8,14 @@ que esto no se olvida.
 Criterio: `0.X.0` cuando cambia cómo decide la app o qué hace; `0.0.X` para
 correcciones.
 
+## 4.0.11
+
+- Nada cambia en la app: es una ayuda para arreglar la actualización de datos,
+  parada desde el 17 de diciembre. Desde ese día casi no se reconoce
+  qué habilidades controlan o limpian y la app, a propósito, se queda con los
+  datos del día 16 antes que perderlas. Ahora cada actualización deja escrito
+  cómo llegan esas etiquetas, para poder leerlas otra vez.
+
 ## 4.0.10
 
 - Nada cambia en la app: es una corrección de sus comprobaciones. La tier

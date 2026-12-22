@@ -82,7 +82,9 @@ luego `--out` (los workflows escriben a un temporal que no existe). Orden:
 
 1. Lista de héroes (o la guardada). Fichas: cada héroe hereda por nombre
    `damage, habilidades, retrato, cara, speciality, kitTexto, kitCifras` y lo
-   que llega manda (`habilidades` siempre, aunque vacía).
+   que llega manda (`habilidades` siempre, aunque vacía). La línea «etiquetas
+   de N habilidades» del registro (`contarEtiquetas`) dice qué `tagname` llegan
+   y una muestra: si `conHabilidades` se hunde, se mira ahí.
 2. Estadísticas a 7 días de `ranks` (el pedido y su respaldo se añaden
    siempre); los fallos de paso (5xx, 429) se repiten tras 20 y 60 s
    (`REINTENTOS_ESTADISTICAS_MS`; sin red o 4xx, no). Ventana de 3 días igual,

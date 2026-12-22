@@ -4,7 +4,7 @@
  */
 
 import { buscarRecurso, callRoute } from './descarga.mjs';
-import { extraerLineas, extraerRol, leerFicha, leerObjetos, leerTalentos, recogerBuilds, recogerCurva, recogerWinrateLinea } from './extraccion.mjs';
+import { contarEtiquetas, extraerLineas, extraerRol, leerFicha, leerObjetos, leerTalentos, recogerBuilds, recogerCurva, recogerWinrateLinea } from './extraccion.mjs';
 import { NAME_KEYS, asRate, idPrincipal, pick } from './relaciones.mjs';
 import { LINEAS } from '../../src/motor/catalogo.js';
 
@@ -59,21 +59,23 @@ export async function pedirEstadisticas(ctx, rank, dias = ctx.op.dias) {
   return stats;
 }
 
-/** La ficha de cada héroe (por id o nombre), una petición cada uno. `{ fichas, errores }`; no lanza. */
+/** La ficha de cada héroe (por id o nombre), una petición cada uno. `{ fichas, errores, etiquetas }`; no lanza. */
 export async function pedirFichas(ctx, heroes) {
   const fichas = {};
   const errores = [];
-  if (!ctx.rutas?.detail || !heroes.length) return { fichas, errores };
+  const etiquetas = contarEtiquetas(null);
+  if (!ctx.rutas?.detail || !heroes.length) return { fichas, errores, etiquetas };
   for (const h of heroes) {
     try {
       const { data } = await callRoute(ctx.rutas.detail, { lang: 'en' }, h.id ?? h.name);
       fichas[h.name] = leerFicha(data);
+      contarEtiquetas(data, etiquetas);
     } catch (err) {
       if (errores.length < 4) errores.push(`${h.name}: ${err.message}`);
     }
     await ctx.sleep(250);
   }
-  return { fichas, errores };
+  return { fichas, errores, etiquetas };
 }
 
 /**

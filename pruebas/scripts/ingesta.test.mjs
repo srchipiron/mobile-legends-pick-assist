@@ -6,7 +6,7 @@
  */
 import { createServer } from 'node:http';
 import { test, ok, eq } from '../ayuda.mjs';
-import { extraerLineas, extraerRol, extraerHabilidades, recogerCurva, TRAMOS_CURVA, huellaTexto, huellaDeHabilidades, extraerCara, urlOriginal, HONDURA } from '../../scripts/ingesta/extraccion.mjs';
+import { contarEtiquetas, extraerLineas, extraerRol, extraerHabilidades, recogerCurva, TRAMOS_CURVA, huellaTexto, huellaDeHabilidades, extraerCara, urlOriginal, HONDURA } from '../../scripts/ingesta/extraccion.mjs';
 import { pedirEstadisticas } from '../../scripts/ingesta/peticiones.mjs';
 import { TRAMOS } from '../../src/motor/fases.js';
 import { callRoute, request } from '../../scripts/ingesta/descarga.mjs';
@@ -308,6 +308,20 @@ test('el winrate por línea se funde PAR A PAR: lo de hoy manda, lo que falla ho
   eq(conservados, 2, 'no cuenta los pares conservados');
   // Sin nada guardado es lo descargado, tal cual.
   eq(JSON.stringify(fundirPorHeroeYLinea(undefined, { B: { roam: 0.49 } }, heroes).valores), JSON.stringify({ B: { roam: 0.49 } }));
+});
+
+test('el registro cuenta las etiquetas de habilidad como llegan, también si la API las renombra o las quita (4.0.11)', () => {
+  const ficha = (...skilllist) => ({ data: { skill: [{ skilllist }] } });
+  const cuenta = contarEtiquetas(ficha(
+    { skillname: 'A', skilldesc: 'x', skilltag: [{ tagname: 'CC' }, { tagname: 'AOE' }] },
+    { skillname: 'B', skilldesc: 'x', skilltag: [{ tagname: 'CC' }] },
+  ));
+  contarEtiquetas(ficha({ skillname: 'C', skilltag: [{ tagname: 'Control' }] }, { skillname: 'D', tags: ['CC'] }), cuenta);
+  eq(JSON.stringify([cuenta.total, cuenta.nombres]), JSON.stringify([4, { CC: 2, AOE: 1, Control: 1, '(sin etiqueta)': 1 }]));
+  ok(cuenta.muestra.includes('skillname,skilldesc,skilltag') && cuenta.muestra.includes('"tagname":"CC"'), cuenta.muestra);
+  // Sin `skilltag`, la muestra enseña los campos que sí llegan: ahí se ve el nombre nuevo.
+  const sin = contarEtiquetas(ficha({ skillname: 'D', tags: ['CC'] })).muestra;
+  ok(sin.includes('skillname,tags') && sin.includes('no llega'), sin);
 });
 
 test('las habilidades: control, área, quitar controles (por etiqueta Y por texto) e intocable, una vez cada una', () => {

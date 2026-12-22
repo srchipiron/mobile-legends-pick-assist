@@ -161,6 +161,26 @@ export function extraerHabilidades(nodo) {
   return [...vistas].map(([n, e]) => ({ n, e: [...e].sort() }));
 }
 
+/**
+ * Cómo llegan las etiquetas de habilidad, para el registro de la corrida: sin
+ * esto, una API que las renombra solo se ve como «conHabilidades: 101 → 10» [M].
+ * Suma en `cuenta` (`{ total, nombres, muestra }`) lo de una ficha.
+ */
+export function contarEtiquetas(nodo, cuenta = { total: 0, nombres: {}, muestra: '' }) {
+  recorrer(nodo, (v) => {
+    if (!esObjeto(v) || typeof v.skillname !== 'string') return undefined;
+    cuenta.total += 1;
+    const tags = Array.isArray(v.skilltag) ? v.skilltag : [];
+    for (const g of tags.length ? tags : [null]) {
+      const n = String(g?.tagname ?? '(sin etiqueta)').trim().slice(0, 30);
+      cuenta.nombres[n] = (cuenta.nombres[n] ?? 0) + 1;
+    }
+    cuenta.muestra ||= `campos ${Object.keys(v).join(',')}; skilltag ${JSON.stringify(v.skilltag) ?? 'no llega'}`.slice(0, 400);
+    return SALTAR;
+  });
+  return cuenta;
+}
+
 /** La dirección original de una imagen servida por un proxy (`?url=`): se guarda la de Moonton [M]. */
 export function urlOriginal(url) {
   if (typeof url !== 'string') return url;
