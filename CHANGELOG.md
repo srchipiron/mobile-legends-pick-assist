@@ -8,6 +8,12 @@ que esto no se olvida.
 Criterio: `0.X.0` cuando cambia cómo decide la app o qué hace; `0.0.X` para
 correcciones.
 
+## 4.0.13
+
+- La tablet ya puede reconocer a Dori, la heroína nueva: el lector lleva su
+  cara. Hace falta actualizar la APK Lector MLBB en la tablet. Las demás caras
+  no cambian.
+
 ## 4.0.12
 
 - Los datos vuelven a actualizarse solos: llevaban parados desde el 16 de

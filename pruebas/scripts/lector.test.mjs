@@ -264,6 +264,15 @@ test('las caras de referencia tienen su tamaño y su fuente, y el lector avisa d
   eq(carasDesfasadas({ Miya: cdn(1232, 'aaa'), 'Popol and Kupa': cdn(1232, 'viejo') }, tras).join(','), 'Popol and Kupa', 'confunde otra carpeta con otra cara');
 });
 
+test('Dori (diciembre de 2026) tiene su cara y ninguna otra se le parece lo bastante para confundirla (4.0.13)', () => {
+  const caras = Object.entries(leerJson('scripts/lector/caras.json').caras).map(([n, b]) => [n, normalizar([...Buffer.from(b, 'base64')])]);
+  const dori = caras.find(([n]) => n === 'Dori')?.[1];
+  ok(dori, 'el lector no tiene la cara de Dori');
+  const parecido = (v) => dori.reduce((s, x, i) => s + x * v[i], 0) / dori.reduce((s, x) => s + x * x, 0);
+  const cerca = caras.filter(([n, v]) => n !== 'Dori' && parecido(v) >= PARECIDO_MINIMO).map(([n]) => n);
+  eq(cerca.join(), '', 'se confunde con otra cara');
+});
+
 test('el mismo héroe leído en dos huecos de una fila: se queda el que más se parece, el otro pasa a «?»', () => {
   // Dentro de los cinco de un equipo dos iguales no pueden ser (entre equipos sí: Hirara en la captura real).
   const l = sinRepetidos([
