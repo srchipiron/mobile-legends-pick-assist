@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-22T03:30:32.613Z",
+  "generatedAt": "2026-12-22T12:52:23.764Z",
   "rank": "glory",
   "relaciones": {
     "rango": "mythic",
     "pedido": "glory",
     "coherencia": {
-      "counters": 0.6628669448312432,
-      "synergies": 0.6828295774844862
+      "counters": 0.6628669448312453,
+      "synergies": 0.6828295774844877
     },
     "ultima": {
       "rango": "mythic",
       "coherencia": {
-        "counters": 0.6628669448312432,
-        "synergies": 0.6828295774844862
+        "counters": 0.6628669448312453,
+        "synergies": 0.6828295774844877
       },
-      "fecha": "2026-12-22T03:30:32.592Z"
+      "fecha": "2026-12-22T12:52:23.739Z"
     },
     "motivo": "los cruces y parejas de glory no se parecen a los de mythic (r=0.66): pocas partidas en glory, normal unos días después de un reinicio de temporada",
-    "descargada": "2026-12-22T03:30:32.613Z"
+    "descargada": "2026-12-22T12:52:23.764Z"
   },
   "ranks": [
     "epic",
@@ -63,10 +63,6 @@
       "lanes": [
         "mid"
       ],
-      "speciality": [
-        "Poke",
-        "Control"
-      ],
       "damage": {
         "fisico": 0,
         "magico": 4,
@@ -74,6 +70,10 @@
       },
       "retrato": "https://akmweb.youngjoygame.com/web/gms/image/0a1667c684bba5429766cdd9c7e537cb.jpg",
       "cara": "https://akmweb.youngjoygame.com/web/svnres/img/test/homepage_2_2_38_1258_1/100_85508d0fc419b16bc58e9e52db4ff44f.png",
+      "speciality": [
+        "Poke",
+        "Control"
+      ],
       "kitTexto": "80ae8347",
       "kitCifras": "41e22d8b",
       "habilidades": []
@@ -4740,9 +4740,9 @@
       ]
     },
     "parche": {
-      "comparables": 133,
+      "comparables": 134,
       "cambiados": 0,
-      "reescrito": true
+      "reescrito": false
     },
     "routes": {
       "rank": "GET https://arena.rone.dev/api/heroes/rank (days, rank, sort_field, sort_order, size, index, lang)",
@@ -4790,7 +4790,7 @@
     },
     "dano": {
       "ok": 134,
-      "conservados": 133,
+      "conservados": 134,
       "sin": 0
     },
     "builds": {
@@ -4838,10 +4838,10 @@
         "yaEstaban": 82
       },
       "heroes": {
-        "bajados": 1,
+        "bajados": 0,
         "cambiados": 0,
         "fallos": 0,
-        "yaEstaban": 133
+        "yaEstaban": 134
       }
     }
   },
