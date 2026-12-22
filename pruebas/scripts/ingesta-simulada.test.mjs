@@ -178,6 +178,18 @@ test('4. parejas vacías y curva en porcentaje: parejas 0, se tira por perder pa
 });
 
 let atlas1;
+test('4b. sin una sola etiqueta de habilidad (17-12-2026) se conservan las guardadas y el comparador acepta la corrida (4.0.12)', async () => {
+  api.f.sinEtiquetas = true;
+  const { d, salida } = await corrida('sin-etiquetas').finally(() => { api.f.sinEtiquetas = false; });
+  ok(/habilidades: \{"\(sin etiqueta\)":\d+\}/.test(salida), 'la prueba no mide nada: llegan etiquetas');
+  const de = (m, n) => JSON.stringify(m.heroes.find((h) => h.name === n)?.habilidades);
+  const antes = leer(previoSim);
+  ok(antes.heroes.find((h) => h.name === 'Atlas')?.habilidades?.length, 'Atlas no trae habilidades guardadas: la prueba no mide nada');
+  eq(de(d, 'Atlas'), de(antes, 'Atlas'));
+  const peores = comparar(d, d1).peores.map((x) => x.clave);
+  ok(!peores.includes('conHabilidades'), `peores: ${peores}`);
+});
+
 test('5. ficha, academy, una medida y la línea de Khufra caídas: se conserva cada cosa, la ruta buena sigue y lo de hoy se funde par a par', async () => {
   atlas1 = d1.heroes.find((h) => h.name === 'Atlas');
   Object.assign(api.f, { fallaDetail: true, academyVacia: true, fallosCountersPendientes: 1, fallaLineaDe: '2', desplazaLinea: 0.01, fallaEquipoLargo: true });

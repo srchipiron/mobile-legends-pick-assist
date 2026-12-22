@@ -6,7 +6,7 @@
  */
 import { createServer } from 'node:http';
 import { test, ok, eq } from '../ayuda.mjs';
-import { contarEtiquetas, extraerLineas, extraerRol, extraerHabilidades, recogerCurva, TRAMOS_CURVA, huellaTexto, huellaDeHabilidades, extraerCara, urlOriginal, HONDURA } from '../../scripts/ingesta/extraccion.mjs';
+import { contarEtiquetas, leerFicha, extraerLineas, extraerRol, extraerHabilidades, recogerCurva, TRAMOS_CURVA, huellaTexto, huellaDeHabilidades, extraerCara, urlOriginal, HONDURA } from '../../scripts/ingesta/extraccion.mjs';
 import { pedirEstadisticas } from '../../scripts/ingesta/peticiones.mjs';
 import { TRAMOS } from '../../src/motor/fases.js';
 import { callRoute, request } from '../../scripts/ingesta/descarga.mjs';
@@ -322,6 +322,20 @@ test('el registro cuenta las etiquetas de habilidad como llegan, también si la 
   // Sin `skilltag`, la muestra enseña los campos que sí llegan: ahí se ve el nombre nuevo.
   const sin = contarEtiquetas(ficha({ skillname: 'D', tags: ['CC'] })).muestra;
   ok(sin.includes('skillname,tags') && sin.includes('no llega'), sin);
+});
+
+test('con todas las etiquetas vacías (la API desde el 17-12-2026) se conservan las habilidades; un rework las cambia (4.0.12)', () => {
+  // La forma real del 22 de diciembre: las 626 habilidades con `skilltag: []`.
+  const ficha = (skilltag) => ({ data: { skill: [{ skilllist: [
+    { skillname: 'Pasiva', skilldesc: 'x', skilltag: [] },
+    { skillname: 'Golpe', skilldesc: 'Stuns enemies.', skilltag },
+    { skillname: 'Limpieza', skilldesc: 'Removes all debuffs.', skilltag: [] },
+  ] }] } });
+  ok(!('habilidades' in leerFicha(ficha([]), { conservar: true })), 'pisa lo guardado con lo que la API ya no dice');
+  // Un héroe nuevo no tiene nada guardado: lo que diga el texto.
+  eq(JSON.stringify(leerFicha(ficha([])).habilidades), JSON.stringify([{ n: 'Limpieza', e: ['limpia'] }]));
+  // Con alguna etiqueta la ficha manda, aunque diga menos que la guardada.
+  eq(JSON.stringify(leerFicha(ficha([{ tagname: 'Buff' }]), { conservar: true }).habilidades), JSON.stringify([{ n: 'Limpieza', e: ['limpia'] }]));
 });
 
 test('las habilidades: control, área, quitar controles (por etiqueta Y por texto) e intocable, una vez cada una', () => {

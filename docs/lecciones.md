@@ -87,6 +87,7 @@ con fechas e incidencias, está en `docs/archivo/errores-3.102.md`.
 - Caché «para siempre» con la huella del contenido en el nombre (`?v=`).
 - Fechas en UTC.
 - Un cambio de `supabase/esquema.sql` no está hecho hasta aplicarlo y probarlo como `anon`.
+- Un campo que la API vacía para TODOS (`skilltag: []` en las 626 habilidades, 17-12-2026) no es un rework: borraba las habilidades, el comparador lo paraba y la app estuvo seis días con el mismo meta → sin una sola etiqueta en la ficha se conservan las guardadas (`leerFicha`, `ingesta.test` e `ingesta-simulada.test`) y el registro dice qué etiquetas llegan (4.0.11 y 4.0.12).
 
 ## Bots, CI y publicación
 

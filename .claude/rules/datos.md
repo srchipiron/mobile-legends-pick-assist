@@ -82,7 +82,8 @@ luego `--out` (los workflows escriben a un temporal que no existe). Orden:
 
 1. Lista de héroes (o la guardada). Fichas: cada héroe hereda por nombre
    `damage, habilidades, retrato, cara, speciality, kitTexto, kitCifras` y lo
-   que llega manda (`habilidades` siempre, aunque vacía). La línea «etiquetas
+   que llega manda (`habilidades` siempre, aunque vacía, salvo
+   que ninguna traiga etiquetas y ya las tengamos: se conservan, 4.0.12). La línea «etiquetas
    de N habilidades» del registro (`contarEtiquetas`) dice qué `tagname` llegan
    y una muestra: si `conHabilidades` se hunde, se mira ahí.
 2. Estadísticas a 7 días de `ranks` (el pedido y su respaldo se añaden

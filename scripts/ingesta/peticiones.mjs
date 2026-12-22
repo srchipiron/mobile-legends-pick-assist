@@ -68,7 +68,7 @@ export async function pedirFichas(ctx, heroes) {
   for (const h of heroes) {
     try {
       const { data } = await callRoute(ctx.rutas.detail, { lang: 'en' }, h.id ?? h.name);
-      fichas[h.name] = leerFicha(data);
+      fichas[h.name] = leerFicha(data, { conservar: h.habilidades?.length > 0 });
       contarEtiquetas(data, etiquetas);
     } catch (err) {
       if (errores.length < 4) errores.push(`${h.name}: ${err.message}`);

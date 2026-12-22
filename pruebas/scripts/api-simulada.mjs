@@ -32,7 +32,7 @@ export const SIN_CRUCES = ['Vexana', 'Wanwan', 'Xavier', 'Yin', 'Yu Zhong'];
 
 const FALLOS = {
   fallaCounters: false, fallaRecientes: false, fallaDetail: false, fallaEquipoLargo: false, fallaEquipoCorto: false,
-  fallaMitico: false, parejasVacias: false, curvaEnPorcentaje: false, kitSinControl: false, academyVacia: false,
+  fallaMitico: false, parejasVacias: false, curvaEnPorcentaje: false, kitSinControl: false, sinEtiquetas: false, academyVacia: false,
   gloriaRuidosa: false, miticoAMedias: false, miticoCaido: false, gloriaCaida: false, parejasVaciasActivas: false, retratoNuevo: false,
   // Un héroe cuya ruta de líneas y builds falla, y un desplazamiento para distinguir lo de hoy de lo conservado.
   fallaLineaDe: null, desplazaLinea: 0,
@@ -147,7 +147,7 @@ export async function levantarApiSimulada({ puerto = 0 } = {}) {
       ];
       return json({ code: 0, data: { records: [{ data: { head: proxy(`http://127.0.0.1:${api.puerto}/img/${h.id}.jpg${f.retratoNuevo && h.id === 1 ? '?n=2' : ''}`), hero: { data: {
         heroid: h.id, name: h.name, head: proxy(`http://127.0.0.1:${api.puerto}/cara/${h.id}.png`), speciality: ['Guard', 'Crowd Control', "x':(globalThis.P=1),'y"],
-        skill: { skilllist },
+        skill: { skilllist: f.sinEtiquetas ? skilllist.map((s) => ({ ...s, skilltag: [] })) : skilllist },
       } } } }] } });
     }
     if ((academy || delEsquema) && f.fallaCounters) return falla();

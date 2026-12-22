@@ -161,6 +161,7 @@ export function extraerHabilidades(nodo) {
   return [...vistas].map(([n, e]) => ({ n, e: [...e].sort() }));
 }
 
+const SIN_ETIQUETA = '(sin etiqueta)';
 /**
  * Cómo llegan las etiquetas de habilidad, para el registro de la corrida: sin
  * esto, una API que las renombra solo se ve como «conHabilidades: 101 → 10» [M].
@@ -172,7 +173,7 @@ export function contarEtiquetas(nodo, cuenta = { total: 0, nombres: {}, muestra:
     cuenta.total += 1;
     const tags = Array.isArray(v.skilltag) ? v.skilltag : [];
     for (const g of tags.length ? tags : [null]) {
-      const n = String(g?.tagname ?? '(sin etiqueta)').trim().slice(0, 30);
+      const n = String(g?.tagname ?? SIN_ETIQUETA).trim().slice(0, 30);
       cuenta.nombres[n] = (cuenta.nombres[n] ?? 0) + 1;
     }
     cuenta.muestra ||= `campos ${Object.keys(v).join(',')}; skilltag ${JSON.stringify(v.skilltag) ?? 'no llega'}`.slice(0, 400);
@@ -216,8 +217,12 @@ export function extraerCara(nodo) {
   return cara;
 }
 
-/** La ficha de un héroe: solo lo que llega; `habilidades` siempre (un rework puede dejarlas vacías) [D]. */
-export function leerFicha(data) {
+/**
+ * La ficha de un héroe: solo lo que llega; `habilidades` siempre (un rework
+ * puede dejarlas vacías) [D], salvo que ninguna traiga etiquetas y ya las
+ * tengamos (`conservar`): eso es la API sin decirlo, no un rework [M].
+ */
+export function leerFicha(data, { conservar = false } = {}) {
   const ficha = {};
   const esp = extraerSpeciality(data);
   const dano = extraerDano(data);
@@ -225,7 +230,7 @@ export function leerFicha(data) {
   if (dano.fisico || dano.magico || dano.verdadero) ficha.damage = dano;
   const valores = { retrato: extraerRetrato(data), cara: extraerCara(data), kitTexto: huellaTexto(data), kitCifras: huellaDeHabilidades(data) };
   for (const [k, v] of Object.entries(valores)) if (v) ficha[k] = v;
-  ficha.habilidades = extraerHabilidades(data);
+  if (!conservar || Object.keys(contarEtiquetas(data).nombres).some((n) => n !== SIN_ETIQUETA)) ficha.habilidades = extraerHabilidades(data);
   return ficha;
 }
 

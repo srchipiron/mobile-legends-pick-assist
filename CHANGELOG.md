@@ -8,6 +8,15 @@ que esto no se olvida.
 Criterio: `0.X.0` cuando cambia cómo decide la app o qué hace; `0.0.X` para
 correcciones.
 
+## 4.0.12
+
+- Los datos vuelven a actualizarse solos: llevaban parados desde el 16 de
+  diciembre. La API ya no dice qué habilidades controlan o limpian (manda esa
+  lista vacía para todos los héroes) y la app, por prudencia, descartaba la
+  actualización entera. Ahora conserva las habilidades que ya conocía y
+  actualiza todo lo demás. Un héroe nuevo solo enseña lo que se puede leer en
+  el texto de sus habilidades hasta que la API lo vuelva a decir.
+
 ## 4.0.11
 
 - Nada cambia en la app: es una ayuda para arreglar la actualización de datos,
