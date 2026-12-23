@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:31:03.072Z",
+  "generatedAt": "2026-12-23T22:07:59.209Z",
   "rank": "glory",
   "relaciones": {
     "rango": "mythic",
@@ -14,10 +14,10 @@
         "counters": 0.7034682654240126,
         "synergies": 0.6980973006595509
       },
-      "fecha": "2026-12-23T12:31:03.038Z"
+      "fecha": "2026-12-23T22:07:59.174Z"
     },
     "motivo": "los cruces y parejas de glory no se parecen a los de mythic (r=0.70): pocas partidas en glory, normal unos días después de un reinicio de temporada",
-    "descargada": "2026-12-23T12:31:03.072Z"
+    "descargada": "2026-12-23T22:07:59.209Z"
   },
   "ranks": [
     "epic",
