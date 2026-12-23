@@ -43,6 +43,7 @@ con fechas e incidencias, está en `docs/archivo/errores-3.102.md`.
 - Usar algo antes de declararlo dejó la app en negro → ESLint `no-use-before-define`.
 - La × oculta en móvil y reglas tras el primer `@media` → `scripts/comprobar/css.mjs`.
 - Un desborde solo se ve en el ancho MÍNIMO y con el contenedor LLENO (`responsive.e2e`); la nº1 asoma en 360×640 (`primera-pantalla.e2e`).
+- Tarjetas con `overflow: hidden` en una rejilla de alto fijo: su mínimo es 0, las filas se encogían (41 px) y «Plan y objetos» no se podía tocar en el ordenador (incidencia 163, un mes abierta) → `grid-auto-rows: max-content` y `pc.e2e` mide cada botón contra su tarjeta (4.0.14).
 - `filter`/`transform` en un ancestro de algo `fixed` lo descoloca.
 - Lo que se toca a contrarreloj no se mueve bajo el dedo (orden estable, rejilla calculada al abrir).
 - Nada con efectos dentro de un updater de `setState`.

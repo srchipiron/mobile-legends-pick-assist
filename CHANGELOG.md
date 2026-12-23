@@ -8,6 +8,12 @@ que esto no se olvida.
 Criterio: `0.X.0` cuando cambia cómo decide la app o qué hace; `0.0.X` para
 correcciones.
 
+## 4.0.14
+
+- En el ordenador (ventana de 1.100 px o más) las tarjetas de los héroes vuelven
+  a verse enteras: salían cortadas por abajo y no se podía tocar «Plan y
+  objetos». En el móvil y en la tablet no cambia nada.
+
 ## 4.0.13
 
 - La tablet ya puede reconocer a Dori, la heroína nueva: el lector lleva su

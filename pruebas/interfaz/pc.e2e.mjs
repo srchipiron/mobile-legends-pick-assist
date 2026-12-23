@@ -55,6 +55,25 @@ test('en el ordenador, lo de «Ajustes» a la vista; en el móvil, no', async ()
   await contexto.close();
 });
 
+test('en pantalla ancha ninguna tarjeta sale cortada y «Plan y objetos» se puede tocar', async () => {
+  // Incidencia 163: con la lista de alto fijo, las filas de la rejilla se encogían y `overflow: hidden` se comía el botón.
+  for (const viewport of [{ width: 1210, height: 760 }, { width: 1440, height: 900 }, { width: 1920, height: 700 }]) {
+    const { contexto, pagina, errores } = await paginaCon(navegador, url, { viewport, almacen: PICKS, sinServiceWorker: true });
+    const donde = `${viewport.width}×${viewport.height}`;
+    // El botón se mide contra SU tarjeta: el aura (`::before`) también infla scrollHeight.
+    const tarjetas = await pagina.locator('.results .pick').evaluateAll((els) => els.map((el) => {
+      const caja = el.getBoundingClientRect();
+      return { alto: Math.round(caja.height), fuera: [...el.querySelectorAll('button')].filter((b) => b.getBoundingClientRect().bottom > caja.bottom + 0.5).length, botones: el.querySelectorAll('button').length };
+    }));
+    ok(tarjetas.length > 1 && tarjetas.every((x) => x.botones > 0), `a ${donde} la prueba no mide nada: ${JSON.stringify(tarjetas)}`);
+    eq(tarjetas.filter((x) => x.fuera).length, 0, `a ${donde} hay tarjetas con el botón cortado: ${JSON.stringify(tarjetas)}`);
+    await pagina.locator('.results .pick').last().getByRole('button', { name: 'Plan y objetos' }).click({ timeout: 5000 });
+    await pagina.locator('.sheet').first().waitFor({ timeout: 5000 });
+    eq(errores.length, 0, errores.join(' | '));
+    await contexto.close();
+  }
+});
+
 test('E, A y B abren su selector; escribiendo en un campo, no', async () => {
   const { contexto, pagina, errores } = await paginaCon(navegador, url, { viewport: PC, almacen: PICKS, sinServiceWorker: true });
   const activa = () => pagina.locator('.sheet-bandos [aria-selected="true"], .sheet-bandos .activo').first().textContent();

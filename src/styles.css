@@ -1369,6 +1369,9 @@ button.revisar-cara { padding: 0; border: 0; cursor: pointer; }
   .results {
     display: grid; align-content: start;
     grid-template-columns: 1fr 1fr; gap: 0 12px;
+    /* Las filas miden lo que su tarjeta: `.pick` lleva `overflow: hidden`, su
+       mínimo es 0 y la lista, de alto fijo, las encogía y cortaba el botón. */
+    grid-auto-rows: max-content;
   }
   /* Lo que no es una tarjeta ocupa las dos columnas: la cabecera, los avisos,
      el analisis del draft, la leyenda y el pie legal. */
