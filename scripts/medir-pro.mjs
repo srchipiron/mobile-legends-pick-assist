@@ -36,11 +36,10 @@
 import { readFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { nombreClave, indexarPorNombre } from '../src/motor/nombres.js';
-import { fundirCatalogo } from '../src/motor/catalogo.js';
-import { indiceDeLineas } from '../src/motor/lineas.js';
+import { nombreClave } from '../src/motor/nombres.js';
 import { evaluarDraft, ESCALA } from '../src/motor/modelo.js';
 import { resolverHeroe } from './ingesta-pro.mjs';
+import { contextoDe } from './ajustar-modelo.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -111,8 +110,8 @@ async function main() {
   const lineas = (await readFile(resolve(ROOT, 'historial/pro-partidas.jsonl'), 'utf8')).split('\n').filter(Boolean).map((l) => JSON.parse(l));
   const cat = JSON.parse(await readFile(resolve(ROOT, 'public/data/heroes.json'), 'utf8'));
   const meta = JSON.parse(await readFile(resolve(ROOT, 'public/data/roam-meta.json'), 'utf8'));
-  const heroes = fundirCatalogo(cat.heroes, meta.heroes ?? []);
-  const M = { stats: indexarPorNombre(meta.stats), counters: indexarPorNombre(meta.counters, 2), synergies: indexarPorNombre(meta.synergies, 2) };
+  // Los datos que usa el motor, con sus guardas de rango y ventana (nunca `meta.stats` en crudo).
+  const { heroes, ctx } = contextoDe(cat, meta);
   const recientes = lineas.filter((p) => p.fecha && p.fecha >= desde);
   const { usables, sinMapear } = cargarPartidas(recientes, heroes);
   console.log(`Partidas desde ${desde}: ${recientes.length} · usables ${usables.length} · datos del ${meta.generatedAt?.slice(0, 10)}`);
@@ -128,8 +127,7 @@ async function main() {
     return;
   }
 
-  const indiceLineas = indiceDeLineas(meta.heroes ?? []);
-  const est = (p) => evaluarDraft({ aliados: p.equipos[0].slice(1), yo: p.equipos[0][0], enemigos: p.equipos[1], meta: M, lineas: indiceLineas });
+  const est = (p) => evaluarDraft({ aliados: p.equipos[0].slice(1), yo: p.equipos[0][0], enemigos: p.equipos[1], meta: ctx.M, lineas: ctx.info });
   const filas = usables.map((p) => ({ e: est(p), y: p.ganador === 1 ? 1 : 0 }));
   // `escala`: con qué modelo se midió. El diagnóstico solo compara la
   // pendiente con 1 si la medida se hizo con el modelo escalado; una medida

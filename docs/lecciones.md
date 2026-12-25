@@ -35,6 +35,7 @@ con fechas e incidencias, está en `docs/archivo/errores-3.102.md`.
 - Un estadístico sin su error típico avisaba «peor que una moneda» con el modelo perfecto → siempre con su ±.
 - Cambiar `evaluarDraft` sin subir `VERSION_MODELO` → la huella de `modelo.test` falla.
 - El diagnóstico llamaba al ranking por su cuenta y medía otro modelo (3.93–3.102) → todo por `draft.js`; prueba en `diagnostico.test` (4.0).
+- `ajustar-modelo.mjs` y `medir-pro.mjs` medían con `meta.stats` (Gloria en crudo) y no con lo que usa el motor: al reiniciarse la temporada (24-12-2026) la escala salió 0,13 ± 0,05, la prueba falló y paró dos publicaciones, con la app ya en Mítico → `contextoDe` sale de `prepararDatos` (0,25 ± 0,06; el modelo pasa de AUC 0,540 a 0,558) y `modelo-medido.test` exige las mismas estadísticas (4.0.15).
 - Peel a un tanque → `hayQueProtegerlo` en parejas, peligro y plan.
 - Banear tu propio pick fijado → `conTuPick` (`draft.test`).
 

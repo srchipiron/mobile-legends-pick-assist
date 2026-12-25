@@ -14,12 +14,13 @@
 import { test, ok, eq, leerJson } from '../ayuda.mjs';
 import { catalogo } from '../fixtures/catalogo.mjs';
 import { LINEAS } from '../../src/motor/catalogo.js';
+import { nombreClave } from '../../src/motor/nombres.js';
 import { indiceDeLineas, frecuenciaDeRoles, detectarRivalDeLinea } from '../../src/motor/lineas.js';
 import { generador } from '../../src/motor/robustez.js';
 import { prepararDatos } from '../../src/motor/draft.js';
 import { ESCALA, ESCALA_SE, PESO_EQUILIBRIO_DANO, terminoEquilibrio } from '../../src/motor/modelo.js';
 import { logistica, asignarLineas } from '../../scripts/medir-rival.mjs';
-import { cargar, terminosDe, validar } from '../../scripts/ajustar-modelo.mjs';
+import { cargar, contextoDe, terminosDe, validar } from '../../scripts/ajustar-modelo.mjs';
 import { metaSintetica, bandaDe } from '../fixtures/meta-sintetico.mjs';
 
 test('la medida del rival de linea: la logistica recupera coeficientes conocidos y el reparto de lineas es el de la app', () => {
@@ -55,6 +56,24 @@ test('la medida del rival de linea: la logistica recupera coeficientes conocidos
   for (const l of ['roam', 'mid', 'gold', 'jungle', 'exp']) {
     eq(reparto[l].name, detectarRivalDeLinea(equipo, info, l, frec), `reparto de ${l} distinto del de la app`);
   }
+});
+
+test('lo que se mide es lo que el motor usa: con Gloria vaciada por el reinicio, los términos salen de Mítico (4.0.15)', async () => {
+  // Gloria con los winrates cambiados de héroe: no se parece a Mítico, y
+  // `prepararDatos` da la fuerza de Mítico. La medida tiene que usar la misma.
+  const base = metaSintetica();
+  const nombres = Object.keys(base.stats);
+  const vaciada = Object.fromEntries(nombres.map((n, i) => [n, { ...base.stats[n], winRate: base.stats[nombres[(i + 37) % nombres.length]].winRate }]));
+  const meta = { ...base, stats: vaciada, statsByRank: { glory: vaciada, mythic: base.stats } };
+  const datos = prepararDatos({ catalogo, meta, rango: 'glory' });
+  eq(datos.meta.fuerza.rango, 'mythic', 'la prueba no mide nada: el motor no ha caído a Mítico');
+  const { ctx } = contextoDe(catalogo, meta);
+  eq(JSON.stringify(ctx.M.stats), JSON.stringify(datos.meta.stats), 'la medida usa otras estadísticas que el motor');
+  eq(ctx.M.stats[nombreClave(nombres[0])].winRate, base.stats[nombres[0]].winRate, 'la medida no usa el winrate de Mítico');
+  // Y `cargar`, con los datos servidos, también pasa por ahí.
+  const real = leerJson('public/data/roam-meta.json');
+  const servido = prepararDatos({ catalogo: leerJson('public/data/heroes.json'), meta: real, rango: real.rank });
+  eq(JSON.stringify((await cargar(120)).ctx.M.stats), JSON.stringify(servido.meta.stats), 'cargar() no usa las estadísticas del motor');
 });
 
 test('el modelo: la escala es la medida en las partidas pro', async () => {

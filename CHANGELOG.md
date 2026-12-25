@@ -8,6 +8,14 @@ que esto no se olvida.
 Criterio: `0.X.0` cuando cambia cómo decide la app o qué hace; `0.0.X` para
 correcciones.
 
+## 4.0.15
+
+- Los datos de la app vuelven a publicarse: llevaban parados desde la mañana
+  del 24 de diciembre por el reinicio de temporada. Con Gloria recién vaciada la
+  app usa los datos de Mítico (como en cada reinicio), pero una comprobación
+  interna seguía mirando los de Gloria y frenaba la publicación. Los consejos se
+  calculan igual que antes.
+
 ## 4.0.14
 
 - En el ordenador (ventana de 1.100 px o más) las tarjetas de los héroes vuelven

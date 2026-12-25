@@ -47,12 +47,12 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { nombreClave, indexarPorNombre } from '../src/motor/nombres.js';
-import { fundirCatalogo, LINEAS } from '../src/motor/catalogo.js';
+import { nombreClave } from '../src/motor/nombres.js';
+import { LINEAS } from '../src/motor/catalogo.js';
+import { prepararDatos } from '../src/motor/draft.js';
 import { cruce, sinergia, mediaDeSinergia } from '../src/motor/matrices.js';
 import { TEAM_NEEDS, SATISFIES } from '../src/motor/reglas.js';
 import { equilibrioDe, PESO_EQUILIBRIO_DANO } from '../src/motor/modelo.js';
-import { indiceDeLineas, frecuenciaDeRoles } from '../src/motor/lineas.js';
 import { logistica, asignarLineas } from './medir-rival.mjs';
 import { resolverHeroe } from './ingesta-pro.mjs';
 
@@ -139,22 +139,34 @@ export function validar(filas, x, { conIntercepto = true, fijo = null, pliegues 
   return { cv: evaluar(fuera), ajuste: todo };
 }
 
+/**
+ * El contexto con el que se miden los términos: el MISMO que usa el motor
+ * (`prepararDatos`), con sus guardas de rango y de ventana. Con `meta.stats` en
+ * crudo, el reinicio de temporada del 24-12-2026 medía la escala con la Gloria
+ * recién vaciada (0,13) mientras la app ya usaba Mítico, y paraba el despliegue.
+ */
+export function contextoDe(catalogo, meta) {
+  const datos = prepararDatos({ catalogo, meta, rango: meta.rank });
+  const { stats, counters, synergies } = datos.meta;
+  return {
+    heroes: datos.heroes,
+    ctx: { M: { stats, counters, synergies }, info: datos.lineas, frec: datos.frecuencias, centro: mediaDeSinergia(synergies, datos.lineas, stats) },
+  };
+}
+
 export async function cargar(dias) {
   const desde = new Date(Date.now() - dias * 86400e3).toISOString().slice(0, 10);
   const lineas = (await readFile(resolve(ROOT, 'historial/pro-partidas.jsonl'), 'utf8')).split('\n').filter(Boolean).map((l) => JSON.parse(l));
   const cat = JSON.parse(await readFile(resolve(ROOT, 'public/data/heroes.json'), 'utf8'));
   const meta = JSON.parse(await readFile(resolve(ROOT, 'public/data/roam-meta.json'), 'utf8'));
-  const heroes = fundirCatalogo(cat.heroes, meta.heroes ?? []);
-  const info = indiceDeLineas(meta.heroes ?? []); const frec = frecuenciaDeRoles(meta.heroes ?? []);
-  const M = { stats: indexarPorNombre(meta.stats), counters: indexarPorNombre(meta.counters, 2), synergies: indexarPorNombre(meta.synergies, 2) };
-  const centro = mediaDeSinergia(M.synergies, info, M.stats);
+  const { heroes, ctx } = contextoDe(cat, meta);
   const indice = new Map(heroes.map((h) => [nombreClave(h.name), h]));
   const usables = [];
   for (const p of lineas.filter((x) => x.fecha && x.fecha >= desde)) {
     const eq = p.picks.map((lado) => lado.map((s) => resolverHeroe(s, indice)));
     if (eq.flat().every(Boolean)) usables.push({ ...p, equipos: eq });
   }
-  return { desde, usables, ctx: { M, info, frec, centro }, meta };
+  return { desde, usables, ctx, meta };
 }
 
 export const MODELOS = {
