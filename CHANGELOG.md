@@ -8,6 +8,13 @@ que esto no se olvida.
 Criterio: `0.X.0` cuando cambia cómo decide la app o qué hace; `0.0.X` para
 correcciones.
 
+## 4.0.16
+
+- Los datos de la app vuelven a publicarse: los de la noche del 27 de diciembre
+  se quedaron sin salir porque una comprobación interna comparaba dos drafts con
+  distintos baneos, y ese día la diferencia cambió el redondeo (52 % frente a
+  53 %). El consejo de la tablet y el de la app eran correctos y no cambian.
+
 ## 4.0.15
 
 - Los datos de la app vuelven a publicarse: llevaban parados desde la mañana

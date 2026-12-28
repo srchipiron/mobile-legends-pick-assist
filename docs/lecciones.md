@@ -21,6 +21,7 @@ con fechas e incidencias, está en `docs/archivo/errores-3.102.md`.
 - Una prueba de navegador con un draft «medido» dejó de medir al llegar un meta nuevo (Eudora, 1-12-2026) → la guarda «la prueba no mide nada» lo dice; se cambia el draft por otro medido con el meta del día, nunca se quita la guarda (4.0.8).
 - Cambiar el draft «medido» por otro no basta: el meta del 5-12-2026 rompió también a Pharsa → la prueba de «Sinergia» prueba una lista de compañeros y usa el primero con el que mide; si ninguno, la guarda falla con todos (comprobado con la lista solo con Eudora) (4.0.9).
 - Una prueba de navegador daba por hecho que la tarjeta enseña la tier de mlbb.gg, pero las tiers caducan a los `TIERS_CADUCAN_DIAS` (14) y la de 26-11-2026 caducó el 10-12 (la rutina de tiers no llega a mlbb.gg): «Pruebas de interfaz» en rojo sin tocar código → la prueba decide con el reloj de hoy y la fecha servida, contada a mano (no con `tiersVigentes`, para no heredar su fallo): vigente, exige la letra; caducada, exige que no salga (comprobado haciendo que nunca caduquen) (4.0.10).
+- Una prueba comparaba la burbuja (tres baneos: `FILA` añade dos) con `recomendar` de un solo baneo, y el redondeo lo tapaba hasta que un meta cayó en 52,48 % frente a 52,50 % y paró la publicación (27-12-2026) → los dos lados salen del MISMO draft y se compara la probabilidad exacta, no solo el texto redondeado (`solo.test`, 4.0.16).
 
 ## Motor
 

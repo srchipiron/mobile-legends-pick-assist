@@ -120,7 +120,11 @@ test('el consejo sale del motor de la app: en baneos a quién banear, en picks t
   const c = consejoSolo({ datos, draft, linea: 'roam' });
   // La MISMA decisión que la app con ese draft.
   const H = (n) => datos.heroes.find((h) => h.name === n);
-  const rec = recomendar(datos, { linea: 'roam', enemigos: [H('Clint'), H('Khufra')], aliados: [], baneos: [H('Hirara')], conSimulacion: false });
+  const rec = recomendar(datos, { linea: 'roam', enemigos: [H('Clint'), H('Khufra')], aliados: [], baneos: draft.baneos.map(H), conSimulacion: false });
+  // Los TRES baneos de la lectura (`FILA` trae dos): con uno solo son dos drafts distintos, que el redondeo tapaba (4.0.16).
+  eq(draft.baneos.join(), 'Hirara,Valir,Cici');
+  const { p } = decidirSolo({ datos, draft, linea: 'roam' }).rec.eleccion;
+  eq(p, rec.eleccion.p, 'la tablet no decide con el mismo draft que la app');
   eq(c.titulo, `${rec.eleccion.heroe.name} ${Math.round(rec.eleccion.p * 100)}%`, 'el consejo de la tablet no es el de la app');
   ok(/^Fase de picks · Luego: .+ \d+% · .+ \d+%$/.test(c.detalle ?? ''), `no dice la fase o los dos siguientes: ${c.detalle}`);
   ok(/^Pick phase · Then: /.test(consejoSolo({ datos, draft, linea: 'roam', idioma: 'en' }).detalle), 'en inglés sale en español');
