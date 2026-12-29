@@ -21,7 +21,7 @@ function github(incidencias = []) {
   const issues = {
     listForRepo: async ({ labels, state }) => ({ data: incidencias.filter((i) => i.state === state && i.labels.includes(labels)) }),
     createComment: async ({ issue_number: n, body }) => { hechas.push(['comenta', n, body]); },
-    create: async ({ title, body, labels }) => { const n = 100 + hechas.length; incidencias.push({ number: n, title, labels, state: 'open' }); hechas.push(['abre', title, body, labels]); },
+    create: async ({ title, body, labels }) => { if (title.length > 256) throw new Error('title is too long (maximum is 256 characters)'); const n = 100 + hechas.length; incidencias.push({ number: n, title, labels, state: 'open' }); hechas.push(['abre', title, body, labels]); },
     update: async ({ issue_number: n, state, state_reason: razon }) => { hechas.push(['cierra', n, state, razon]); },
   };
   return { cliente: { rest: { issues } }, hechas, incidencias };
@@ -65,6 +65,22 @@ test('el mantenimiento avisa de héroes nuevos y de kits rehechos sin duplicar e
   eq(g.hechas.length, 2, 'duplica un aviso con el mismo título abierto');
   ok(await abrirSiNueva(g.cliente, repo, { etiqueta: 'tags', titulo: 'Héroes nuevos sin tags propios: Nuevo, Otro', cuerpo: '' }), 'con la lista cambiada no avisa');
   await mantenimiento({ github: github().cliente, context, meta: {} });
+});
+
+test('con cien kits rehechos el título cabe en GitHub, no se duplica y otra lista igual de larga sí avisa', async () => {
+  const kits = (n, ultimo) => ({ heroesCambiados: Array.from({ length: n }, (_, i) => ({ name: i === n - 1 ? ultimo : `Heroe ${i}`, antes: 'a', ahora: 'b' })) });
+  const g = github();
+  await mantenimiento({ github: g.cliente, context, meta: kits(127, 'Balmond') });
+  eq(g.hechas.length, 1, 'no abre el aviso');
+  const [, titulo, cuerpo] = g.hechas[0];
+  const [, nombres, faltan] = /^Héroes con el kit rehecho: (.+) y (\d+) más \([0-9a-f]{8}\)$/.exec(titulo) ?? [];
+  eq(nombres?.split(', ').length + Number(faltan), 127, `los que salen y los que faltan no suman la lista: ${titulo}`);
+  ok(titulo.length > 230, `corta más de lo que hace falta: ${titulo.length}`);
+  ok(cuerpo.includes('**Balmond**'), 'el cuerpo no lleva la lista entera');
+  await mantenimiento({ github: g.cliente, context, meta: kits(127, 'Balmond') });
+  eq(g.hechas.length, 1, 'duplica el aviso con la misma lista');
+  await mantenimiento({ github: g.cliente, context, meta: kits(127, 'Saber') });
+  eq(g.hechas.length, 2, 'con otro héroe en la parte cortada no avisa');
 });
 
 test('el bot del modelo abre la propuesta solo si la medida lo dice', async () => {

@@ -113,7 +113,8 @@ personal.
 
 - **Mantenimiento**: ingesta a `/tmp` con comparador (los pasos leen
   `public/data`); incidencia `tags` por héroes nuevos o kits rehechos sin
-  duplicar el título abierto (NO se inventan tags); `derivar-tags.mjs` (tope
+  duplicar el título abierto, cortado a `TITULO_MAXIMO` con la huella de la
+  lista (NO se inventan tags); `derivar-tags.mjs` (tope
   15 min) y, si las tablas cambian, `npm test` y PR en
   `mantenimiento/tablas-de-tags` con `git` y `gh` (no una acción de terceros
   con escritura).

@@ -4,6 +4,7 @@
  * ni token: `github` es ese cliente y las pruebas pasan uno de mentira. Lo
  * que llega de fuera (nombres de héroes, informes) es texto, no órdenes.
  */
+import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 
 const abiertas = async (github, repo, etiqueta) => (await github.rest.issues.listForRepo({ ...repo, state: 'open', labels: etiqueta })).data;
@@ -102,12 +103,29 @@ export async function vigilancia({ github, context, mal, filaPerdida, rancios, c
   }
 }
 
+/** GitHub rechaza (422) un título más largo y el paso entero falla [M: 127 kits el 28-12-2026, 1.045 caracteres]. */
+export const TITULO_MAXIMO = 256;
+
+/**
+ * `prefijo: a, b, c`; si no cabe, los primeros, cuántos faltan y la huella de la
+ * lista ENTERA: el título es lo que decide si el aviso es nuevo (`abrirSiNueva`) [D].
+ */
+export function tituloConLista(prefijo, nombres) {
+  const entero = `${prefijo}: ${nombres.join(', ')}`;
+  if (entero.length <= TITULO_MAXIMO) return entero;
+  const huella = createHash('sha256').update(nombres.join('\n')).digest('hex').slice(0, 8);
+  const corto = (n) => `${prefijo}: ${nombres.slice(0, n).join(', ')} y ${nombres.length - n} más (${huella})`;
+  let n = nombres.length - 1;
+  while (n > 1 && corto(n).length > TITULO_MAXIMO) n -= 1;
+  return corto(n);
+}
+
 /** Los avisos del mantenimiento de los lunes, con `roam-meta.json` (héroes nuevos y kits rehechos). */
 export async function mantenimiento({ github, context, meta }) {
   const nuevos = meta.newHeroes ?? [];
-  if (nuevos.length) await abrirSiNueva(github, context.repo, { etiqueta: 'tags', titulo: `Héroes nuevos sin tags propios: ${nuevos.join(', ')}`, cuerpo: cuerpoDeHeroesNuevos(nuevos) });
+  if (nuevos.length) await abrirSiNueva(github, context.repo, { etiqueta: 'tags', titulo: tituloConLista('Héroes nuevos sin tags propios', nuevos), cuerpo: cuerpoDeHeroesNuevos(nuevos) });
   const cambiados = meta.heroesCambiados ?? [];
-  if (cambiados.length) await abrirSiNueva(github, context.repo, { etiqueta: 'tags', titulo: `Héroes con el kit rehecho: ${cambiados.map((h) => h.name).join(', ')}`, cuerpo: cuerpoDeKitsRehechos(cambiados) });
+  if (cambiados.length) await abrirSiNueva(github, context.repo, { etiqueta: 'tags', titulo: tituloConLista('Héroes con el kit rehecho', cambiados.map((h) => h.name)), cuerpo: cuerpoDeKitsRehechos(cambiados) });
 }
 
 /** La propuesta del modelo: solo si la medida lo dice (nunca commitea) [P]. Devuelve si la abrió. */

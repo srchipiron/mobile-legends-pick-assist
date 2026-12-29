@@ -8,6 +8,12 @@ que esto no se olvida.
 Criterio: `0.X.0` cuando cambia cómo decide la app o qué hace; `0.0.X` para
 correcciones.
 
+## 4.0.17
+
+- Vuelve a salir el aviso de los lunes con los héroes a los que el juego les ha
+  cambiado las habilidades: el 28 de diciembre no salió porque eran 127 y sus
+  nombres no cabían en el título. En la app y en la tablet no cambia nada.
+
 ## 4.0.16
 
 - Los datos de la app vuelven a publicarse: los de la noche del 27 de diciembre

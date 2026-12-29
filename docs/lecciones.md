@@ -99,3 +99,4 @@ con fechas e incidencias, está en `docs/archivo/errores-3.102.md`.
 - Lo publicado también es estado: el despliegue no vuelve a datos más viejos que los de Pages.
 - Un push con `GITHUB_TOKEN` no dispara `on: push` → los bots que commitean van en `workflow_run` de `deploy.yml`.
 - Tras una tanda de versiones, revisión a la contra (`/revisar`).
+- Un aviso con la lista entera en el título funcionó hasta que la lista creció (127 kits, 1.045 caracteres): GitHub contesta 422 a más de 256 y el mantenimiento del 28-12-2026 se paró ahí, sin regenerar las tablas → `tituloConLista` corta y añade la huella de la lista entera, para que otra lista siga avisando (`bots.test`, 4.0.17).
